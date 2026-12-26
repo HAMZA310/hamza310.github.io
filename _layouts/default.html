@@ -40,6 +40,9 @@
 		</div>
 		
 		<div class="container">
+			{% if page.title and page.name contains '.html' %}
+			<a href="https://colab.research.google.com/github/HAMZA310/hamza310.github.io/blob/master/_notebooks/{{ page.name | replace: '.html', '.ipynb' }}" target="_blank" rel="noopener"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab" style="margin-top: 10px;"></a>
+			{% endif %}
 			<!-- Load Page Content -->
 			<div>
 				{{ content }}
