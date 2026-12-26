@@ -14270,7 +14270,7 @@ a.anchor-link {
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[5]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[1]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="c1"># Useful in beautifying numpy arrays.</span>
@@ -14297,30 +14297,31 @@ a.anchor-link {
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell   ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[6]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[2]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span><span class="kn">import</span> <span class="nn">nltk</span>
-<span class="kn">import</span> <span class="nn">collections</span>
-<span class="kn">import</span> <span class="nn">string</span>
-<span class="kn">import</span> <span class="nn">numpy</span> <span class="k">as</span> <span class="nn">np</span>
-<span class="kn">import</span> <span class="nn">sklearn</span>
-<span class="kn">import</span> <span class="nn">pandas</span> <span class="k">as</span> <span class="nn">pd</span>
-<span class="kn">import</span> <span class="nn">csv</span>
-<span class="kn">import</span> <span class="nn">re</span>
-<span class="kn">import</span> <span class="nn">matplotlib.pyplot</span> <span class="k">as</span> <span class="nn">plt</span>
-<span class="kn">from</span> <span class="nn">nltk.stem</span> <span class="kn">import</span> <span class="n">WordNetLemmatizer</span>
-<span class="kn">import</span> <span class="nn">nose.tools</span> <span class="k">as</span> <span class="nn">test_</span>
+<div class=" highlight hl-ipython3"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">nltk</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">collections</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">string</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">sklearn</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">csv</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">re</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">nltk.stem</span><span class="w"> </span><span class="kn">import</span> <span class="n">WordNetLemmatizer</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">nose.tools</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">test_</span> <span class="c1"># pip install pynose</span>
 
-<span class="kn">from</span> <span class="nn">sklearn.feature_extraction.text</span> <span class="kn">import</span> <span class="n">TfidfVectorizer</span>
-<span class="kn">from</span> <span class="nn">sklearn.svm</span> <span class="kn">import</span> <span class="n">SVC</span>
-<span class="kn">from</span> <span class="nn">sklearn.metrics</span> <span class="kn">import</span> <span class="n">accuracy_score</span>
-<span class="kn">from</span> <span class="nn">sklearn.model_selection</span> <span class="kn">import</span> <span class="n">train_test_split</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.feature_extraction.text</span><span class="w"> </span><span class="kn">import</span> <span class="n">TfidfVectorizer</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.svm</span><span class="w"> </span><span class="kn">import</span> <span class="n">SVC</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.metrics</span><span class="w"> </span><span class="kn">import</span> <span class="n">accuracy_score</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.model_selection</span><span class="w"> </span><span class="kn">import</span> <span class="n">train_test_split</span>
 
-<span class="n">nltk</span><span class="o">.</span><span class="n">download</span><span class="p">(</span><span class="s1">&#39;stopwords&#39;</span><span class="p">)</span>
-<span class="n">nltk</span><span class="o">.</span><span class="n">download</span><span class="p">(</span><span class="s1">&#39;wordnet&#39;</span><span class="p">)</span>
-<span class="n">nltk</span><span class="o">.</span><span class="n">download</span><span class="p">(</span><span class="s1">&#39;punkt&#39;</span><span class="p">)</span>
+<span class="n">nltk</span><span class="o">.</span><span class="n">download</span><span class="p">(</span><span class="s1">'stopwords'</span><span class="p">)</span>
+<span class="n">nltk</span><span class="o">.</span><span class="n">download</span><span class="p">(</span><span class="s1">'wordnet'</span><span class="p">)</span>
+<span class="n">nltk</span><span class="o">.</span><span class="n">download</span><span class="p">(</span><span class="s1">'punkt_tab'</span><span class="p">)</span>
 </pre></div>
+
 
      </div>
 </div>
@@ -14338,16 +14339,16 @@ a.anchor-link {
     <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 
 
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain">
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr">
 <pre>[nltk_data] Downloading package stopwords to
-[nltk_data]     /Users/hamzaliaqet/nltk_data...
+[nltk_data]     ~/nltk_data...
 [nltk_data]   Package stopwords is already up-to-date!
 [nltk_data] Downloading package wordnet to
-[nltk_data]     /Users/hamzaliaqet/nltk_data...
+[nltk_data]     ~/nltk_data...
 [nltk_data]   Package wordnet is already up-to-date!
-[nltk_data] Downloading package punkt to
-[nltk_data]     /Users/hamzaliaqet/nltk_data...
-[nltk_data]   Package punkt is already up-to-date!
+[nltk_data] Downloading package punkt_tab to
+[nltk_data]     ~/nltk_data...
+[nltk_data]   Package punkt_tab is already up-to-date!
 </pre>
 </div>
 </div>
@@ -14355,7 +14356,7 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 
     
-    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[6]:</div>
+    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[2]:</div>
 
 
 
@@ -14373,13 +14374,15 @@ a.anchor-link {
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell   ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[96]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[3]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="c1"># Read the csv file dataset into a dataframe</span>
-<span class="n">tweets_df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="s2">&quot;UK_MPs_tweets/MPsTweets_from_24Aug_31Aug_2020.csv&quot;</span><span class="p">)</span>
+<span class="n">tweets_df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="s2">"UK_MPs_tweets/MPsTweets_from_24Aug_31Aug_2020.csv"</span><span class="p">)</span>
+<span class="n">tweets_df</span> <span class="o">=</span> <span class="n">tweets_df</span><span class="o">.</span><span class="n">drop_duplicates</span><span class="p">(</span><span class="s1">'tweets'</span><span class="p">)</span><span class="o">.</span><span class="n">reset_index</span><span class="p">(</span><span class="n">drop</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
 <span class="nb">len</span><span class="p">(</span><span class="n">tweets_df</span><span class="p">)</span> <span class="c1"># total tweets</span>
 </pre></div>
+
 
      </div>
 </div>
@@ -14394,13 +14397,13 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 
     
-    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[96]:</div>
+    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[3]:</div>
 
 
 
 
 <div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain">
-<pre>3464</pre>
+<pre>1802</pre>
 </div>
 
 </div>
@@ -14412,24 +14415,25 @@ a.anchor-link {
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[97]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[4]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="c1"># You may define any helper functions in this cell or any other cell if needed.</span>
 <span class="c1">### BEGIN SOLUTION</span>
 <span class="c1"># First find hashtags.</span>
-<span class="k">def</span> <span class="nf">extract_hashtags</span><span class="p">(</span><span class="n">tweet_text</span><span class="p">):</span>
-    <span class="n">match_hashtag</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="s1">&#39;#\w+&#39;</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">extract_hashtags</span><span class="p">(</span><span class="n">tweet_text</span><span class="p">):</span>
+    <span class="n">match_hashtag</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="sa">r</span><span class="s1">'#\w+'</span><span class="p">)</span>
     <span class="n">hashtags_list</span> <span class="o">=</span> <span class="n">match_hashtag</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="n">tweet_text</span><span class="p">)</span>
     <span class="n">hashtags_list_without_hash_symbol</span> <span class="o">=</span> <span class="p">[</span><span class="n">hashtag</span><span class="p">[</span><span class="mi">1</span><span class="p">:]</span> <span class="k">for</span> <span class="n">hashtag</span> <span class="ow">in</span> <span class="n">hashtags_list</span><span class="p">]</span>
     <span class="k">return</span> <span class="n">hashtags_list_without_hash_symbol</span>
 
 <span class="c1"># Split hashtags. Based on Capital letter assumption</span>
-<span class="k">def</span> <span class="nf">get_words_from_hashtags</span><span class="p">(</span><span class="n">hashtag</span><span class="p">):</span>
-    <span class="n">expanded</span> <span class="o">=</span> <span class="p">[</span><span class="n">a</span> <span class="k">for</span> <span class="n">a</span> <span class="ow">in</span> <span class="n">re</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s1">&#39;([A-Z][a-z]+)&#39;</span><span class="p">,</span> <span class="n">hashtag</span><span class="p">)</span> <span class="k">if</span> <span class="n">a</span><span class="p">]</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">get_words_from_hashtags</span><span class="p">(</span><span class="n">hashtag</span><span class="p">):</span>
+    <span class="n">expanded</span> <span class="o">=</span> <span class="p">[</span><span class="n">a</span> <span class="k">for</span> <span class="n">a</span> <span class="ow">in</span> <span class="n">re</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s1">'([A-Z][a-z]+)'</span><span class="p">,</span> <span class="n">hashtag</span><span class="p">)</span> <span class="k">if</span> <span class="n">a</span><span class="p">]</span>
     <span class="k">return</span> <span class="n">expanded</span> <span class="c1"># If this is providing more words than probablistic approach (wordninja). Use this.</span>
 <span class="c1">### END SOLUTION</span>
 </pre></div>
+
 
      </div>
 </div>
@@ -14439,7 +14443,7 @@ a.anchor-link {
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[68]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[5]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="n">stopwords</span> <span class="o">=</span> <span class="nb">set</span><span class="p">(</span><span class="n">nltk</span><span class="o">.</span><span class="n">corpus</span><span class="o">.</span><span class="n">stopwords</span><span class="o">.</span><span class="n">words</span><span class="p">(</span><span class="s1">&#39;english&#39;</span><span class="p">))</span> <span class="o">|</span> <span class="nb">set</span><span class="p">([</span><span class="s2">&quot;http&quot;</span><span class="p">,</span> <span class="s2">&quot;co&quot;</span><span class="p">,</span> <span class="s2">&quot;rt&quot;</span><span class="p">,</span> <span class="s2">&quot;amp&quot;</span><span class="p">])</span> 
@@ -14450,8 +14454,7 @@ a.anchor-link {
 </div>
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="Question">Question<a class="anchor-link" href="#Question">&#182;</a></h3><p>In the function below, given a text, return preprocessed text such that:</p>
 <ul>
@@ -14484,37 +14487,37 @@ a.anchor-link {
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[69]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[6]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span><span class="c1"># Create class (instead of a function) so that we don&#39;t have to pass </span>
+<div class=" highlight hl-ipython3"><pre><span></span><span class="c1"># Create class (instead of a function) so that we don't have to pass </span>
 <span class="c1"># stopwords in every func call</span>
 
-<span class="k">class</span> <span class="nc">PreprocessTweets</span><span class="p">(</span><span class="nb">object</span><span class="p">):</span> 
+<span class="k">class</span><span class="w"> </span><span class="nc">PreprocessTweets</span><span class="p">(</span><span class="nb">object</span><span class="p">):</span> 
     
-    <span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">_stopwords</span><span class="o">=</span><span class="p">[]):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">_stopwords</span><span class="o">=</span><span class="p">[]):</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">stopwords</span> <span class="o">=</span> <span class="n">_stopwords</span>
         
-    <span class="k">def</span> <span class="fm">__call__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">tweet_text</span><span class="p">):</span> <span class="c1"># call this everytime an object of this class is instantiated</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__call__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">tweet_text</span><span class="p">):</span> <span class="c1"># call this everytime an object of this class is instantiated</span>
         <span class="c1">### BEGIN SOLUTION</span>
         <span class="n">hashtags</span> <span class="o">=</span> <span class="n">extract_hashtags</span><span class="p">(</span><span class="n">tweet_text</span><span class="p">)</span>
 
         <span class="c1"># Remove only 10 chars after t.co/  . Any thing else is meaningful</span>
-        <span class="n">t_dot_co_url_re</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="s1">&#39;https://t.co/\w</span><span class="si">{10}</span><span class="s1">&#39;</span><span class="p">)</span>
-        <span class="n">tweet_text_no_url</span> <span class="o">=</span> <span class="n">t_dot_co_url_re</span><span class="o">.</span><span class="n">sub</span><span class="p">(</span><span class="s1">&#39;&#39;</span><span class="p">,</span> <span class="n">tweet_text</span><span class="p">)</span>
+        <span class="n">t_dot_co_url_re</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="sa">r</span><span class="s1">'https://t.co/\w</span><span class="si">{10}</span><span class="s1">'</span><span class="p">)</span>
+        <span class="n">tweet_text_no_url</span> <span class="o">=</span> <span class="n">t_dot_co_url_re</span><span class="o">.</span><span class="n">sub</span><span class="p">(</span><span class="s1">''</span><span class="p">,</span> <span class="n">tweet_text</span><span class="p">)</span>
 
-        <span class="c1"># Remove, &#39;s e.g. teacher&#39;s =&gt; teacher</span>
-        <span class="n">re_for_removing_s</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="s2">&quot;(&#39;s)|(&#39;S)&quot;</span><span class="p">)</span> <span class="c1"># step 1</span>
-        <span class="n">tweet_text_no_s</span> <span class="o">=</span> <span class="n">re_for_removing_s</span><span class="o">.</span><span class="n">sub</span><span class="p">(</span><span class="s1">&#39;&#39;</span><span class="p">,</span> <span class="n">tweet_text_no_url</span><span class="p">)</span>
+        <span class="c1"># Remove, 's e.g. teacher's =&gt; teacher</span>
+        <span class="n">re_for_removing_s</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="s2">"('s)|('S)"</span><span class="p">)</span> <span class="c1"># step 1</span>
+        <span class="n">tweet_text_no_s</span> <span class="o">=</span> <span class="n">re_for_removing_s</span><span class="o">.</span><span class="n">sub</span><span class="p">(</span><span class="s1">''</span><span class="p">,</span> <span class="n">tweet_text_no_url</span><span class="p">)</span>
 
-        <span class="c1"># Remove apostrophe comma. e.g. won&#39;t =&gt; wont</span>
-        <span class="n">re_for_removing_apostrophe</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="s2">&quot;&#39;&quot;</span><span class="p">)</span> <span class="c1"># step 2</span>
-        <span class="n">tweet_text_no_apostrophe</span> <span class="o">=</span> <span class="n">re_for_removing_apostrophe</span><span class="o">.</span><span class="n">sub</span><span class="p">(</span><span class="s1">&#39;&#39;</span><span class="p">,</span> <span class="n">tweet_text_no_s</span><span class="p">)</span>
+        <span class="c1"># Remove apostrophe comma. e.g. won't =&gt; wont</span>
+        <span class="n">re_for_removing_apostrophe</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="s2">"'"</span><span class="p">)</span> <span class="c1"># step 2</span>
+        <span class="n">tweet_text_no_apostrophe</span> <span class="o">=</span> <span class="n">re_for_removing_apostrophe</span><span class="o">.</span><span class="n">sub</span><span class="p">(</span><span class="s1">''</span><span class="p">,</span> <span class="n">tweet_text_no_s</span><span class="p">)</span>
 
         <span class="n">tokenized_text</span> <span class="o">=</span> <span class="n">nltk</span><span class="o">.</span><span class="n">word_tokenize</span><span class="p">(</span><span class="n">tweet_text_no_apostrophe</span><span class="p">)</span>
         
         <span class="c1"># Keep only unicode chars</span>
-        <span class="n">re_for_removing_non_alphanumeric_chars</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="s2">&quot;[a-zA-Z0-9_]+&quot;</span><span class="p">)</span>
+        <span class="n">re_for_removing_non_alphanumeric_chars</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="s2">"[a-zA-Z0-9_]+"</span><span class="p">)</span>
         <span class="n">tokens_with_alphanumeric_words</span> <span class="o">=</span> <span class="p">[]</span>
         <span class="k">for</span> <span class="n">word</span> <span class="ow">in</span> <span class="n">tokenized_text</span><span class="p">:</span>
             <span class="n">words_with_alpha_numeric_chars</span> <span class="o">=</span> <span class="n">re_for_removing_non_alphanumeric_chars</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="n">word</span><span class="p">)</span>
@@ -14547,6 +14550,7 @@ a.anchor-link {
         <span class="c1">### END SOLUTION</span>
 </pre></div>
 
+
      </div>
 </div>
 </div>
@@ -14555,7 +14559,7 @@ a.anchor-link {
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[65]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[7]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="s2">&quot;  &gt;&gt;&gt;&gt;&gt; Testing Without Stopwords &lt;&lt;&lt;&lt;&lt; &quot;</span>
@@ -14740,7 +14744,7 @@ a.anchor-link {
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[78]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[8]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="c1"># Extract tweets text (raw features) and labels.</span>
@@ -14756,7 +14760,7 @@ a.anchor-link {
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[19]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[9]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="c1"># Preprocess features using preprocess.</span>
@@ -14771,7 +14775,7 @@ a.anchor-link {
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell   ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[75]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[10]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="c1"># Put preprocessed features and labels together again.</span>
@@ -14792,7 +14796,7 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 
     
-    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[75]:</div>
+    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[10]:</div>
 
 
 
@@ -14859,7 +14863,7 @@ a.anchor-link {
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[76]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[11]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="c1"># Split into train/test dataset.</span>
@@ -14875,7 +14879,7 @@ a.anchor-link {
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell   ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[77]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[12]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="c1"># This is how train set looks like.</span>
@@ -14895,7 +14899,7 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 
     
-    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[77]:</div>
+    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[12]:</div>
 
 
 
@@ -14924,28 +14928,28 @@ a.anchor-link {
   </thead>
   <tbody>
     <tr>
-      <th>756</th>
-      <td>[thank, you, to, krissy, community, champion, ...</td>
+      <th>741</th>
+      <td>[rt, dianajohnsonmp, how, strange, he, didn, t...</td>
       <td>Labour</td>
     </tr>
     <tr>
-      <th>433</th>
-      <td>[rt, lichfield_dc, only, a, few, more, day, of...</td>
-      <td>Conservative</td>
-    </tr>
-    <tr>
-      <th>1623</th>
-      <td>[thank, you, for, coming, to, visit, alex, a, ...</td>
+      <th>1211</th>
+      <td>[rt, nicdakin55, well, said, justinegreening, ...</td>
       <td>Labour</td>
     </tr>
     <tr>
-      <th>371</th>
-      <td>[rt, amandamilling, today, we, re, launching, ...</td>
-      <td>Conservative</td>
+      <th>810</th>
+      <td>[rt, chrisgpackham, we, are, so, very, very, c...</td>
+      <td>Labour</td>
     </tr>
     <tr>
-      <th>2851</th>
-      <td>[rt, scrumqueens, thread, there, a, massive, g...</td>
+      <th>1381</th>
+      <td>[rt, welcome2yorks, barnsley, south, yorkshire...</td>
+      <td>Labour</td>
+    </tr>
+    <tr>
+      <th>1559</th>
+      <td>[steveearle, deepest, love, and, sympathy, x]</td>
       <td>Labour</td>
     </tr>
   </tbody>
@@ -14959,8 +14963,7 @@ a.anchor-link {
 
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="Features-(TFIDF-Vectorization)">Features (TFIDF Vectorization)<a class="anchor-link" href="#Features-(TFIDF-Vectorization)">&#182;</a></h3><h3 id="Question">Question<a class="anchor-link" href="#Question">&#182;</a></h3><p>Create TFIDF matrix using <a href="https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.TfidfVectorizer.html">TfidfVectorizer of sklearn</a>.</p>
 <ol>
@@ -14972,7 +14975,7 @@ a.anchor-link {
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[107]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[13]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="k">def</span> <span class="nf">fit_TFIDF_vectorizer</span><span class="p">(</span><span class="n">train_data</span><span class="p">):</span>
@@ -15004,7 +15007,7 @@ a.anchor-link {
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[155]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[14]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="c1"># Extract Train tweets text</span>
@@ -15019,35 +15022,36 @@ a.anchor-link {
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[158]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[15]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="n">tfidf__</span> <span class="o">=</span> <span class="n">fit_TFIDF_vectorizer</span><span class="p">(</span><span class="n">train_corpus</span><span class="p">)</span>
 <span class="n">X_train__</span> <span class="o">=</span> <span class="n">tfidf__</span><span class="o">.</span><span class="n">transform</span><span class="p">(</span><span class="n">train_corpus</span><span class="p">)</span>
 <span class="n">test_</span><span class="o">.</span><span class="n">ok_</span> <span class="p">((</span><span class="n">X_train__</span><span class="o">.</span><span class="n">nonzero</span><span class="p">()[:</span><span class="mi">5</span><span class="p">][</span><span class="mi">0</span><span class="p">][</span><span class="o">-</span><span class="mi">15</span><span class="p">:]</span> <span class="o">==</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span>
     <span class="p">[</span>
-        <span class="mi">2942</span><span class="p">,</span> <span class="mi">2942</span><span class="p">,</span> <span class="mi">2942</span><span class="p">,</span> <span class="mi">2942</span><span class="p">,</span> <span class="mi">2942</span><span class="p">,</span> <span class="mi">2942</span><span class="p">,</span> 
-        <span class="mi">2942</span><span class="p">,</span> <span class="mi">2942</span><span class="p">,</span> <span class="mi">2942</span><span class="p">,</span> <span class="mi">2942</span><span class="p">,</span> <span class="mi">2943</span><span class="p">,</span>
-        <span class="mi">2943</span><span class="p">,</span> <span class="mi">2943</span><span class="p">,</span> <span class="mi">2943</span><span class="p">,</span> <span class="mi">2943</span>
+        <span class="mi">1530</span><span class="p">,</span> <span class="mi">1530</span><span class="p">,</span> <span class="mi">1530</span><span class="p">,</span> <span class="mi">1530</span><span class="p">,</span> <span class="mi">1530</span><span class="p">,</span> <span class="mi">1530</span><span class="p">,</span>
+        <span class="mi">1530</span><span class="p">,</span> <span class="mi">1530</span><span class="p">,</span> <span class="mi">1530</span><span class="p">,</span> <span class="mi">1530</span><span class="p">,</span> <span class="mi">1530</span><span class="p">,</span>
+        <span class="mi">1530</span><span class="p">,</span> <span class="mi">1530</span><span class="p">,</span> <span class="mi">1530</span><span class="p">,</span> <span class="mi">1530</span>
     <span class="p">]</span>
 <span class="p">))</span><span class="o">.</span><span class="n">all</span><span class="p">())</span>
 <span class="c1">### BEGIN HIDDEN TESTS</span>
 <span class="n">test_</span><span class="o">.</span><span class="n">ok_</span> <span class="p">((</span><span class="n">X_train__</span><span class="o">.</span><span class="n">nonzero</span><span class="p">()[</span><span class="o">-</span><span class="mi">100</span><span class="p">:][</span><span class="mi">0</span><span class="p">][</span><span class="o">-</span><span class="mi">100</span><span class="p">:]</span> <span class="o">==</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span>
     <span class="p">[</span>
-        <span class="mi">2939</span><span class="p">,</span> <span class="mi">2939</span><span class="p">,</span> <span class="mi">2939</span><span class="p">,</span> <span class="mi">2939</span><span class="p">,</span> <span class="mi">2939</span><span class="p">,</span> <span class="mi">2939</span><span class="p">,</span> <span class="mi">2939</span><span class="p">,</span> <span class="mi">2939</span><span class="p">,</span> <span class="mi">2939</span><span class="p">,</span> <span class="mi">2939</span><span class="p">,</span> <span class="mi">2939</span><span class="p">,</span>
-        <span class="mi">2939</span><span class="p">,</span> <span class="mi">2939</span><span class="p">,</span> <span class="mi">2939</span><span class="p">,</span> <span class="mi">2939</span><span class="p">,</span> <span class="mi">2939</span><span class="p">,</span> <span class="mi">2940</span><span class="p">,</span> <span class="mi">2940</span><span class="p">,</span> <span class="mi">2940</span><span class="p">,</span> <span class="mi">2940</span><span class="p">,</span> <span class="mi">2940</span><span class="p">,</span> <span class="mi">2940</span><span class="p">,</span>
-        <span class="mi">2940</span><span class="p">,</span> <span class="mi">2940</span><span class="p">,</span> <span class="mi">2940</span><span class="p">,</span> <span class="mi">2940</span><span class="p">,</span> <span class="mi">2940</span><span class="p">,</span> <span class="mi">2940</span><span class="p">,</span> <span class="mi">2940</span><span class="p">,</span> <span class="mi">2940</span><span class="p">,</span> <span class="mi">2940</span><span class="p">,</span> <span class="mi">2940</span><span class="p">,</span> <span class="mi">2940</span><span class="p">,</span>
-        <span class="mi">2940</span><span class="p">,</span> <span class="mi">2940</span><span class="p">,</span> <span class="mi">2940</span><span class="p">,</span> <span class="mi">2940</span><span class="p">,</span> <span class="mi">2940</span><span class="p">,</span> <span class="mi">2940</span><span class="p">,</span> <span class="mi">2941</span><span class="p">,</span> <span class="mi">2941</span><span class="p">,</span> <span class="mi">2941</span><span class="p">,</span> <span class="mi">2941</span><span class="p">,</span> <span class="mi">2941</span><span class="p">,</span>
-        <span class="mi">2941</span><span class="p">,</span> <span class="mi">2941</span><span class="p">,</span> <span class="mi">2941</span><span class="p">,</span> <span class="mi">2941</span><span class="p">,</span> <span class="mi">2941</span><span class="p">,</span> <span class="mi">2941</span><span class="p">,</span> <span class="mi">2941</span><span class="p">,</span> <span class="mi">2941</span><span class="p">,</span> <span class="mi">2941</span><span class="p">,</span> <span class="mi">2941</span><span class="p">,</span> <span class="mi">2941</span><span class="p">,</span>
-        <span class="mi">2941</span><span class="p">,</span> <span class="mi">2941</span><span class="p">,</span> <span class="mi">2941</span><span class="p">,</span> <span class="mi">2941</span><span class="p">,</span> <span class="mi">2941</span><span class="p">,</span> <span class="mi">2941</span><span class="p">,</span> <span class="mi">2941</span><span class="p">,</span> <span class="mi">2941</span><span class="p">,</span> <span class="mi">2941</span><span class="p">,</span> <span class="mi">2941</span><span class="p">,</span> <span class="mi">2941</span><span class="p">,</span>
-        <span class="mi">2941</span><span class="p">,</span> <span class="mi">2941</span><span class="p">,</span> <span class="mi">2941</span><span class="p">,</span> <span class="mi">2941</span><span class="p">,</span> <span class="mi">2941</span><span class="p">,</span> <span class="mi">2941</span><span class="p">,</span> <span class="mi">2942</span><span class="p">,</span> <span class="mi">2942</span><span class="p">,</span> <span class="mi">2942</span><span class="p">,</span> <span class="mi">2942</span><span class="p">,</span> <span class="mi">2942</span><span class="p">,</span>
-        <span class="mi">2942</span><span class="p">,</span> <span class="mi">2942</span><span class="p">,</span> <span class="mi">2942</span><span class="p">,</span> <span class="mi">2942</span><span class="p">,</span> <span class="mi">2942</span><span class="p">,</span> <span class="mi">2942</span><span class="p">,</span> <span class="mi">2942</span><span class="p">,</span> <span class="mi">2942</span><span class="p">,</span> <span class="mi">2942</span><span class="p">,</span> <span class="mi">2942</span><span class="p">,</span> <span class="mi">2942</span><span class="p">,</span>
-        <span class="mi">2942</span><span class="p">,</span> <span class="mi">2942</span><span class="p">,</span> <span class="mi">2942</span><span class="p">,</span> <span class="mi">2942</span><span class="p">,</span> <span class="mi">2942</span><span class="p">,</span> <span class="mi">2942</span><span class="p">,</span> <span class="mi">2942</span><span class="p">,</span> <span class="mi">2943</span><span class="p">,</span> <span class="mi">2943</span><span class="p">,</span> <span class="mi">2943</span><span class="p">,</span> <span class="mi">2943</span><span class="p">,</span>
-        <span class="mi">2943</span>
+        <span class="mi">1524</span><span class="p">,</span> <span class="mi">1524</span><span class="p">,</span> <span class="mi">1524</span><span class="p">,</span> <span class="mi">1525</span><span class="p">,</span> <span class="mi">1525</span><span class="p">,</span> <span class="mi">1525</span><span class="p">,</span> <span class="mi">1525</span><span class="p">,</span> <span class="mi">1525</span><span class="p">,</span> <span class="mi">1525</span><span class="p">,</span> <span class="mi">1525</span><span class="p">,</span> <span class="mi">1525</span><span class="p">,</span>
+        <span class="mi">1525</span><span class="p">,</span> <span class="mi">1525</span><span class="p">,</span> <span class="mi">1525</span><span class="p">,</span> <span class="mi">1525</span><span class="p">,</span> <span class="mi">1525</span><span class="p">,</span> <span class="mi">1525</span><span class="p">,</span> <span class="mi">1525</span><span class="p">,</span> <span class="mi">1525</span><span class="p">,</span> <span class="mi">1525</span><span class="p">,</span> <span class="mi">1525</span><span class="p">,</span> <span class="mi">1525</span><span class="p">,</span>
+        <span class="mi">1525</span><span class="p">,</span> <span class="mi">1526</span><span class="p">,</span> <span class="mi">1527</span><span class="p">,</span> <span class="mi">1527</span><span class="p">,</span> <span class="mi">1527</span><span class="p">,</span> <span class="mi">1527</span><span class="p">,</span> <span class="mi">1527</span><span class="p">,</span> <span class="mi">1527</span><span class="p">,</span> <span class="mi">1527</span><span class="p">,</span> <span class="mi">1527</span><span class="p">,</span> <span class="mi">1527</span><span class="p">,</span>
+        <span class="mi">1527</span><span class="p">,</span> <span class="mi">1527</span><span class="p">,</span> <span class="mi">1527</span><span class="p">,</span> <span class="mi">1527</span><span class="p">,</span> <span class="mi">1527</span><span class="p">,</span> <span class="mi">1527</span><span class="p">,</span> <span class="mi">1527</span><span class="p">,</span> <span class="mi">1527</span><span class="p">,</span> <span class="mi">1527</span><span class="p">,</span> <span class="mi">1527</span><span class="p">,</span> <span class="mi">1527</span><span class="p">,</span>
+        <span class="mi">1527</span><span class="p">,</span> <span class="mi">1527</span><span class="p">,</span> <span class="mi">1528</span><span class="p">,</span> <span class="mi">1528</span><span class="p">,</span> <span class="mi">1528</span><span class="p">,</span> <span class="mi">1528</span><span class="p">,</span> <span class="mi">1528</span><span class="p">,</span> <span class="mi">1528</span><span class="p">,</span> <span class="mi">1528</span><span class="p">,</span> <span class="mi">1528</span><span class="p">,</span> <span class="mi">1528</span><span class="p">,</span>
+        <span class="mi">1528</span><span class="p">,</span> <span class="mi">1529</span><span class="p">,</span> <span class="mi">1529</span><span class="p">,</span> <span class="mi">1529</span><span class="p">,</span> <span class="mi">1529</span><span class="p">,</span> <span class="mi">1529</span><span class="p">,</span> <span class="mi">1529</span><span class="p">,</span> <span class="mi">1529</span><span class="p">,</span> <span class="mi">1529</span><span class="p">,</span> <span class="mi">1529</span><span class="p">,</span> <span class="mi">1529</span><span class="p">,</span>
+        <span class="mi">1529</span><span class="p">,</span> <span class="mi">1529</span><span class="p">,</span> <span class="mi">1529</span><span class="p">,</span> <span class="mi">1529</span><span class="p">,</span> <span class="mi">1529</span><span class="p">,</span> <span class="mi">1529</span><span class="p">,</span> <span class="mi">1529</span><span class="p">,</span> <span class="mi">1529</span><span class="p">,</span> <span class="mi">1529</span><span class="p">,</span> <span class="mi">1529</span><span class="p">,</span> <span class="mi">1530</span><span class="p">,</span>
+        <span class="mi">1530</span><span class="p">,</span> <span class="mi">1530</span><span class="p">,</span> <span class="mi">1530</span><span class="p">,</span> <span class="mi">1530</span><span class="p">,</span> <span class="mi">1530</span><span class="p">,</span> <span class="mi">1530</span><span class="p">,</span> <span class="mi">1530</span><span class="p">,</span> <span class="mi">1530</span><span class="p">,</span> <span class="mi">1530</span><span class="p">,</span> <span class="mi">1530</span><span class="p">,</span> <span class="mi">1530</span><span class="p">,</span>
+        <span class="mi">1530</span><span class="p">,</span> <span class="mi">1530</span><span class="p">,</span> <span class="mi">1530</span><span class="p">,</span> <span class="mi">1530</span><span class="p">,</span> <span class="mi">1530</span><span class="p">,</span> <span class="mi">1530</span><span class="p">,</span> <span class="mi">1530</span><span class="p">,</span> <span class="mi">1530</span><span class="p">,</span> <span class="mi">1530</span><span class="p">,</span> <span class="mi">1530</span><span class="p">,</span> <span class="mi">1530</span><span class="p">,</span>
+        <span class="mi">1530</span>
     <span class="p">]</span>
 <span class="p">))</span><span class="o">.</span><span class="n">all</span><span class="p">())</span>
 <span class="c1">### END HIDDEN TESTS</span>
 </pre></div>
+
 
      </div>
 </div>
@@ -15057,7 +15061,7 @@ a.anchor-link {
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[159]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[16]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="n">tfidf</span> <span class="o">=</span> <span class="n">fit_TFIDF_vectorizer</span><span class="p">(</span><span class="n">train_corpus</span><span class="p">)</span>
@@ -15071,7 +15075,7 @@ a.anchor-link {
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell   ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[157]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[17]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="c1"># In the transform method, actual TFIDF matrix will be created.</span>
@@ -15095,13 +15099,13 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 
     
-    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[157]:</div>
+    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[17]:</div>
 
 
 
 
 <div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain">
-<pre>[0, 1, 0, 1, 0]</pre>
+<pre>[0, 0, 0, 0, 0]</pre>
 </div>
 
 </div>
@@ -15113,7 +15117,7 @@ a.anchor-link {
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[33]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[18]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="c1"># Instantiate a SVC.</span>
@@ -15128,7 +15132,7 @@ a.anchor-link {
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell   ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[34]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[19]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="c1"># Train the classifier on train data.</span>
@@ -15148,7 +15152,7 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 
     
-    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[34]:</div>
+    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[19]:</div>
 
 
 
@@ -15166,12 +15170,13 @@ a.anchor-link {
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell   ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[89]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[20]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span><span class="c1"># Performance (R2 score) on train data.</span>
+<div class=" highlight hl-ipython3"><pre><span></span><span class="c1"># Performance (accuracy) on train data.</span>
 <span class="n">clf</span><span class="o">.</span><span class="n">score</span><span class="p">(</span><span class="n">X_train</span><span class="p">,</span> <span class="n">y_train</span><span class="p">)</span> 
 </pre></div>
+
 
      </div>
 </div>
@@ -15186,13 +15191,13 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 
     
-    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[89]:</div>
+    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[20]:</div>
 
 
 
 
 <div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain">
-<pre>0.9925271739130435</pre>
+<pre>0.9908556499020248</pre>
 </div>
 
 </div>
@@ -15204,7 +15209,7 @@ a.anchor-link {
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[88]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[21]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="c1"># Make TFIDF features of test data.</span>
@@ -15222,12 +15227,13 @@ a.anchor-link {
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell   ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[38]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[22]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span><span class="c1"># Performance (R2 score) on test data.</span>
+<div class=" highlight hl-ipython3"><pre><span></span><span class="c1"># Performance (accuracy) on test data.</span>
 <span class="n">clf</span><span class="o">.</span><span class="n">score</span><span class="p">(</span><span class="n">X_test</span><span class="p">,</span> <span class="n">y_test</span><span class="p">)</span> <span class="c1"># Highest possible = 1</span>
 </pre></div>
+
 
      </div>
 </div>
@@ -15242,13 +15248,13 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 
     
-    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[38]:</div>
+    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[22]:</div>
 
 
 
 
 <div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain">
-<pre>0.8173076923076923</pre>
+<pre>0.7232472324723247</pre>
 </div>
 
 </div>
@@ -15260,7 +15266,7 @@ a.anchor-link {
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[90]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[23]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="n">y_pred</span> <span class="o">=</span> <span class="n">clf</span><span class="o">.</span><span class="n">predict</span><span class="p">(</span><span class="n">X_test</span><span class="p">)</span>
@@ -15274,7 +15280,7 @@ a.anchor-link {
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell   ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[93]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[24]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="c1"># Accuracy on test data.</span>
@@ -15294,13 +15300,13 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 
     
-    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[93]:</div>
+    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[24]:</div>
 
 
 
 
 <div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain">
-<pre>0.8173076923076923</pre>
+<pre>0.7232472324723247</pre>
 </div>
 
 </div>
@@ -15309,27 +15315,12 @@ a.anchor-link {
 
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <p><code>Remarks:</code>
-The classifier, for example, may learn that if a tweet mentions something negative about Boris Jhonson ('Conservative' party ), then it's more likely the author of that tweet is <code>not</code> of 'Conservative' party. It learned all that from the training examples with labels we provided. And the classifier's prediction is correct about $~82\%$ of the times.</p>
+The classifier, for example, may learn that if a tweet mentions something negative about Boris Jhonson ('Conservative' party ), then it's more likely the author of that tweet is <code>not</code> of 'Conservative' party. It learned all that from the training examples with labels we provided. And the classifier's prediction is correct about $~72\%$ of the times.</p>
 
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[&nbsp;]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span> 
-</pre></div>
-
-     </div>
-</div>
-</div>
-</div>
-
 </div>
 </body>
 

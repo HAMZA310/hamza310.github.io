@@ -14267,7 +14267,7 @@ a.anchor-link {
 <div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[45]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[1]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="kn">from</span> <span class="nn">sklearn.metrics</span> <span class="kn">import</span> <span class="n">confusion_matrix</span>
@@ -14283,34 +14283,17 @@ a.anchor-link {
 </div>
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h1 id="Classification">Classification<a class="anchor-link" href="#Classification">&#182;</a></h1><p>In this tutorial and the one following this we'll learn about classification ie. given an input determine whether it belongs to class A or B etc. Contrast this with linear regression we leared in the previous tutorial. In Linear regression our ML algorithm was predicting a real number as output e.g. stock price. Here, in classification our ML algorithm will predict a discrete class e.g. the input image is of a dog or the input prices suggest this is a 'market entry point (buy stocks)- output is a discrete class not a real number.</p>
 
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[&nbsp;]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span> 
-</pre></div>
-
-     </div>
-</div>
-</div>
-</div>
-
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="CIFAR-10">CIFAR-10<a class="anchor-link" href="#CIFAR-10">&#182;</a></h3><p>CIFAR-10. One popular toy image classification dataset is the CIFAR-10 dataset. This dataset consists of 60,000 tiny images that are 32 pixels high and wide. Each image is labeled with one of 10 classes (for example “airplane, automobile, bird, etc”). These 60,000 images are partitioned into a training set of 50,000 images and a test set of 10,000 images. In the image below you can see 10 random example images from each one of the 10 classes:</p>
 
 </div>
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="Nearest-neighbour">Nearest neighbour<a class="anchor-link" href="#Nearest-neighbour">&#182;</a></h3><p>Suppose now that we are given the CIFAR-10 training set of 50,000 images (5,000 images for every one of the labels), and we wish to label the remaining 10,000. The nearest neighbor classifier will take a test image, compare it to every single one of the training images, and predict the label of the closest training image</p>
 <p>Observe the image belwo:
@@ -14318,28 +14301,12 @@ a.anchor-link {
 <p>In the image above and on the right you can see an example result of such a procedure for 10 example test images. Notice that in only about 3 out of 10 examples an image of the same class is retrieved, while in the other 7 examples this is not the case. For example, in the 8th row the nearest training image to the horse head is a red car, presumably due to the strong black background. As a result, this image of a horse would in this case be mislabeled as a car.</p>
 
 </div>
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="Distance-between-two-images:">Distance between two images:<a class="anchor-link" href="#Distance-between-two-images:">&#182;</a></h3><p>We can use L1 distance or L2 distance to measure distance between two images.</p>
 
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[&nbsp;]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span> 
-</pre></div>
-
-     </div>
-</div>
-</div>
-</div>
-
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <p>Let us copy the snippet from previous tutorial:</p>
 <h3 id="ML-Algorithms-General-Form:">ML Algorithms General Form:<a class="anchor-link" href="#ML-Algorithms-General-Form:">&#182;</a></h3><p>We can write about every machine learning algorithm that exists in the following canonical form: the goal of any machine learning algorithm is to find the parameters that minimize the average of losses on the data. This problem is written formally as:</p>
@@ -14350,15 +14317,14 @@ Logistic loss is one such loss commonly used in classification.</p>
 <h2 id="Logistic-loss-for-Logistic-Regression:">Logistic loss for Logistic Regression:<a class="anchor-link" href="#Logistic-loss-for-Logistic-Regression:">&#182;</a></h2>$$l_{logistic}(h_{\theta}(x),y)= log(1+exp(−h_{\theta}(x)⋅y))$$<p>For large positive values of $exp(−h_{\theta}(x)⋅y))$ will be very close to zero, so the loss will approach zero; for large negative values $exp(−h_{\theta}(x)⋅y))$ loss increases approximately linearly.</p>
 
 </div>
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="Plot">Plot<a class="anchor-link" href="#Plot">&#182;</a></h3>
 </div>
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[6]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[2]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="kn">import</span> <span class="nn">numpy</span> <span class="k">as</span> <span class="nn">np</span>
@@ -14373,7 +14339,7 @@ Logistic loss is one such loss commonly used in classification.</p>
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell   ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[7]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[3]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="n">hy</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="o">-</span><span class="mi">3</span><span class="p">,</span><span class="mi">3</span><span class="p">,</span><span class="mi">1000</span><span class="p">)</span>
@@ -14381,10 +14347,11 @@ Logistic loss is one such loss commonly used in classification.</p>
 <span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">hy</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">log</span><span class="p">(</span><span class="mi">1</span><span class="o">+</span><span class="n">np</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="o">-</span><span class="n">hy</span><span class="p">)))</span>  <span class="c1">#logistic loss</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">xlim</span><span class="p">([</span><span class="o">-</span><span class="mi">3</span><span class="p">,</span><span class="mi">3</span><span class="p">])</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">ylim</span><span class="p">([</span><span class="o">-</span><span class="mf">0.05</span><span class="p">,</span> <span class="mi">5</span><span class="p">])</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">&quot;Loss&quot;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">&quot;$h_θ(x) \cdot y$&quot;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">([</span><span class="s1">&#39;Zero-one&#39;</span><span class="p">,</span> <span class="s1">&#39;Logistic&#39;</span><span class="p">])</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">"Loss"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="sa">r</span><span class="s2">"$h_θ(x) \cdot y$"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">([</span><span class="s1">'Zero-one'</span><span class="p">,</span> <span class="s1">'Logistic'</span><span class="p">])</span>
 </pre></div>
+
 
      </div>
 </div>
@@ -14399,13 +14366,13 @@ Logistic loss is one such loss commonly used in classification.</p>
 <div class="jp-OutputArea-child">
 
     
-    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[7]:</div>
+    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[3]:</div>
 
 
 
 
 <div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain">
-<pre>&lt;matplotlib.legend.Legend at 0x7fc1a43ab400&gt;</pre>
+<pre>&lt;matplotlib.legend.Legend at 0x112cb7ad0&gt;</pre>
 </div>
 
 </div>
@@ -14419,8 +14386,7 @@ Logistic loss is one such loss commonly used in classification.</p>
 
 
 <div class="jp-RenderedImage jp-OutputArea-output ">
-<img src="data:image/png;base64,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
-"
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAi4AAAG2CAYAAABYlw1sAAAAOnRFWHRTb2Z0d2FyZQBNYXRwbG90bGliIHZlcnNpb24zLjExLjIsIGh0dHBzOi8vbWF0cGxvdGxpYi5vcmcvgI3uAAAAAAlwSFlzAAAPYQAAD2EBqD+naQAAQV1JREFUeJzt3Qd0VVXaxvEnHQIk9CZNEBSkKL1XqYogCAIKiCBYRixjG8XuDDqon45YEBELiAoiCCgoRTooTZCqIBAQCDWhpt5v7XNyQwIB0889yf+31lk3t++cBO6Tvd+9t5/H4/EIAADABfydbgAAAEB6EVwAAIBrEFwAAIBrEFwAAIBrEFwAAIBrEFwAAIBrEFwAAIBrEFwAAIBrEFwAAIBrBDr1xmfPnlWjRo0uuv3f//63evTo4UibAACAb/Nzasn/U6dOqUiRIpo8ebLq1q2bfHuFChVUtGhRJ5oEAAB8nGM9Ll5Vq1ZV7dq1nW4GAABwAcd7XBo2bGhdr1atmkaMGKF27do50RwAAOACjva4tGrVSiNHjlS5cuX0/fffq1OnTvrwww81ePDgNB8fExNjHV6JiYk6duyYSpQoIT8/v1xsOQAAyCzTZ3Ly5EmVL19e/v4ZnCfkcUhiYqInPj4+1W0PPfSQp0yZMpd8znPPPWd6hzg4B/wO8DvA7wC/A/wOyP3nICIiIsP5wbGhorTMmDFDt9xyiw4fPqySJUv+bY9LVFSUKlWqpIiICIWFheVyawEAQGZER0erYsWKOnHihMLDw91VnJvSvn37FBAQoNDQ0DTvDwkJsY4LmdBCcAEAwF0yU+bh2AJ006ZN008//ZR8fdOmTRo9erR69+59yeACAADyN8eCS7169TRmzBgVK1bMGu4xi9GZhedMcS4AAIBPDRVVr15dc+bMsaZFHz161Fp4zgwTAQAA+GyNS+HCha0DAACvhIQExcXFcUJcKigoKMc6IxwPLgAAeJmJrgcPHrRmm8DdihYtqrJly2b7OmsEFwCAz/CGltKlS1sTNVhc1J3h88yZM4qMjLSum0VmsxPBBQDgM8ND3tBiVkSHexUsWNC6NOHF/Dyzc9jIsVlFAACk5K1pYUmMvCE0aWmT7K5VIrgAAHwKw0N5g18O7SFIcAEAAK5BjQsAAFnwxhtvaMuWLZe8f+TIkapbty7nOJsQXAAAyIKaNWumuV/eu+++a21n88ADD3B+sxHBBQCALOjatetFt3355Zdav3693nzzTWuLm5RThWfOnKnFixerQIECatu2rTp37px8//bt263tcMzefWYLnD179ujRRx/VVVddZW1E/Omnn1qXV155pYYMGaKSJUv+bfu877lo0SIFBgZa79epU6fk+8+ePWuFqyeffFJLly7Vxo0brfVXhg8fbm3Lk9KyZcs0e/Zsq+C2QYMG6tevn/z9c7fqhBoXAACy0YYNG3TXXXfpzjvv1IMPPpgqQNx666165plnrGBgemnuvvtuPf7448mPOXDggCZMmKDmzZvr2LFjVjgoUqSItm3bpjp16mjVqlVWiPnuu++s4Sfz+L9z7733Wu9jppibsNSrVy+98MILyffHxMRY79mhQwetXLlSVapUsYJOy5YtFR8fn/w485zbbrvNeo0rrrhCr7/+uhXazPeVqzwuFhUVZc6WdQkAcLezZ896tmzZYl16JSYmek7HxOX6Yd43MyIjIz2VK1f2NGnSxHPu3LlU902aNMlTqVIlz6lTp5Jv27Ztm8ff39+za9cu6/qiRYusz7VPP/001XN79Ojh6dy5c/L1+Ph4T7169TwjRoy4bHvWrVvn8fPz86xcuTL5tqlTp3qCg4M9e/bssa4fP37ces9nn302+TGHDx+2nrdkyRLr+qZNmzxBQUHJ7TROnjzpKVWqlGfGjBnp/nlmx+c3Q0UAAJ91Ni5BtZ6dl+vvu+XFzgoNzthHpBk+6dOnj2JjYzV9+nSFhISkut8MsZg9fP75z39avRTewyzOZoZnzPDPpYaffvrpJ7311lvJ181zzDDNJ598ctk2mSGpypUrq2nTpsm39e7dWwMHDrR6VypVqpR8+w033JD8tRmCMj00ZljKMJsim3VZXn311eQeFm/bTQ9Tjx49lFsILgAAZAMzLGSGckxYKF++/EX3HzlyxBoiatiwYarbmzRpotq1a1+0z0/KoZyoqKiL6llKliypQ4cOJV83Q05meMkwwz2jRo2yVq698HlmfRUTSlI+N+Vqt14mlJjVjL1tDw8Pv6jtjRs3zvUZUwQXAIDPKhgUYPV+OPG+GWEKad977z1NnDjRCiJpMXUhplZl2LBhGXpt03Njls03hbopmespe0yuv/56nT592vq6VKlS1mXFihW1d+9eq3fEuyDcuXPnrNCS8rl/x7T9+PHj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"
 >
 </div>
 
@@ -14430,30 +14396,14 @@ Logistic loss is one such loss commonly used in classification.</p>
 
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <p>logistic loss is continuously differentiable and always strictly positive.</p>
 
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[&nbsp;]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span> 
-</pre></div>
-
-     </div>
-</div>
-</div>
-</div>
-
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
-<h3 id="Iris-Dataset">Iris Dataset<a class="anchor-link" href="#Iris-Dataset">&#182;</a></h3><p>Let's load <a href="https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_iris.html#sklearn-datasets-load-iris">iris dataset</a> form sklearn. There are 3 classes (labels) in this dataset. See this <a href="https://scikit-learn.org/stable/datasets/index.html#iris-plants-dataset">guide</a> for more information on dataset.</p>
+<h3 id="Iris-Dataset">Iris Dataset<a class="anchor-link" href="#Iris-Dataset">&#182;</a></h3><p>Let's load <a href="https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_iris.html#sklearn-datasets-load-iris">iris dataset</a> form sklearn. There are 3 classes (labels) in this dataset. See this <a href="https://scikit-learn.org/stable/datasets/toy_dataset.html#iris-plants-dataset">guide</a> for more information on dataset.</p>
 <p>We'll use this dataset in this tutorial and the one following this one.</p>
 <p>This is an easier to learn small dataset in which you'll get very good accuracy.</p>
 
@@ -14461,7 +14411,7 @@ Logistic loss is one such loss commonly used in classification.</p>
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[7]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[4]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="n">iris</span> <span class="o">=</span> <span class="n">load_iris</span><span class="p">()</span>
@@ -14475,7 +14425,7 @@ Logistic loss is one such loss commonly used in classification.</p>
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[11]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[5]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="n">features</span> <span class="o">=</span> <span class="n">iris</span><span class="o">.</span><span class="n">data</span>
@@ -14491,10 +14441,252 @@ Logistic loss is one such loss commonly used in classification.</p>
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell   ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[12]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[6]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="n">labels_names</span>
+</pre></div>
+
+     </div>
+</div>
+</div>
+</div>
+
+<div class="jp-Cell-outputWrapper">
+
+
+<div class="jp-OutputArea jp-Cell-outputArea">
+
+<div class="jp-OutputArea-child">
+
+    
+    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[6]:</div>
+
+
+
+
+<div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain">
+<pre>[&#39;sepal length (cm)&#39;,
+ &#39;sepal width (cm)&#39;,
+ &#39;petal length (cm)&#39;,
+ &#39;petal width (cm)&#39;]</pre>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
+<h3 id="Train/Test-Split">Train/Test Split<a class="anchor-link" href="#Train/Test-Split">&#182;</a></h3><p>Use sklearn as in previous tutorial.</p>
+
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
+<div class="jp-Cell-inputWrapper">
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[7]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+     <div class="CodeMirror cm-s-jupyter">
+<div class=" highlight hl-ipython3"><pre><span></span><span class="n">x_train</span><span class="p">,</span> <span class="n">x_test</span><span class="p">,</span> <span class="n">y_train</span><span class="p">,</span> <span class="n">y_test</span> <span class="o">=</span> <span class="n">train_test_split</span><span class="p">(</span><span class="n">features</span><span class="p">,</span> <span class="n">labels</span><span class="p">,</span>\
+                                                    <span class="n">test_size</span><span class="o">=.</span><span class="mi">3</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="mi">32</span><span class="p">)</span>
+</pre></div>
+
+     </div>
+</div>
+</div>
+</div>
+
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
+<h3 id="Implement-Logistic-Regression-using-sklearn">Implement Logistic Regression using sklearn<a class="anchor-link" href="#Implement-Logistic-Regression-using-sklearn">&#182;</a></h3><p>The interface of classes is pretty uniform in sklearn. You'll notice similarities with linear regression in the previous tutorial.</p>
+
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell   ">
+<div class="jp-Cell-inputWrapper">
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[8]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+     <div class="CodeMirror cm-s-jupyter">
+<div class=" highlight hl-ipython3"><pre><span></span><span class="n">logisticRegr</span> <span class="o">=</span> <span class="n">LogisticRegression</span><span class="p">(</span><span class="n">max_iter</span><span class="o">=</span><span class="mi">140</span><span class="p">)</span> <span class="c1"># sklearn func- imported above</span>
+<span class="n">logisticRegr</span><span class="o">.</span><span class="n">fit</span><span class="p">(</span><span class="n">x_train</span><span class="p">,</span> <span class="n">y_train</span><span class="p">)</span> 
+</pre></div>
+
+     </div>
+</div>
+</div>
+</div>
+
+<div class="jp-Cell-outputWrapper">
+
+
+<div class="jp-OutputArea jp-Cell-outputArea">
+
+<div class="jp-OutputArea-child">
+
+    
+    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[8]:</div>
+
+
+
+
+<div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain">
+<pre>LogisticRegression(max_iter=140)</pre>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
+<p>Notice the parameter max_iter=140-  default value is 100. Read the <a href="https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html#sklearn-linear-model-logisticregression">documentation</a> for more information on solvers.</p>
+
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell   ">
+<div class="jp-Cell-inputWrapper">
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[9]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+     <div class="CodeMirror cm-s-jupyter">
+<div class=" highlight hl-ipython3"><pre><span></span><span class="n">y_pred</span> <span class="o">=</span> <span class="n">logisticRegr</span><span class="o">.</span><span class="n">predict</span><span class="p">(</span><span class="n">x_test</span><span class="p">)</span> <span class="c1"># Predict on test data</span>
+<span class="n">y_pred</span>
+</pre></div>
+
+     </div>
+</div>
+</div>
+</div>
+
+<div class="jp-Cell-outputWrapper">
+
+
+<div class="jp-OutputArea jp-Cell-outputArea">
+
+<div class="jp-OutputArea-child">
+
+    
+    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[9]:</div>
+
+
+
+
+<div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain">
+<pre>array([1, 0, 0, 1, 2, 2, 0, 0, 1, 0, 1, 2, 1, 1, 2, 2, 1, 2, 1, 0, 0, 2,
+       2, 0, 0, 1, 0, 2, 0, 0, 1, 0, 0, 2, 1, 0, 0, 2, 2, 1, 0, 2, 0, 2,
+       0])</pre>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell   ">
+<div class="jp-Cell-inputWrapper">
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[10]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+     <div class="CodeMirror cm-s-jupyter">
+<div class=" highlight hl-ipython3"><pre><span></span><span class="n">logisticRegr</span><span class="o">.</span><span class="n">score</span><span class="p">(</span><span class="n">x_test</span><span class="p">,</span> <span class="n">y_test</span><span class="p">)</span> <span class="c1"># accuracy=1.</span>
+</pre></div>
+
+
+     </div>
+</div>
+</div>
+</div>
+
+<div class="jp-Cell-outputWrapper">
+
+
+<div class="jp-OutputArea jp-Cell-outputArea">
+
+<div class="jp-OutputArea-child">
+
+    
+    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[10]:</div>
+
+
+
+
+<div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain">
+<pre>1.0</pre>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
+<h3 id="Accuracy">Accuracy<a class="anchor-link" href="#Accuracy">&#182;</a></h3><p>Accuracy is number of correct predictions to the total number of examples/datapoints/samples.
+Note that good accuracy is not always a warrant for a good classifier. For example, for a binary classification task on a dataset with unbalanced distribution of classes (your dataset has 998 images on horses and 2 images of camels), you can simply create a classifier with very good accuracy with one line of code:</p>
+<div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">classifier</span><span class="p">(</span><span class="n">data</span><span class="p">):</span>
+    <span class="k">return</span> <span class="s1">&#39;horse&#39;</span>
+</pre></div>
+<p>This- useless- classifier will get correct predictions 99.8% of the times. There is another way to get a better picture of usefuless of a classifier.</p>
+<p>Let's compute accuracy of our iris dataset (test set).</p>
+
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell   ">
+<div class="jp-Cell-inputWrapper">
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[11]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+     <div class="CodeMirror cm-s-jupyter">
+<div class=" highlight hl-ipython3"><pre><span></span><span class="n">accuracy_score</span><span class="p">(</span><span class="n">y_test</span><span class="p">,</span> <span class="n">y_pred</span><span class="p">)</span> <span class="c1"># Accuracy is 100.</span>
+</pre></div>
+
+     </div>
+</div>
+</div>
+</div>
+
+<div class="jp-Cell-outputWrapper">
+
+
+<div class="jp-OutputArea jp-Cell-outputArea">
+
+<div class="jp-OutputArea-child">
+
+    
+    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[11]:</div>
+
+
+
+
+<div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain">
+<pre>1.0</pre>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
+<h3 id="Confusion-Matrix-(To-evaluate-the-accuracy-of-a-classification)">Confusion Matrix (To evaluate the accuracy of a classification)<a class="anchor-link" href="#Confusion-Matrix-(To-evaluate-the-accuracy-of-a-classification)">&#182;</a></h3><p><a href="https://en.wikipedia.org/wiki/Confusion_matrix">Confusion Matrix</a> is matrix layout in which each row represents the instances in an actual class while each column represents the instances in a predicted class. Specifically, each element $C_{i,j}$ is equal to the number of observations known to be in group i and predicted to be in group j.</p>
+<p>See <a href="https://scikit-learn.org/stable/modules/generated/sklearn.metrics.confusion_matrix.html#sklearn-metrics-confusion-matrix">Confusion Matrix Sklearn</a> for more information.</p>
+<p>Think of an example for better understanding.</p>
+<p>Let's implement confusion matrix using sklearn.</p>
+
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell   ">
+<div class="jp-Cell-inputWrapper">
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[12]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+     <div class="CodeMirror cm-s-jupyter">
+<div class=" highlight hl-ipython3"><pre><span></span><span class="n">confusion_matrix</span><span class="p">(</span><span class="n">y_test</span><span class="p">,</span> <span class="n">y_pred</span><span class="p">)</span> <span class="c1"># a diagnoal matrix in our case. Why?</span>
 </pre></div>
 
      </div>
@@ -14516,298 +14708,6 @@ Logistic loss is one such loss commonly used in classification.</p>
 
 
 <div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain">
-<pre>[&#39;sepal length (cm)&#39;,
- &#39;sepal width (cm)&#39;,
- &#39;petal length (cm)&#39;,
- &#39;petal width (cm)&#39;]</pre>
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
-<h3 id="Train/Test-Split">Train/Test Split<a class="anchor-link" href="#Train/Test-Split">&#182;</a></h3><p>Use sklearn as in previous tutorial.</p>
-
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[46]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span><span class="n">x_train</span><span class="p">,</span> <span class="n">x_test</span><span class="p">,</span> <span class="n">y_train</span><span class="p">,</span> <span class="n">y_test</span> <span class="o">=</span> <span class="n">train_test_split</span><span class="p">(</span><span class="n">features</span><span class="p">,</span> <span class="n">labels</span><span class="p">,</span>\
-                                                    <span class="n">test_size</span><span class="o">=.</span><span class="mi">3</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="mi">32</span><span class="p">)</span>
-</pre></div>
-
-     </div>
-</div>
-</div>
-</div>
-
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[&nbsp;]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span> 
-</pre></div>
-
-     </div>
-</div>
-</div>
-</div>
-
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
-<h3 id="Implement-Logistic-Regression-using-sklearn">Implement Logistic Regression using sklearn<a class="anchor-link" href="#Implement-Logistic-Regression-using-sklearn">&#182;</a></h3><p>The interface of classes is pretty uniform in sklearn. You'll notice similarities with linear regression in the previous tutorial.</p>
-
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell   ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[36]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span><span class="n">logisticRegr</span> <span class="o">=</span> <span class="n">LogisticRegression</span><span class="p">(</span><span class="n">max_iter</span><span class="o">=</span><span class="mi">140</span><span class="p">)</span> <span class="c1"># sklearn func- imported above</span>
-<span class="n">logisticRegr</span><span class="o">.</span><span class="n">fit</span><span class="p">(</span><span class="n">x_train</span><span class="p">,</span> <span class="n">y_train</span><span class="p">)</span> 
-</pre></div>
-
-     </div>
-</div>
-</div>
-</div>
-
-<div class="jp-Cell-outputWrapper">
-
-
-<div class="jp-OutputArea jp-Cell-outputArea">
-
-<div class="jp-OutputArea-child">
-
-    
-    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[36]:</div>
-
-
-
-
-<div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain">
-<pre>LogisticRegression(C=1.0, class_weight=None, dual=False, fit_intercept=True,
-                   intercept_scaling=1, l1_ratio=None, max_iter=140,
-                   multi_class=&#39;auto&#39;, n_jobs=None, penalty=&#39;l2&#39;,
-                   random_state=None, solver=&#39;lbfgs&#39;, tol=0.0001, verbose=0,
-                   warm_start=False)</pre>
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
-<p>Notice the parameter max_iter=140-  default value is 100 we increased it to 140 as the optimization method 'lbgfs' does not converge within 100 iterations (Try decreasing it from 140). Read the <a href="https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html#sklearn-linear-model-logisticregression">documentation</a> for more information on solvers.</p>
-
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell   ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[49]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span><span class="n">y_pred</span> <span class="o">=</span> <span class="n">logisticRegr</span><span class="o">.</span><span class="n">predict</span><span class="p">(</span><span class="n">x_test</span><span class="p">)</span> <span class="c1"># Predict on test data</span>
-<span class="n">y_pred</span>
-</pre></div>
-
-     </div>
-</div>
-</div>
-</div>
-
-<div class="jp-Cell-outputWrapper">
-
-
-<div class="jp-OutputArea jp-Cell-outputArea">
-
-<div class="jp-OutputArea-child">
-
-    
-    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[49]:</div>
-
-
-
-
-<div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain">
-<pre>array([1, 0, 0, 1, 2, 2, 0, 0, 1, 0, 1, 2, 1, 1, 2, 2, 1, 2, 1, 0, 0, 2,
-       2, 0, 0, 1, 0, 2, 0, 0, 1, 0, 0, 2, 1, 0, 0, 2, 2, 1, 0, 2, 0, 2,
-       0])</pre>
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell   ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[50]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span><span class="n">logisticRegr</span><span class="o">.</span><span class="n">score</span><span class="p">(</span><span class="n">x_test</span><span class="p">,</span> <span class="n">y_test</span><span class="p">)</span> <span class="c1"># R2 score=1.</span>
-</pre></div>
-
-     </div>
-</div>
-</div>
-</div>
-
-<div class="jp-Cell-outputWrapper">
-
-
-<div class="jp-OutputArea jp-Cell-outputArea">
-
-<div class="jp-OutputArea-child">
-
-    
-    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[50]:</div>
-
-
-
-
-<div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain">
-<pre>1.0</pre>
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[&nbsp;]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span> 
-</pre></div>
-
-     </div>
-</div>
-</div>
-</div>
-
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
-<h3 id="Accuracy">Accuracy<a class="anchor-link" href="#Accuracy">&#182;</a></h3><p>Accuracy is number of correct predictions to the total number of examples/datapoints/samples. For example, if our test data has 1000 images, and our classifier 
-Note that good accuracy is not always a warrant for a good classifier. For example, for a binary classification task on a dataset with unbalanced distribution of classes (your dataset has 998 images on horses and 2 images of camels), you can simply create a classifier with very good accuracy with one line of code:</p>
-<div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">classifier</span><span class="p">(</span><span class="n">data</span><span class="p">):</span>
-    <span class="k">return</span> <span class="s1">&#39;horse&#39;</span>
-</pre></div>
-<p>This- useless- classifier will get correct predictions 98% of the times. There is another way to get a better picture of usefuless of a classifier.</p>
-<p>Let's compute accuracy of our iris dataset (test set).</p>
-
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell   ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[51]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span><span class="n">accuracy_score</span><span class="p">(</span><span class="n">y_test</span><span class="p">,</span> <span class="n">y_pred</span><span class="p">)</span> <span class="c1"># Accuracy is 100.</span>
-</pre></div>
-
-     </div>
-</div>
-</div>
-</div>
-
-<div class="jp-Cell-outputWrapper">
-
-
-<div class="jp-OutputArea jp-Cell-outputArea">
-
-<div class="jp-OutputArea-child">
-
-    
-    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[51]:</div>
-
-
-
-
-<div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain">
-<pre>1.0</pre>
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[&nbsp;]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span> 
-</pre></div>
-
-     </div>
-</div>
-</div>
-</div>
-
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
-<h3 id="Confusion-Matrix-(To-evaluate-the-accuracy-of-a-classification)">Confusion Matrix (To evaluate the accuracy of a classification)<a class="anchor-link" href="#Confusion-Matrix-(To-evaluate-the-accuracy-of-a-classification)">&#182;</a></h3><p><a href="https://en.wikipedia.org/wiki/Confusion_matrix">Confusion Matrix</a> is matrix layout in which each row represents the instances in an actual class while each column represents the instances in a predicted class. Specifically, each element $C_{i,j}$ is equal to the number of observations known to be in group i and predicted to be in group j.</p>
-<p>See <a href="https://scikit-learn.org/stable/modules/generated/sklearn.metrics.confusion_matrix.html#sklearn-metrics-confusion-matrix">Confusion Matrix Sklearn</a> for more information.</p>
-<p>Think of an example for better understanding.</p>
-<p>Let's implement confusion matrix using sklearn.</p>
-
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell   ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[44]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span><span class="n">confusion_matrix</span><span class="p">(</span><span class="n">y_test</span><span class="p">,</span> <span class="n">y_pred</span><span class="p">)</span> <span class="c1"># a diagnoal matrix in our case. Why?</span>
-</pre></div>
-
-     </div>
-</div>
-</div>
-</div>
-
-<div class="jp-Cell-outputWrapper">
-
-
-<div class="jp-OutputArea jp-Cell-outputArea">
-
-<div class="jp-OutputArea-child">
-
-    
-    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[44]:</div>
-
-
-
-
-<div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain">
 <pre>array([[19,  0,  0],
        [ 0, 12,  0],
        [ 0,  0, 14]])</pre>
@@ -14819,40 +14719,11 @@ Note that good accuracy is not always a warrant for a good classifier. For examp
 
 </div>
 
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[&nbsp;]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span> 
-</pre></div>
-
-     </div>
-</div>
-</div>
-</div>
-
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <p>More Information on evaluation metrics and other tips and tricks is <a href="https://stanford.edu/~shervine/teaching/cs-229/cheatsheet-machine-learning-tips-and-tricks">here</a></p>
 
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[&nbsp;]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span> 
-</pre></div>
-
-     </div>
-</div>
-</div>
-</div>
-
 </div>
 </body>
 

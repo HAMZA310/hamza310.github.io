@@ -14303,33 +14303,16 @@ a.anchor-link {
 </div>
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <p>Here, we'll deal with free text (Natural Language) which is widely available data.</p>
 <p>NLP looks to understand the structure behind free text, e.g. perform tasks like parse the sentences grammatically, describe the general entities and properties that the text is referring to etc.</p>
 <p>Most basic tasks involving free text can be carried out using relatively simple methods that we can easily understand without any reference to complex machine learning: methods like bag-of-word models, TFIDF vectors, and (simple n-gram) language models. It's likely that Deep Learning methods in future might render these methods obsolete but we are quite not there yet.</p>
-<p>A truly intelligent agent is not really intelligent if it cannot understand natural language; Yet, unfortunately, we're not there yet. State-of-the</p>
-<p>You can easily come up with examples which</p>
-<p>All of the ML algorithms we have seen so far deal with numerical values. Natural language on the other hand</p>
+<p>A truly intelligent agent is not really intelligent if it cannot understand natural language; Yet, unfortunately, we're not there yet.</p>
+<p>All of the ML algorithms we have seen so far deal with numerical values.</p>
 
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[&nbsp;]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span> 
-</pre></div>
-
-     </div>
-</div>
-</div>
-</div>
-
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <p><code>A Note on NLP Terminology</code></p>
 <ul>
@@ -14344,27 +14327,11 @@ a.anchor-link {
 </ul>
 
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[&nbsp;]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span> 
-</pre></div>
-
-     </div>
-</div>
-</div>
-</div>
-
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h2 id="Feature-Extraction">Feature Extraction<a class="anchor-link" href="#Feature-Extraction">&#182;</a></h2>
 </div>
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <p>We'll transform textual features into numerical features usable for machine learning algorithms.</p>
 
@@ -14388,28 +14355,12 @@ a.anchor-link {
 </div>
 </div>
 
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[&nbsp;]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span> 
-</pre></div>
-
-     </div>
-</div>
-</div>
-</div>
-
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h4 id="Bag-of-Words-(BOW)">Bag of Words (BOW)<a class="anchor-link" href="#Bag-of-Words-(BOW)">&#182;</a></h4><p>As the name suggests, BOW is simply a set of words that make up the document irrespective of their relative positioins.</p>
 
 </div>
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <p>Despite the obvious information we are throwing away with this representation, it send to work surpringingly well in practice. The general “gist” of many documents can be obtained with only looking at the presence/absence of words in the text.</p>
 <ul>
@@ -14421,27 +14372,11 @@ a.anchor-link {
 <p>More in <a href="https://scikit-learn.org/stable/modules/feature_extraction.html#text-feature-extraction">sklearn docs</a>.</p>
 
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[&nbsp;]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span> 
-</pre></div>
-
-     </div>
-</div>
-</div>
-</div>
-
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="N-grams">N-grams<a class="anchor-link" href="#N-grams">&#182;</a></h3>
 </div>
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <p>Although the bag of words representation does work remarkably well in many cases, it of course is still an incredibly simple representation of documents that will miss basic properties. For example the documents</p>
 <ul>
@@ -14459,8 +14394,7 @@ $$ P(word_i|word_1,…,word_{i−1})=P(word_i|word_{i−n+1},…,word_{i−1}) $
 <p>Sklearn on <a href="https://scikit-learn.org/stable/modules/feature_extraction.html#limitations-of-the-bag-of-words-representation">ngrams</a></p>
 
 </div>
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="n-gram-extraction-using-sklearn">n-gram extraction using sklearn<a class="anchor-link" href="#n-gram-extraction-using-sklearn">&#182;</a></h3>
 </div>
@@ -14472,8 +14406,9 @@ $$ P(word_i|word_1,…,word_{i−1})=P(word_i|word_{i−n+1},…,word_{i−1}) $
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="n">ngram_vectorizer</span> <span class="o">=</span> <span class="n">CountVectorizer</span><span class="p">(</span> <span class="n">ngram_range</span><span class="o">=</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">))</span> <span class="c1"># (2,2) means extract bigrams only</span>
 <span class="n">bigrams</span> <span class="o">=</span> <span class="n">ngram_vectorizer</span><span class="o">.</span><span class="n">fit_transform</span><span class="p">(</span><span class="n">documents</span><span class="p">)</span>
-<span class="n">ngram_vectorizer</span><span class="o">.</span><span class="n">get_feature_names</span><span class="p">()</span>
+<span class="n">ngram_vectorizer</span><span class="o">.</span><span class="n">get_feature_names_out</span><span class="p">()</span>
 </pre></div>
+
 
      </div>
 </div>
@@ -14494,31 +14429,13 @@ $$ P(word_i|word_1,…,word_{i−1})=P(word_i|word_{i−n+1},…,word_{i−1}) $
 
 
 <div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain">
-<pre>[&#39;also provide&#39;,
- &#39;amazing field&#39;,
- &#39;an amazing&#39;,
- &#39;as learning&#39;,
- &#39;course staff&#39;,
- &#39;enjoy writing&#39;,
- &#39;guage of&#39;,
- &#39;instruments yet&#39;,
- &#39;is such&#39;,
- &#39;learning instruments&#39;,
- &#39;learning is&#39;,
- &#39;learning programs&#39;,
- &#39;machine learning&#39;,
- &#39;my understanding&#39;,
- &#39;of my&#39;,
- &#39;of tests&#39;,
- &#39;provide the&#39;,
- &#39;staff guage&#39;,
- &#39;such an&#39;,
- &#39;tests as&#39;,
- &#39;the course&#39;,
- &#39;they also&#39;,
- &#39;think of&#39;,
- &#39;writing machine&#39;,
- &#39;yet they&#39;]</pre>
+<pre>array([&#39;also provide&#39;, &#39;amazing field&#39;, &#39;an amazing&#39;, &#39;as learning&#39;,
+       &#39;course staff&#39;, &#39;enjoy writing&#39;, &#39;guage of&#39;, &#39;instruments yet&#39;,
+       &#39;is such&#39;, &#39;learning instruments&#39;, &#39;learning is&#39;,
+       &#39;learning programs&#39;, &#39;machine learning&#39;, &#39;my understanding&#39;,
+       &#39;of my&#39;, &#39;of tests&#39;, &#39;provide the&#39;, &#39;staff guage&#39;, &#39;such an&#39;,
+       &#39;tests as&#39;, &#39;the course&#39;, &#39;they also&#39;, &#39;think of&#39;,
+       &#39;writing machine&#39;, &#39;yet they&#39;], dtype=object)</pre>
 </div>
 
 </div>
@@ -14555,8 +14472,8 @@ $$ P(word_i|word_1,…,word_{i−1})=P(word_i|word_{i−n+1},…,word_{i−1}) $
 
 
 <div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain">
-<pre>&lt;3x25 sparse matrix of type &#39;&lt;class &#39;numpy.int64&#39;&gt;&#39;
-	with 26 stored elements in Compressed Sparse Row format&gt;</pre>
+<pre>&lt;Compressed Sparse Row sparse matrix of dtype &#39;int64&#39;
+	with 26 stored elements and shape (3, 25)&gt;</pre>
 </div>
 
 </div>
@@ -14565,44 +14482,25 @@ $$ P(word_i|word_1,…,word_{i−1})=P(word_i|word_{i−n+1},…,word_{i−1}) $
 
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <p>Read <a href="https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.CountVectorizer.html#sklearn-feature-extraction-text-countvectorizer">docs</a> for more info on n-grams.</p>
 
 </div>
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="Exercise">Exercise<a class="anchor-link" href="#Exercise">&#182;</a></h3><p>Try 3-gram/4 gram feature extraction on our corpus.</p>
 
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[&nbsp;]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span> 
-</pre></div>
-
-     </div>
-</div>
-</div>
-</div>
-
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h2 id="Features-Transformation">Features Transformation<a class="anchor-link" href="#Features-Transformation">&#182;</a></h2>
 </div>
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="Hashing">Hashing<a class="anchor-link" href="#Hashing">&#182;</a></h3>
 </div>
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <p>Vectorizers (such as Count vectorizer and TF/TFIDF vectorizers- explained later) consume a lot of memory. 
 For example, feature names were kept in memory:</p>
@@ -14612,8 +14510,7 @@ For example, feature names were kept in memory:</p>
 <p>To resolve this problem somewhat a hashing trick is used: Instead of building a hash table of the features encountered in training, as the vectorizers do, instances of FeatureHasher apply a hash function to the features to determine their column index in sample matrices directly. More in <a href="https://scikit-learn.org/stable/modules/feature_extraction.html#feature-hashing">docs</a>.</p>
 
 </div>
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="Sklearn-HashingVectorizer">Sklearn HashingVectorizer<a class="anchor-link" href="#Sklearn-HashingVectorizer">&#182;</a></h3>
 </div>
@@ -14647,8 +14544,8 @@ For example, feature names were kept in memory:</p>
 
 
 <div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain">
-<pre>&lt;3x10 sparse matrix of type &#39;&lt;class &#39;numpy.float64&#39;&gt;&#39;
-	with 19 stored elements in Compressed Sparse Row format&gt;</pre>
+<pre>&lt;Compressed Sparse Row sparse matrix of dtype &#39;float64&#39;
+	with 19 stored elements and shape (3, 10)&gt;</pre>
 </div>
 
 </div>
@@ -14657,34 +14554,17 @@ For example, feature names were kept in memory:</p>
 
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <p><code>Compare the number of columns (10) in sparse matrix returned by HashingVectorizer with those returned by CountVectorizer (25).</code> Notice that HashingVectorizer is stateless- no fit method.</p>
 
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[&nbsp;]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span> 
-</pre></div>
-
-     </div>
-</div>
-</div>
-</div>
-
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="TF-IDF">TF-IDF<a class="anchor-link" href="#TF-IDF">&#182;</a></h3><p><code>A Matrix</code></p>
 
 </div>
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <p>Before discussing TFIDF let's talk about TF and IDF, TFIDF is simply their product</p>
 <h3 id="TF-(Term-Frequency)">TF (Term Frequency)<a class="anchor-link" href="#TF-(Term-Frequency)">&#182;</a></h3><p>We can represent the documents using a term frequency matrix, and $m \times n$ matrix where m denotes the number of documents, and n denotes the vocabulary size. Specifically, the entry in row i and column j represents the number of times the word j occcurs in document i. Where 'word j' is jth word in 'Vocabulary'.</p>
@@ -14865,28 +14745,12 @@ TF Matrix:
 
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <p>There are 3 documents and therefore, TF matrix has 3 rows. Similarly, 27 words in vocabulary and 27 columns.</p>
 
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[&nbsp;]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span> 
-</pre></div>
-
-     </div>
-</div>
-</div>
-</div>
-
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h4 id="TF-in-sklearn">TF in sklearn<a class="anchor-link" href="#TF-in-sklearn">&#182;</a></h4><p>Let's compute TF using <a href="https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.CountVectorizer.html#sklearn-feature-extraction-text-countvectorizer">count vectorizer</a> of sklearn.</p>
 
@@ -14949,8 +14813,7 @@ TF Matrix:
 
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <p>Are they the same TF matrices. It appears sklearn skipped two terms.</p>
 
@@ -14998,8 +14861,9 @@ TF Matrix:
 <div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[13]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span><span class="nb">print</span><span class="p">((</span><span class="n">vectorizer</span><span class="o">.</span><span class="n">get_feature_names</span><span class="p">()))</span>
+<div class=" highlight hl-ipython3"><pre><span></span><span class="nb">print</span><span class="p">((</span><span class="n">vectorizer</span><span class="o">.</span><span class="n">get_feature_names_out</span><span class="p">()))</span>
 </pre></div>
+
 
      </div>
 </div>
@@ -15018,7 +14882,9 @@ TF Matrix:
 
 
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain">
-<pre>[&#39;also&#39;, &#39;amazing&#39;, &#39;an&#39;, &#39;as&#39;, &#39;course&#39;, &#39;enjoy&#39;, &#39;field&#39;, &#39;guage&#39;, &#39;instruments&#39;, &#39;is&#39;, &#39;learning&#39;, &#39;machine&#39;, &#39;my&#39;, &#39;of&#39;, &#39;programs&#39;, &#39;provide&#39;, &#39;staff&#39;, &#39;such&#39;, &#39;tests&#39;, &#39;the&#39;, &#39;they&#39;, &#39;think&#39;, &#39;understanding&#39;, &#39;writing&#39;, &#39;yet&#39;]
+<pre>[&#39;also&#39; &#39;amazing&#39; &#39;an&#39; &#39;as&#39; &#39;course&#39; &#39;enjoy&#39; &#39;field&#39; &#39;guage&#39; &#39;instruments&#39;
+ &#39;is&#39; &#39;learning&#39; &#39;machine&#39; &#39;my&#39; &#39;of&#39; &#39;programs&#39; &#39;provide&#39; &#39;staff&#39; &#39;such&#39;
+ &#39;tests&#39; &#39;the&#39; &#39;they&#39; &#39;think&#39; &#39;understanding&#39; &#39;writing&#39; &#39;yet&#39;]
 </pre>
 </div>
 </div>
@@ -15027,28 +14893,12 @@ TF Matrix:
 
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="Exercise">Exercise<a class="anchor-link" href="#Exercise">&#182;</a></h3><p>Write code to find out which two terms are missing in sklearn TF yet present in our implementation.</p>
 
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[&nbsp;]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span> 
-</pre></div>
-
-     </div>
-</div>
-</div>
-</div>
-
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="Answer">Answer<a class="anchor-link" href="#Answer">&#182;</a></h3><p>It turns out sklearn by default will only include words with at least 2 chars. We can change this default behavior by overwriting an argument to constructor <code>token_pattern</code> which accepts <a href="https://docs.python.org/3/howto/regex.html">regex</a>. Regular expressions are really powerful, but we won't discuss them in depth here. You're encouraged to read the docs.</p>
 
@@ -15110,8 +14960,7 @@ TF Matrix:
 
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <p>Now, the shape (3,27) match with the one in our implementation.</p>
 
@@ -15153,14 +15002,12 @@ TF Matrix:
 
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h4 id="Drawback-of-TF">Drawback of TF<a class="anchor-link" href="#Drawback-of-TF">&#182;</a></h4><p>The issue with TF representation of documents is that common words (such as is, a, to) that occur frequently in most documents will dominate the corresponding vector of a document. These common words are not conveying much information about that document. Consider the task of finding how similar two documents are: similarity score will be influenced highly by these common words e.g. two highly unsimilar documents with a lot of 'a's' and 'to's' will be rendered similar. We somehow want to diminish these common words entries in a document vector.</p>
 
 </div>
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="IDF-(Inverse-Document-Frequency)">IDF (Inverse Document Frequency)<a class="anchor-link" href="#IDF-(Inverse-Document-Frequency)">&#182;</a></h3><p><code>A Vector</code></p>
 <p>The above drawback can be resolved via the inverse document frequency weight for words in vocabulary. IDF for $word_j$ is commonly defined as: $$ IDF_j = \log \frac{\# documents}{\# documents \ with \ word_j}$$</p>
@@ -15223,8 +15070,7 @@ TF Matrix:
 
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="Exercise">Exercise<a class="anchor-link" href="#Exercise">&#182;</a></h3><p>Notice a 0 in IDF that means that word occurs in all documents $\log (1) = 0$. Which word is that (Warning: solution provided in the next line)?</p>
 
@@ -15268,22 +15114,7 @@ TF Matrix:
 
 </div>
 
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[&nbsp;]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span> 
-</pre></div>
-
-     </div>
-</div>
-</div>
-</div>
-
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="TFIDF-(Term-Frequency-Inverse-Document-Frequency)">TFIDF (Term Frequency Inverse Document Frequency)<a class="anchor-link" href="#TFIDF-(Term-Frequency-Inverse-Document-Frequency)">&#182;</a></h3><p><code>A matrix</code></p>
 <p>TFIDF scales the columns of the term frequency matrix by their inverse document frequency. In doing so, we still have an effective bag of words representation of each document, but words discouted that occur very frequently, and increasing the weight of less frequent terms.</p>
@@ -15345,8 +15176,7 @@ TF Matrix:
 
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h4 id="TFIDF-in-Sklearn">TFIDF in Sklearn<a class="anchor-link" href="#TFIDF-in-Sklearn">&#182;</a></h4>
 </div>
@@ -15394,8 +15224,8 @@ TF Matrix:
 
 
 <div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain">
-<pre>&lt;3x25 sparse matrix of type &#39;&lt;class &#39;numpy.float64&#39;&gt;&#39;
-	with 28 stored elements in Compressed Sparse Row format&gt;</pre>
+<pre>&lt;Compressed Sparse Row sparse matrix of dtype &#39;float64&#39;
+	with 28 stored elements and shape (3, 25)&gt;</pre>
 </div>
 
 </div>
@@ -15404,8 +15234,7 @@ TF Matrix:
 
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <p><code>A Couple of Remarks</code>:</p>
 <ul>
@@ -15458,28 +15287,12 @@ TF Matrix:
 
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <p>Notice that our tfidf is noticeably different from that of <a href="https://scikit-learn.org/stable/modules/feature_extraction.html#tfidf-term-weighting">sklearn implementation</a>. It appears that sklearn TFIDF returns normalized rows (which actually is the case). There are other differences such as sklearn adds normalizing 1s in defining IDF. See the <a href="https://scikit-learn.org/stable/modules/feature_extraction.html#tfidf-term-weighting">docs</a> for in depth information on sklearn implementation. We'll end our discussion on TFIDF here.</p>
 
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[&nbsp;]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span> 
-</pre></div>
-
-     </div>
-</div>
-</div>
-</div>
-
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h2 id="Text-classification-Using-TFIDF-Features">Text classification Using TFIDF Features<a class="anchor-link" href="#Text-classification-Using-TFIDF-Features">&#182;</a></h2><p><code>Support Vector Classifier</code></p>
 
@@ -15499,8 +15312,7 @@ TF Matrix:
 </div>
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <p>The dataset is large and it'll take some time to train. To quickly train you can use fewer samples (not recommended for real-world projects- to state the obvious- more training data will decrease generalization error).</p>
 
@@ -15514,9 +15326,13 @@ TF Matrix:
 <div class=" highlight hl-ipython3"><pre><span></span><span class="n">n_samples</span> <span class="o">=</span> <span class="mi">1000</span>
 <span class="c1"># tf_news = vectorizer.fit_transform(newsgroups_train.data)</span>
 <span class="n">raw_text</span> <span class="o">=</span> <span class="n">newsgroups_train</span><span class="o">.</span><span class="n">data</span><span class="p">[:</span><span class="n">n_samples</span><span class="p">]</span>
-<span class="n">tfidf_feats</span> <span class="o">=</span> <span class="n">tfidf_vectorizer</span><span class="o">.</span><span class="n">fit_transform</span><span class="p">(</span><span class="n">raw_text</span><span class="p">)</span>
 <span class="n">labels</span> <span class="o">=</span> <span class="n">newsgroups_train</span><span class="o">.</span><span class="n">target</span><span class="p">[:</span><span class="n">n_samples</span><span class="p">]</span>
+
+<span class="n">train_size</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">n_samples</span> <span class="o">*</span> <span class="mf">.8</span><span class="p">)</span> <span class="c1"># 80% data for training</span>
+<span class="n">x_train</span> <span class="o">=</span> <span class="n">tfidf_vectorizer</span><span class="o">.</span><span class="n">fit_transform</span><span class="p">(</span><span class="n">raw_text</span><span class="p">[:</span><span class="n">train_size</span><span class="p">])</span>
+<span class="n">y_train</span> <span class="o">=</span> <span class="n">labels</span><span class="p">[:</span><span class="n">train_size</span><span class="p">]</span>
 </pre></div>
+
 
      </div>
 </div>
@@ -15544,8 +15360,9 @@ TF Matrix:
 <div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[26]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span><span class="n">tfidf_feats</span>
+<div class=" highlight hl-ipython3"><pre><span></span><span class="n">x_train</span>
 </pre></div>
+
 
      </div>
 </div>
@@ -15566,8 +15383,8 @@ TF Matrix:
 
 
 <div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain">
-<pre>&lt;1000x32190 sparse matrix of type &#39;&lt;class &#39;numpy.float64&#39;&gt;&#39;
-	with 157775 stored elements in Compressed Sparse Row format&gt;</pre>
+<pre>&lt;Compressed Sparse Row sparse matrix of dtype &#39;float64&#39;
+	with 127035 stored elements and shape (800, 28966)&gt;</pre>
 </div>
 
 </div>
@@ -15582,11 +15399,9 @@ TF Matrix:
 <div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[27]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span><span class="n">train_size</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">n_samples</span> <span class="o">*</span> <span class="o">.</span><span class="mi">8</span><span class="p">)</span> <span class="c1"># 80% data for training</span>
-<span class="n">x_train</span> <span class="o">=</span> <span class="n">tfidf_feats</span><span class="p">[:</span><span class="n">train_size</span><span class="p">]</span>
-<span class="n">y_train</span> <span class="o">=</span> <span class="n">labels</span><span class="p">[:</span><span class="n">train_size</span><span class="p">]</span>
-<span class="n">svc_clf</span><span class="o">.</span><span class="n">fit</span><span class="p">(</span><span class="n">tfidf_feats</span><span class="p">,</span> <span class="n">labels</span><span class="p">)</span>
+<div class=" highlight hl-ipython3"><pre><span></span><span class="n">svc_clf</span><span class="o">.</span><span class="n">fit</span><span class="p">(</span><span class="n">x_train</span><span class="p">,</span> <span class="n">y_train</span><span class="p">)</span>
 </pre></div>
+
 
      </div>
 </div>
@@ -15616,31 +15431,18 @@ TF Matrix:
 
 </div>
 
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[&nbsp;]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span> 
-</pre></div>
-
-     </div>
-</div>
-</div>
-</div>
-
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell   ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
 <div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[28]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span><span class="n">x_test</span> <span class="o">=</span> <span class="n">tfidf_feats</span><span class="p">[</span><span class="n">train_size</span><span class="p">:]</span>
+<div class=" highlight hl-ipython3"><pre><span></span><span class="n">x_test</span> <span class="o">=</span> <span class="n">tfidf_vectorizer</span><span class="o">.</span><span class="n">transform</span><span class="p">(</span><span class="n">raw_text</span><span class="p">[</span><span class="n">train_size</span><span class="p">:])</span>
 <span class="n">y_test</span> <span class="o">=</span> <span class="n">labels</span><span class="p">[</span><span class="n">train_size</span><span class="p">:]</span>
 
-<span class="n">svc_clf</span><span class="o">.</span><span class="n">score</span><span class="p">(</span><span class="n">x_test</span><span class="p">,</span> <span class="n">y_test</span><span class="p">)</span>
+<span class="n">svc_clf</span><span class="o">.</span><span class="n">score</span><span class="p">(</span><span class="n">x_test</span><span class="p">,</span> <span class="n">y_test</span><span class="p">)</span> <span class="c1"># accuracy</span>
 </pre></div>
+
 
      </div>
 </div>
@@ -15661,27 +15463,13 @@ TF Matrix:
 
 
 <div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain">
-<pre>0.995</pre>
+<pre>0.455</pre>
 </div>
 
 </div>
 
 </div>
 
-</div>
-
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[&nbsp;]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span> 
-</pre></div>
-
-     </div>
-</div>
-</div>
 </div>
 
 </div>

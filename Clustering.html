@@ -14270,7 +14270,7 @@ a.anchor-link {
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[92]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[1]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="c1"># Set up library imports and define a helper function to display numpy arrays.</span>
@@ -14289,7 +14289,7 @@ a.anchor-link {
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[3]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[2]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="c1"># Useful in beautifying numpy arrays.</span>
@@ -14313,8 +14313,7 @@ a.anchor-link {
 </div>
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h2 id="Unsupervised-Learning">Unsupervised Learning<a class="anchor-link" href="#Unsupervised-Learning">&#182;</a></h2><h3 id="Kmeans-Clustering">Kmeans Clustering<a class="anchor-link" href="#Kmeans-Clustering">&#182;</a></h3><p>So far, we dealt with datasets in which we're also given a label for each datapoint (supervised setting). Now, we'll deal with datasets in which  we don't know the labels (unsupervised setting). In this tutorial, given a training set, we want to group the data into a few cohesive <code>clusters</code>- called clustering.</p>
 <p><code>Algorithm:</code></p>
@@ -14332,8 +14331,7 @@ a.anchor-link {
 <h3 id="Demo">Demo<a class="anchor-link" href="#Demo">&#182;</a></h3><p>Play with this <a href="https://www.naftaliharris.com/blog/visualizing-k-means-clustering/">k-meas clustering demo</a>.</p>
 
 </div>
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="K-means">K-means<a class="anchor-link" href="#K-means">&#182;</a></h3><p>Let's consider a randmom synthetic datset.</p>
 
@@ -14341,7 +14339,7 @@ a.anchor-link {
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell   ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[5]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[3]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">seed</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
@@ -14363,13 +14361,13 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 
     
-    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[5]:</div>
+    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[3]:</div>
 
 
 
 
 <div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain">
-<pre>[-6, 6, -3, 3]</pre>
+<pre>(np.float64(-6.0), np.float64(6.0), np.float64(-3.0), np.float64(3.0))</pre>
 </div>
 
 </div>
@@ -14383,8 +14381,7 @@ a.anchor-link {
 
 
 <div class="jp-RenderedImage jp-OutputArea-output ">
-<img src="data:image/png;base64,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
-"
+<img src="data:image/png;base64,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"
 >
 </div>
 
@@ -14394,21 +14391,19 @@ a.anchor-link {
 
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <p>Even if you weren’t to look at the code that generated these points, it should be fairly apparent that there are two different clusters of points here. The goal of the k-means algorithm is to find a set of k “centers” (that is, points μ(i)∈Rn) such that every data point is close to at least one center. By doing so, we can also associate each point with it’s closest center, and use this as an indication of which cluster it belong to.</p>
 
 </div>
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="Train-a-Kmeans-and-Find-Centroids-Assigned">Train a Kmeans and Find Centroids Assigned<a class="anchor-link" href="#Train-a-Kmeans-and-Find-Centroids-Assigned">&#182;</a></h3>
 </div>
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell   ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[20]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[4]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="n">kmeans</span> <span class="o">=</span> <span class="n">KMeans</span><span class="p">(</span><span class="n">n_clusters</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">fit</span><span class="p">(</span><span class="n">X</span><span class="p">)</span>
@@ -14446,21 +14441,19 @@ a.anchor-link {
 
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
-<p><a href="http://cs229.stanford.edu/notes/cs229-notes7a.pdf">Notes on k-means Clustering</a> for a theoretical treatment.</p>
+<p><a href="https://cs229.stanford.edu/notes2020spring/cs229-notes7a.pdf">Notes on k-means Clustering</a> for a theoretical treatment.</p>
 
 </div>
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="Final-Centroids-Found:">Final Centroids Found:<a class="anchor-link" href="#Final-Centroids-Found:">&#182;</a></h3>
 </div>
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell   ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[14]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[5]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="n">kmeans</span><span class="o">.</span><span class="n">cluster_centers_</span>
@@ -14479,7 +14472,7 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 
     
-    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[14]:</div>
+    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[5]:</div>
 
 
 
@@ -14495,22 +14488,7 @@ a.anchor-link {
 
 </div>
 
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[&nbsp;]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span> 
-</pre></div>
-
-     </div>
-</div>
-</div>
-</div>
-
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h2 id="Nearest-Neighbour">Nearest Neighbour<a class="anchor-link" href="#Nearest-Neighbour">&#182;</a></h2><p>We've already seen Nearest Neighbour in the context of classification in <code>tutorial 4</code>. Here, we'll use it for clustering (unsupervised learning/no labels given).</p>
 
@@ -14518,7 +14496,7 @@ a.anchor-link {
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell   ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[38]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[6]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="n">neigh</span> <span class="o">=</span> <span class="n">NearestNeighbors</span><span class="p">(</span><span class="n">n_neighbors</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span> <span class="n">radius</span><span class="o">=</span><span class="mf">0.4</span><span class="p">)</span>
@@ -14538,13 +14516,13 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 
     
-    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[38]:</div>
+    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[6]:</div>
 
 
 
 
 <div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain">
-<pre>NearestNeighbors(n_neighbors=3, radius=0.0)</pre>
+<pre>NearestNeighbors(n_neighbors=3, radius=0.4)</pre>
 </div>
 
 </div>
@@ -14556,7 +14534,7 @@ a.anchor-link {
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell   ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[49]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[7]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="n">X</span><span class="o">.</span><span class="n">shape</span>
@@ -14575,7 +14553,7 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 
     
-    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[49]:</div>
+    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[7]:</div>
 
 
 
@@ -14590,20 +14568,17 @@ a.anchor-link {
 
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h2 id="Closest-points-for-each-example-in-X">Closest points for each example in X<a class="anchor-link" href="#Closest-points-for-each-example-in-X">&#182;</a></h2><p><a href="https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.NearestNeighbors.html#sklearn.neighbors.NearestNeighbors.radius_neighbors">More in Docs</a></p>
 
 </div>
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="Indexes-of-Closest-datapoints">Indexes of Closest datapoints<a class="anchor-link" href="#Indexes-of-Closest-datapoints">&#182;</a></h3><p><code>For each example</code></p>
 
 </div>
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <p>Change radius to strict similarity criterion and run the subsequent cells.</p>
 
@@ -14611,13 +14586,14 @@ a.anchor-link {
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell   ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[158]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[8]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="c1"># Print Closest indexes for each of the 100 examples</span>
-<span class="n">closes_points_indexes</span> <span class="o">=</span> <span class="n">neigh</span><span class="o">.</span><span class="n">radius_neighbors</span><span class="p">(</span><span class="n">radius</span><span class="o">=</span><span class="mi">3</span><span class="p">)[</span><span class="mi">1</span><span class="p">]</span> <span class="c1"># points within radius 1</span>
+<span class="n">closes_points_indexes</span> <span class="o">=</span> <span class="n">neigh</span><span class="o">.</span><span class="n">radius_neighbors</span><span class="p">(</span><span class="n">radius</span><span class="o">=</span><span class="mi">3</span><span class="p">)[</span><span class="mi">1</span><span class="p">]</span> <span class="c1"># points within radius 3</span>
 <span class="n">pp</span><span class="p">(</span><span class="n">closes_points_indexes</span><span class="p">)</span>
 </pre></div>
+
 
      </div>
 </div>
@@ -14639,121 +14615,121 @@ a.anchor-link {
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output " data-mime-type="text/html">
 <table>
 <tbody>
-<tr><td>[ 1  2  3  4  5  6  7  8  9 11 12 13 14 15 17 18 19 22 25 26 27 28 29 30
- 32 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 70 95] </td><td>[ 0  3  4  5  6  7  8 11 13 14 15 17 18 19 21 23 25 27 28 32 34 35 37 39
- 40 42 43 44 45 46 47 48 49] </td><td>[ 0  3  4  5  6  7  8  9 11 12 13 14 15 16 17 18 19 20 22 26 27 28 29 30
- 31 32 34 35 36 37 38 39 41 42 43 46 47 49 70 74] </td><td>[ 0  1  2  4  5  6  7  8  9 11 12 13 14 15 16 17 18 19 20 22 23 24 25 26
- 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49] </td><td>[ 0  1  2  3  5  6  7  8  9 10 11 13 14 15 16 17 18 19 20 21 22 23 24 25
- 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49] </td><td>[ 0  1  2  3  4  6  7  8  9 10 11 13 14 15 17 18 19 21 22 23 24 25 26 27
- 28 29 30 32 33 34 35 36 37 38 39 40 42 43 44 45 46 47 48 49] </td><td>[ 0  1  2  3  4  5  7  8  9 11 12 13 14 15 16 17 18 19 20 22 23 24 25 26
- 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49] </td><td>[ 0  1  2  3  4  5  6  8  9 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25
- 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49] </td><td>[ 0  1  2  3  4  5  6  7  9 11 12 13 14 15 16 17 18 19 20 22 23 25 26 27
- 28 29 30 31 32 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49] </td><td>[ 0  2  3  4  5  6  7  8 11 12 13 14 15 16 17 18 19 20 22 23 24 25 26 27
- 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49] </td><td>[ 4  5 13 15 17 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 38 39 40
- 44 45 46 47 48 49] </td><td>[ 0  1  2  3  4  5  6  7  8  9 12 13 14 15 16 17 18 19 20 22 23 24 25 26
- 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49] </td><td>[ 0  2  3  6  7  8  9 11 13 15 18 19 22 26 27 28 32 35 36 37 39 41 43 47
- 49 70 74 95 79 83] </td><td>[ 0  1  2  3  4  5  6  7  8  9 10 11 12 14 15 16 17 18 19 20 21 22 23 24
- 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48
- 49] </td><td>[ 0  1  2  3  4  5  6  7  8  9 11 13 15 17 18 19 22 23 25 27 28 29 30 32
- 34 35 36 37 39 40 42 43 44 45 46 47 48 49] </td><td>[ 0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 16 17 18 19 20 21 22 23 24
- 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48
- 49] </td><td>[ 2  3  4  6  7  8  9 11 13 15 17 19 20 22 23 24 25 26 27 28 29 30 31 32
- 33 34 35 36 37 38 39 40 41 43 47 49] </td><td>[ 0  1  2  3  4  5  6  7  8  9 10 11 13 14 15 16 18 19 20 21 22 23 24 25
- 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49] </td><td>[ 0  1  2  3  4  5  6  7  8  9 11 12 13 14 15 17 19 22 23 25 26 27 28 29
- 30 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49] </td><td>[ 0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 20 21 22 23 24
- 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48
- 49] </td><td>[ 2  3  4  6  7  8  9 10 11 13 15 16 17 19 22 23 24 25 26 27 28 29 30 31
- 32 33 34 35 36 37 38 39 40 41 43 44 45 46 47 49] </td><td>[ 1  4  5  7 10 13 15 17 19 22 23 24 25 27 28 29 30 33 34 38 39 40 44 45
- 46 47 48 49] </td><td>[ 0  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 20 21 23 24 25
- 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 43 44 45 46 47 48 49] </td><td>[ 1  3  4  5  6  7  8  9 10 11 13 14 15 16 17 18 19 20 21 22 24 25 26 27
- 28 29 30 31 32 33 34 35 37 38 39 40 41 42 43 44 45 46 47 48 49] </td><td>[ 3  4  5  6  7  9 10 11 13 15 16 17 19 20 21 22 23 25 26 27 28 29 30 31
- 32 33 34 35 36 37 38 39 40 41 43 44 45 46 47 48 49] </td><td>[ 0  1  3  4  5  6  7  8  9 10 11 13 14 15 16 17 18 19 20 21 22 23 24 26
- 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49] </td><td>[ 0  2  3  4  5  6  7  8  9 10 11 12 13 15 16 17 18 19 20 22 23 24 25 27
- 28 29 30 31 32 33 34 35 36 37 38 39 40 41 43 44 45 46 47 49] </td><td>[ 0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 20 21 22 23
- 24 25 26 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48
- 49] </td><td>[ 0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 20 21 22 23
- 24 25 26 27 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48
- 49] </td><td>[ 0  2  3  4  5  6  7  8  9 10 11 13 14 15 16 17 18 19 20 21 22 23 24 25
- 26 27 28 30 31 32 33 34 35 36 37 38 39 40 41 43 44 45 46 47 48 49] </td><td>[ 0  2  3  4  5  6  7  8  9 10 11 13 14 15 16 17 18 19 20 21 22 23 24 25
- 26 27 28 29 31 32 33 34 35 36 37 38 39 40 41 43 44 45 46 47 48 49] </td><td>[ 2  3  4  6  7  8  9 10 11 13 15 16 17 19 20 22 23 24 25 26 27 28 29 30
- 32 33 34 35 36 37 38 39 40 41 43 44 45 46 47 49] </td><td>[ 0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 20 22 23 24
- 25 26 27 28 29 30 31 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49] </td><td>[ 3  4  5  6  7  9 10 11 13 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29
- 30 31 32 34 35 37 38 39 40 41 43 44 45 46 47 48 49] </td><td>[ 0  1  2  3  4  5  6  7  8  9 10 11 13 14 15 16 17 18 19 20 21 22 23 24
- 25 26 27 28 29 30 31 32 33 35 36 37 38 39 40 41 43 44 45 46 47 48 49] </td><td>[ 0  1  2  3  4  5  6  7  8  9 11 12 13 14 15 16 17 18 19 20 22 23 24 25
- 26 27 28 29 30 31 32 33 34 36 37 38 39 40 41 42 43 44 45 46 47 48 49] </td><td>[ 0  2  3  4  5  6  7  8  9 11 12 13 14 15 16 17 18 19 20 22 24 25 26 27
- 28 29 30 31 32 34 35 37 38 39 41 43 45 46 47 49] </td><td>[ 0  1  2  3  4  5  6  7  8  9 11 12 13 14 15 16 17 18 19 20 22 23 24 25
- 26 27 28 29 30 31 32 33 34 35 36 38 39 40 41 42 43 44 45 46 47 48 49] </td><td>[ 0  2  3  4  5  6  7  8  9 10 11 13 15 16 17 18 19 20 21 22 23 24 25 26
- 27 28 29 30 31 32 33 34 35 36 37 39 40 41 43 44 45 46 47 48 49] </td><td>[ 0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 20 21 22 23
- 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 40 41 42 43 44 45 46 47 48
- 49] </td><td>[ 0  1  3  4  5  6  7  8  9 10 11 13 14 15 16 17 18 19 20 21 22 23 24 25
- 26 27 28 29 30 31 32 33 34 35 37 38 39 41 42 43 44 45 46 47 48 49] </td><td>[ 0  2  3  4  6  7  8  9 11 12 13 15 16 17 18 19 20 22 23 24 25 26 27 28
- 29 30 31 32 33 34 35 36 37 38 39 40 43 45 46 47 49] </td><td>[ 0  1  2  3  4  5  6  7  8  9 11 13 14 15 17 18 19 23 25 27 28 32 35 37
- 39 40 43 44 45 46 47 48 49] </td><td>[ 0  1  2  3  4  5  6  7  8  9 11 12 13 14 15 16 17 18 19 20 22 23 24 25
- 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 44 45 46 47 48 49] </td><td>[ 0  1  3  4  5  6  7  8  9 10 11 13 14 15 17 18 19 20 21 22 23 24 25 26
- 27 28 29 30 31 32 33 34 35 37 38 39 40 42 43 45 46 47 48 49] </td><td>[ 0  1  3  4  5  6  7  8  9 10 11 13 14 15 17 18 19 20 21 22 23 24 25 26
- 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 46 47 48 49] </td><td>[ 0  1  2  3  4  5  6  7  8  9 10 11 13 14 15 17 18 19 20 21 22 23 24 25
- 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 47 48 49] </td><td>[ 0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 20 21 22 23
- 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 48
- 49] </td><td>[ 0  1  3  4  5  6  7  8  9 10 11 13 14 15 17 18 19 21 22 23 24 25 27 28
- 29 30 32 33 34 35 37 38 39 40 42 43 44 45 46 47 49] </td><td>[ 0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 20 21 22 23
- 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47
- 48] </td><td>[62 66 76 77 83 88 89 90 91 53 96 71 60 69 97 64 59 92 68 98 81 55 84 85
- 86 78 54 58 99 72] </td><td>[70 74 95 56 57 62 63 65 66 67 73 52 75 76 77 79 80 82 83 87 88 89 90 93
- 94 53 96 61 71 60 69 97 64 59 68 98 81 84 85 86 58] </td><td>[70 74 95 56 57 62 63 65 66 67 51 73 75 76 77 79 80 82 87 88 89 93 94 53
- 61 71 97 64 59 68 98 81 84 85 58] </td><td>[70 74 95 56 57 62 63 65 66 67 51 73 52 75 76 77 79 80 82 83 87 88 89 90
- 91 93 94 96 61 71 60 69 97 64 59 92 68 98 81 55 50 84 85 86 78 58] </td><td>[56 57 63 65 66 67 73 75 77 80 89 94 61 71 69 97 64 59 68 98 81 55 50 84
- 85 86 78 58 99 72] </td><td>[56 57 62 63 65 66 67 73 75 77 80 87 89 94 53 96 61 71 60 69 97 64 59 92
- 68 98 81 50 84 85 86 78 54 58 99 72] </td><td>[70 74 95 57 62 63 65 66 67 51 73 52 75 76 77 79 80 82 87 88 89 93 94 53
- 61 71 97 64 59 68 98 81 55 84 85 54 58] </td><td>[70 74 95 56 62 63 65 66 67 51 73 52 75 76 77 79 80 82 83 87 88 89 90 93
- 94 53 96 61 71 60 69 97 64 59 92 68 98 81 55 84 85 86 78 54 58 99 72] </td><td>[70 74 95 56 57 62 63 65 66 67 51 73 52 75 76 77 79 80 82 83 87 88 89 90
- 91 93 94 53 96 61 71 60 69 97 64 59 92 68 98 81 55 50 84 85 86 78 54 99
- 72] </td><td>[70 74 95 56 57 62 63 65 66 67 51 73 52 75 76 77 79 80 82 83 87 88 89 90
- 93 94 53 96 61 71 60 69 97 64 92 68 98 81 55 50 84 85 86 78 54 58 99 72] </td><td>[70 74 95 57 62 65 66 67 51 73 75 76 77 79 82 83 87 88 89 90 91 93 94 53
- 96 61 71 69 97 64 59 92 68 98 81 55 50 84 85 86 78 58 72] </td><td>[70 74 95 56 57 62 63 65 66 67 51 73 52 75 76 77 79 80 82 87 88 89 90 93
- 94 53 96 71 60 69 97 64 59 92 68 98 81 55 84 85 86 78 54 58 99 72] </td><td>[70 74 95 56 57 63 65 66 67 51 73 52 75 76 77 79 80 82 83 87 88 89 90 91
- 93 94 53 96 61 71 60 69 97 64 59 92 68 98 81 55 50 84 85 86 78 58] </td><td>[70 74 95 56 57 62 65 66 67 51 73 52 75 76 77 79 80 82 87 88 89 93 94 53
- 61 71 97 64 59 68 98 81 55 84 85 86 54 58 99 72] </td><td>[70 74 95 56 57 62 63 65 66 67 51 73 52 75 76 77 79 80 82 83 87 88 89 90
- 91 93 94 53 96 61 71 60 69 97 59 92 68 98 81 55 50 84 85 86 78 54 58 99
- 72] </td><td>[70 74 95 56 57 62 63 66 67 51 73 52 75 76 77 79 80 82 83 87 88 89 90 91
- 93 94 53 96 61 71 60 69 97 64 59 92 68 98 81 55 84 85 86 78 54 58] </td><td>[70 74 95 56 57 62 63 65 67 51 73 52 75 76 77 79 80 82 83 87 88 89 90 91
- 93 94 53 96 61 71 60 69 97 64 59 92 68 98 81 55 50 84 85 86 78 54 58] </td><td>[70 74 95 56 57 62 63 65 66 51 73 52 75 76 77 79 80 82 83 87 88 89 90 91
- 93 94 53 96 61 71 60 69 97 64 59 92 68 98 81 55 84 85 86 78 54 58 99] </td><td>[70 74 95 56 57 62 63 65 66 67 51 73 52 75 76 77 79 80 82 83 87 88 89 90
- 91 93 94 53 96 61 71 60 69 97 64 59 92 98 81 55 50 84 85 86 78 54 58 99
- 72] </td><td>[70 74 95 57 62 65 66 67 51 73 75 76 77 79 82 83 87 88 89 90 91 93 94 53
- 96 61 71 60 97 64 59 92 68 98 81 55 50 84 85 86 78 54 58 72] </td><td>[ 0  2 12 74 95 56 57 62 63 65 66 67 51 73 52 75 76 77 79 80 82 83 87 88
- 89 90 91 93 94 53 96 61 71 60 69 97 64 59 92 68 98 81 84 85 86 58] </td><td>[70 74 95 56 57 62 63 65 66 67 51 73 52 75 76 77 79 80 82 83 87 88 89 90
- 91 93 94 53 96 61 60 69 97 64 59 92 68 98 81 55 50 84 85 86 78 54 58 99
- 72] </td><td>[57 63 75 77 89 61 71 60 69 97 64 59 68 98 81 55 50 84 85 86 78 54 58 99]</td><td>[70 74 95 56 57 62 63 65 66 67 51 52 75 76 77 79 80 82 83 87 88 89 90 93
- 94 53 96 61 71 60 69 97 64 59 68 98 81 55 84 85 86 78 54 58] </td><td>[ 2 12 70 95 56 57 62 63 65 66 67 51 73 52 75 76 77 79 80 82 83 87 88 89
- 90 91 93 94 53 96 61 71 60 69 97 64 59 92 68 98 81 84 85 86 78 58] </td><td>[70 74 95 56 57 62 63 65 66 67 51 73 52 76 77 79 80 82 87 88 89 93 94 53
- 96 61 71 60 69 97 64 59 68 98 81 55 84 85 86 54 58 99 72] </td><td>[70 74 95 56 57 62 63 65 66 67 51 73 52 75 77 79 80 82 83 87 88 89 90 91
- 93 94 53 96 61 71 60 69 97 64 59 92 68 98 81 50 84 85 86 78 58] </td><td>[70 74 95 56 57 62 63 65 66 67 51 73 52 75 76 79 80 82 83 87 88 89 90 91
- 93 94 53 96 61 71 60 69 97 64 59 92 68 98 81 55 50 84 85 86 78 54 58 72] </td><td>[74 95 57 62 65 66 67 73 76 77 79 83 87 88 89 90 91 93 53 96 61 71 60 69
- 97 64 59 92 68 98 81 55 50 84 85 86 54 58 99 72] </td><td>[12 70 74 95 56 57 62 63 65 66 67 51 73 52 75 76 77 80 82 83 87 88 89 90
- 91 93 94 53 96 61 71 60 69 97 64 59 92 68 98 81 84 85 86 78 58] </td><td>[70 74 95 56 57 62 63 65 66 67 51 73 52 75 76 77 79 82 87 88 89 93 94 53
- 61 71 97 64 59 68 98 81 55 84 85 86 54 58 99] </td><td>[70 74 95 56 57 62 63 65 66 67 51 73 52 75 76 77 79 80 82 83 87 88 89 90
- 91 93 94 53 96 61 71 60 69 97 64 59 92 68 98 55 50 84 85 86 78 54 58 99
- 72] </td><td>[70 74 95 56 57 62 63 65 66 67 51 73 52 75 76 77 79 80 83 87 88 89 90 93
- 94 53 96 61 71 60 69 97 64 59 68 98 81 84 85 86 58] </td><td>[12 70 74 95 57 62 65 66 67 51 73 76 77 79 82 87 88 89 90 91 93 53 96 71
- 60 69 97 64 59 92 68 98 81 50 84 85 86 78 58] </td><td>[70 74 95 56 57 62 63 65 66 67 51 73 52 75 76 77 79 80 82 83 87 88 89 90
- 93 94 53 96 61 71 60 69 97 64 59 92 68 98 81 55 50 85 86 78 54 58 99 72] </td><td>[70 74 95 56 57 62 63 65 66 67 51 73 52 75 76 77 79 80 82 83 87 88 89 90
- 91 93 94 53 96 61 71 60 69 97 64 59 92 68 98 81 55 50 84 86 78 54 58 99
- 72] </td><td>[70 74 95 57 62 63 65 66 67 51 73 75 76 77 79 80 82 83 87 88 89 90 91 93
- 94 53 96 61 71 60 69 97 64 59 92 68 98 81 55 50 84 85 78 54 58 99 72] </td><td>[70 74 95 56 57 62 63 65 66 67 51 73 52 75 76 77 79 80 82 83 88 89 90 91
- 93 94 53 96 61 71 60 69 97 64 59 92 68 98 81 55 84 85 86 78 58] </td><td>[70 74 95 56 57 62 63 65 66 67 51 73 52 75 76 77 79 80 82 83 87 89 90 91
- 93 94 53 96 61 71 60 69 97 64 59 92 68 98 81 50 84 85 86 78 58] </td><td>[70 74 95 56 57 62 63 65 66 67 51 73 52 75 76 77 79 80 82 83 87 88 90 91
- 93 94 53 96 61 71 60 69 97 64 59 92 68 98 81 55 50 84 85 86 78 54 58 99
- 72] </td><td>[70 74 95 57 62 65 66 67 51 73 76 77 79 82 83 87 88 89 91 93 94 53 96 61
- 71 60 69 97 64 59 92 68 98 81 50 84 85 86 78 58] </td><td>[70 74 95 62 65 66 67 76 77 79 83 87 88 89 90 93 53 96 71 60 69 97 64 92
- 68 81 50 85 86 78 58] </td><td>[70 74 95 57 62 65 66 67 76 77 79 83 87 88 89 90 91 93 53 96 61 71 60 69
- 97 64 59 68 98 81 55 50 84 85 86 78 58] </td><td>[70 74 95 56 57 62 63 65 66 67 51 73 52 75 76 77 79 80 82 83 87 88 89 90
- 91 94 53 96 61 71 60 69 97 64 59 92 68 98 81 84 85 86 78 58] </td><td>[70 74 95 56 57 62 63 65 66 67 51 73 52 75 76 77 79 80 82 87 88 89 90 93
- 53 96 61 71 60 69 97 64 59 68 98 81 55 84 85 86 54 58 99] </td><td>[ 0 12 70 74 56 57 62 63 65 66 67 51 73 52 75 76 77 79 80 82 83 87 88 89
- 90 91 93 94 53 96 61 71 60 69 97 64 59 92 68 98 81 84 85 86 78 58] </td><td>[70 74 95 57 62 65 66 67 51 73 75 76 77 79 82 83 87 88 89 90 91 93 94 53
- 61 71 60 69 97 64 59 92 68 98 81 55 50 84 85 86 78 58] </td><td>[70 74 95 56 57 62 63 65 66 67 51 73 52 75 76 77 79 80 82 83 87 88 89 90
- 91 93 94 53 96 61 71 60 69 64 59 92 68 98 81 55 50 84 85 86 78 54 58 99
- 72] </td><td>[70 74 95 56 57 62 63 65 66 67 51 73 52 75 76 77 79 80 82 83 87 88 89 90
- 93 94 53 96 61 71 60 69 97 64 59 92 68 81 55 50 84 85 86 78 54 58 99 72] </td><td>[57 63 67 75 80 89 94 61 71 97 64 59 68 98 81 55 50 84 85 86 78 54 58 72]</td></tr>
+<tr><td>[48  1 49  3  4  5  6  7  8  9 11 47 13 14 15 17 18 19 22 25 26 27 28 29
+ 30 32 34 35 36 37 38 39 40 41 42 43 44 45 46  2 12 70 95] </td><td>[48 49  3  4  5  6  7  8 11 47 13 14 15 17 18 19 21 23 25 27 28 32 34 35
+ 37 39 40 42 43 44 45 46  0] </td><td>[49  3  4  5  6  7  8  9 11 47 13 14 15 16 17 18 19 20 22 26 27 28 29 30
+ 31 32 34 35 36 37 38 39 41 42 43 46  0 12 70 74] </td><td>[48  1 49  4  5  6  7  8  9 11 47 13 14 15 16 17 18 19 20 22 23 24 25 26
+ 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46  0  2 12] </td><td>[48  1 49  3  5  6  7  8  9 10 11 47 13 14 15 16 17 18 19 20 21 22 23 24
+ 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46  0  2] </td><td>[48  1 49  3  4  6  7  8  9 10 11 47 13 14 15 17 18 19 21 22 23 24 25 26
+ 27 28 29 30 32 33 34 35 36 37 38 39 40 42 43 44 45 46  0  2] </td><td>[48  1 49  3  4  5  7  8  9 11 47 13 14 15 16 17 18 19 20 22 23 24 25 26
+ 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46  0  2 12] </td><td>[48  1 49  3  4  5  6  8  9 11 47 13 14 15 16 17 18 19 20 21 22 23 24 25
+ 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46  0  2 12] </td><td>[48  1 49  3  4  5  6  7  9 11 47 13 14 15 16 17 18 19 20 22 23 25 26 27
+ 28 29 30 31 32 34 35 36 37 38 39 40 41 42 43 44 45 46  0  2 12] </td><td>[48 49  3  4  5  6  7  8 11 47 13 14 15 16 17 18 19 20 22 23 24 25 26 27
+ 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46  0  2 12] </td><td>[48 49  4  5 47 13 15 17 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34
+ 38 39 40 44 45 46] </td><td>[48  1 49  3  4  5  6  7  8  9 47 13 14 15 16 17 18 19 20 22 23 24 25 26
+ 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46  0  2 12] </td><td>[49  3  6  7  8  9 11 47 13 15 18 19 22 26 27 28 32 35 36 37 39 41 43  0
+  2 70 74 95 79 83] </td><td>[48  1 49  3  4  5  6  7  8  9 10 11 47 14 15 16 17 18 19 20 21 22 23 24
+ 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46  0  2
+ 12] </td><td>[48  1 49  3  4  5  6  7  8  9 11 47 13 15 17 18 19 22 23 25 27 28 29 30
+ 32 34 35 36 37 39 40 42 43 44 45 46  0  2] </td><td>[48  1 49  3  4  5  6  7  8  9 10 11 47 13 14 16 17 18 19 20 21 22 23 24
+ 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46  0  2
+ 12] </td><td>[49  3  4  6  7  8  9 11 47 13 15 17 19 20 22 23 24 25 26 27 28 29 30 31
+ 32 33 34 35 36 37 38 39 40 41 43  2] </td><td>[48  1 49  3  4  5  6  7  8  9 10 11 47 13 14 15 16 18 19 20 21 22 23 24
+ 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46  0  2] </td><td>[48  1 49  3  4  5  6  7  8  9 11 47 13 14 15 17 19 22 23 25 26 27 28 29
+ 30 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46  0  2 12] </td><td>[48  1 49  3  4  5  6  7  8  9 10 11 47 13 14 15 16 17 18 20 21 22 23 24
+ 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46  0  2
+ 12] </td><td>[49  3  4  6  7  8  9 10 11 47 13 15 16 17 19 22 23 24 25 26 27 28 29 30
+ 31 32 33 34 35 36 37 38 39 40 41 43 44 45 46  2] </td><td>[48  1 49  4  5  7 10 47 13 15 17 19 22 23 24 25 27 28 29 30 33 34 38 39
+ 40 44 45 46] </td><td>[48 49  3  4  5  6  7  8  9 10 11 47 13 14 15 16 17 18 19 20 21 23 24 25
+ 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 43 44 45 46  0  2 12] </td><td>[48  1 49  3  4  5  6  7  8  9 10 11 47 13 14 15 16 17 18 19 20 21 22 24
+ 25 26 27 28 29 30 31 32 33 34 35 37 38 39 40 41 42 43 44 45 46] </td><td>[48 49  3  4  5  6  7  9 10 11 47 13 15 16 17 19 20 21 22 23 25 26 27 28
+ 29 30 31 32 33 34 35 36 37 38 39 40 41 43 44 45 46] </td><td>[48  1 49  3  4  5  6  7  8  9 10 11 47 13 14 15 16 17 18 19 20 21 22 23
+ 24 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46  0] </td><td>[49  3  4  5  6  7  8  9 10 11 47 13 15 16 17 18 19 20 22 23 24 25 27 28
+ 29 30 31 32 33 34 35 36 37 38 39 40 41 43 44 45 46  0  2 12] </td><td>[48  1 49  3  4  5  6  7  8  9 10 11 47 13 14 15 16 17 18 19 20 21 22 23
+ 24 25 26 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46  0  2
+ 12] </td><td>[48  1 49  3  4  5  6  7  8  9 10 11 47 13 14 15 16 17 18 19 20 21 22 23
+ 24 25 26 27 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46  0  2
+ 12] </td><td>[48 49  3  4  5  6  7  8  9 10 11 47 13 14 15 16 17 18 19 20 21 22 23 24
+ 25 26 27 28 30 31 32 33 34 35 36 37 38 39 40 41 43 44 45 46  0  2] </td><td>[48 49  3  4  5  6  7  8  9 10 11 47 13 14 15 16 17 18 19 20 21 22 23 24
+ 25 26 27 28 29 31 32 33 34 35 36 37 38 39 40 41 43 44 45 46  0  2] </td><td>[49  3  4  6  7  8  9 10 11 47 13 15 16 17 19 20 22 23 24 25 26 27 28 29
+ 30 32 33 34 35 36 37 38 39 40 41 43 44 45 46  2] </td><td>[48  1 49  3  4  5  6  7  8  9 10 11 47 13 14 15 16 17 18 19 20 22 23 24
+ 25 26 27 28 29 30 31 33 34 35 36 37 38 39 40 41 42 43 44 45 46  0  2 12] </td><td>[48 49  3  4  5  6  7  9 10 11 47 13 15 16 17 18 19 20 21 22 23 24 25 26
+ 27 28 29 30 31 32 34 35 37 38 39 40 41 43 44 45 46] </td><td>[48  1 49  3  4  5  6  7  8  9 10 11 47 13 14 15 16 17 18 19 20 21 22 23
+ 24 25 26 27 28 29 30 31 32 33 35 36 37 38 39 40 41 43 44 45 46  0  2] </td><td>[48  1 49  3  4  5  6  7  8  9 11 47 13 14 15 16 17 18 19 20 22 23 24 25
+ 26 27 28 29 30 31 32 33 34 36 37 38 39 40 41 42 43 44 45 46  0  2 12] </td><td>[49  3  4  5  6  7  8  9 11 47 13 14 15 16 17 18 19 20 22 24 25 26 27 28
+ 29 30 31 32 34 35 37 38 39 41 43 45 46  0  2 12] </td><td>[48  1 49  3  4  5  6  7  8  9 11 47 13 14 15 16 17 18 19 20 22 23 24 25
+ 26 27 28 29 30 31 32 33 34 35 36 38 39 40 41 42 43 44 45 46  0  2 12] </td><td>[48 49  3  4  5  6  7  8  9 10 11 47 13 15 16 17 18 19 20 21 22 23 24 25
+ 26 27 28 29 30 31 32 33 34 35 36 37 39 40 41 43 44 45 46  0  2] </td><td>[48  1 49  3  4  5  6  7  8  9 10 11 47 13 14 15 16 17 18 19 20 21 22 23
+ 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 40 41 42 43 44 45 46  0  2
+ 12] </td><td>[48  1 49  3  4  5  6  7  8  9 10 11 47 13 14 15 16 17 18 19 20 21 22 23
+ 24 25 26 27 28 29 30 31 32 33 34 35 37 38 39 41 42 43 44 45 46  0] </td><td>[49  3  4  6  7  8  9 11 47 13 15 16 17 18 19 20 22 23 24 25 26 27 28 29
+ 30 31 32 33 34 35 36 37 38 39 40 43 45 46  0  2 12] </td><td>[48  1 49  3  4  5  6  7  8  9 11 47 13 14 15 17 18 19 23 25 27 28 32 35
+ 37 39 40 43 44 45 46  0  2] </td><td>[48  1 49  3  4  5  6  7  8  9 11 47 13 14 15 16 17 18 19 20 22 23 24 25
+ 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 44 45 46  0  2 12] </td><td>[48  1 49  3  4  5  6  7  8  9 10 11 47 13 14 15 17 18 19 20 21 22 23 24
+ 25 26 27 28 29 30 31 32 33 34 35 37 38 39 40 42 43 45 46  0] </td><td>[48  1 49  3  4  5  6  7  8  9 10 11 47 13 14 15 17 18 19 20 21 22 23 24
+ 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 46  0] </td><td>[48  1 49  3  4  5  6  7  8  9 10 11 47 13 14 15 17 18 19 20 21 22 23 24
+ 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45  0  2] </td><td>[48  1 49  3  4  5  6  7  8  9 10 11 13 14 15 16 17 18 19 20 21 22 23 24
+ 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46  0  2
+ 12] </td><td>[ 1 49  3  4  5  6  7  8  9 10 11 47 13 14 15 17 18 19 21 22 23 24 25 27
+ 28 29 30 32 33 34 35 37 38 39 40 42 43 44 45 46  0] </td><td>[48  1  3  4  5  6  7  8  9 10 11 47 13 14 15 16 17 18 19 20 21 22 23 24
+ 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46  0  2
+ 12] </td><td>[53 97 55 58 59 60 62 64 66 68 69 71 98 76 77 78 81 83 84 85 86 88 89 90
+ 91 92 96 54 72 99] </td><td>[70 74 95 53 97 56 57 58 59 60 61 62 63 64 65 66 67 68 69 71 52 73 98 75
+ 76 77 79 80 81 82 83 84 85 86 87 88 89 90 93 94 96] </td><td>[70 74 95 53 97 56 57 58 59 61 62 63 64 65 66 67 68 51 71 73 98 75 76 77
+ 79 80 81 82 84 85 87 88 89 93 94] </td><td>[70 74 95 97 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 51 71 52 73 98
+ 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 96 50] </td><td>[97 55 56 57 58 59 61 63 64 65 66 67 68 69 71 73 98 75 77 78 80 81 84 85
+ 86 89 94 50 72 99] </td><td>[53 97 56 57 58 59 60 61 62 63 64 65 66 67 68 69 71 73 98 75 77 78 80 81
+ 84 85 86 87 89 92 94 96 50 54 72 99] </td><td>[70 74 95 53 97 55 57 58 59 61 62 63 64 65 66 67 68 51 71 52 73 98 75 76
+ 77 79 80 81 82 84 85 87 88 89 93 94 54] </td><td>[70 74 95 53 97 55 56 58 59 60 61 62 63 64 65 66 67 68 69 51 71 52 73 98
+ 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 92 93 94 96 54 72 99] </td><td>[70 74 95 53 97 55 56 57 59 60 61 62 63 64 65 66 67 68 69 51 71 52 73 98
+ 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 96 50 54 72
+ 99] </td><td>[70 74 95 53 97 55 56 57 58 60 61 62 63 64 65 66 67 68 69 51 71 52 73 98
+ 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 92 93 94 96 50 54 72 99] </td><td>[70 74 95 53 97 55 57 58 59 61 62 64 65 66 67 68 69 51 71 73 98 75 76 77
+ 78 79 81 82 83 84 85 86 87 88 89 90 91 92 93 94 96 50 72] </td><td>[70 74 95 53 97 55 56 57 58 59 60 62 63 64 65 66 67 68 69 51 71 52 73 98
+ 75 76 77 78 79 80 81 82 84 85 86 87 88 89 90 92 93 94 96 54 72 99] </td><td>[70 74 95 53 97 55 56 57 58 59 60 61 63 64 65 66 67 68 69 51 71 52 73 98
+ 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 96 50] </td><td>[70 74 95 53 97 55 56 57 58 59 61 62 64 65 66 67 68 51 71 52 73 98 75 76
+ 77 79 80 81 82 84 85 86 87 88 89 93 94 54 72 99] </td><td>[70 74 95 53 97 55 56 57 58 59 60 61 62 63 65 66 67 68 69 51 71 52 73 98
+ 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 96 50 54 72
+ 99] </td><td>[70 74 95 53 97 55 56 57 58 59 60 61 62 63 64 66 67 68 69 51 71 52 73 98
+ 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 96 54] </td><td>[70 74 95 53 97 55 56 57 58 59 60 61 62 63 64 65 67 68 69 51 71 52 73 98
+ 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 96 50 54] </td><td>[70 74 95 53 97 55 56 57 58 59 60 61 62 63 64 65 66 68 69 51 71 52 73 98
+ 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 96 54 99] </td><td>[70 74 95 53 97 55 56 57 58 59 60 61 62 63 64 65 66 67 69 51 71 52 73 98
+ 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 96 50 54 72
+ 99] </td><td>[70 74 95 53 97 55 57 58 59 60 61 62 64 65 66 67 68 51 71 73 98 75 76 77
+ 78 79 81 82 83 84 85 86 87 88 89 90 91 92 93 94 96 50 54 72] </td><td>[ 0  2 12 74 95 53 97 56 57 58 59 60 61 62 63 64 65 66 67 68 69 51 71 52
+ 73 98 75 76 77 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 96] </td><td>[70 74 95 53 97 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 51 52 73 98
+ 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 96 50 54 72
+ 99] </td><td>[97 55 57 58 59 60 61 63 64 68 69 71 98 75 77 78 81 84 85 86 89 50 54 99]</td><td>[70 74 95 53 97 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 51 71 52 98
+ 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 93 94 96 54] </td><td>[ 2 12 70 95 53 97 56 57 58 59 60 61 62 63 64 65 66 67 68 69 51 71 52 73
+ 98 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 96] </td><td>[70 74 95 53 97 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 51 71 52 73
+ 98 76 77 79 80 81 82 84 85 86 87 88 89 93 94 96 54 72 99] </td><td>[70 74 95 53 97 56 57 58 59 60 61 62 63 64 65 66 67 68 69 51 71 52 73 98
+ 75 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 96 50] </td><td>[70 74 95 53 97 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 51 71 52 73
+ 98 75 76 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 96 50 54 72] </td><td>[74 95 53 97 55 57 58 59 60 61 62 64 65 66 67 68 69 71 73 98 76 77 79 81
+ 83 84 85 86 87 88 89 90 91 92 93 96 50 54 72 99] </td><td>[12 70 74 95 53 97 56 57 58 59 60 61 62 63 64 65 66 67 68 69 51 71 52 73
+ 98 75 76 77 78 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 96] </td><td>[70 74 95 53 97 55 56 57 58 59 61 62 63 64 65 66 67 68 51 71 52 73 98 75
+ 76 77 79 81 82 84 85 86 87 88 89 93 94 54 99] </td><td>[70 74 95 53 97 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 51 71 52 73
+ 98 75 76 77 78 79 80 82 83 84 85 86 87 88 89 90 91 92 93 94 96 50 54 72
+ 99] </td><td>[70 74 95 53 97 56 57 58 59 60 61 62 63 64 65 66 67 68 69 51 71 52 73 98
+ 75 76 77 79 80 81 83 84 85 86 87 88 89 90 93 94 96] </td><td>[12 70 74 95 53 97 57 58 59 60 62 64 65 66 67 68 69 51 71 73 98 76 77 78
+ 79 81 82 84 85 86 87 88 89 90 91 92 93 96 50] </td><td>[70 74 95 53 97 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 51 71 52 73
+ 98 75 76 77 78 79 80 81 82 83 85 86 87 88 89 90 92 93 94 96 50 54 72 99] </td><td>[70 74 95 53 97 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 51 71 52 73
+ 98 75 76 77 78 79 80 81 82 83 84 86 87 88 89 90 91 92 93 94 96 50 54 72
+ 99] </td><td>[70 74 95 53 97 55 57 58 59 60 61 62 63 64 65 66 67 68 69 51 71 73 98 75
+ 76 77 78 79 80 81 82 83 84 85 87 88 89 90 91 92 93 94 96 50 54 72 99] </td><td>[70 74 95 53 97 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 51 71 52 73
+ 98 75 76 77 78 79 80 81 82 83 84 85 86 88 89 90 91 92 93 94 96] </td><td>[70 74 95 53 97 56 57 58 59 60 61 62 63 64 65 66 67 68 69 51 71 52 73 98
+ 75 76 77 78 79 80 81 82 83 84 85 86 87 89 90 91 92 93 94 96 50] </td><td>[70 74 95 53 97 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 51 71 52 73
+ 98 75 76 77 78 79 80 81 82 83 84 85 86 87 88 90 91 92 93 94 96 50 54 72
+ 99] </td><td>[70 74 95 53 97 57 58 59 60 61 62 64 65 66 67 68 69 51 71 73 98 76 77 78
+ 79 81 82 83 84 85 86 87 88 89 91 92 93 94 96 50] </td><td>[70 74 95 53 97 58 60 62 64 65 66 67 68 69 71 76 77 78 79 81 83 85 86 87
+ 88 89 90 92 93 96 50] </td><td>[70 74 95 53 97 55 57 58 59 60 61 62 64 65 66 67 68 69 71 98 76 77 78 79
+ 81 83 84 85 86 87 88 89 90 91 93 96 50] </td><td>[70 74 95 53 97 56 57 58 59 60 61 62 63 64 65 66 67 68 69 51 71 52 73 98
+ 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 94 96] </td><td>[70 74 95 53 97 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 51 71 52 73
+ 98 75 76 77 79 80 81 82 84 85 86 87 88 89 90 93 96 54 99] </td><td>[ 0 12 70 74 53 97 56 57 58 59 60 61 62 63 64 65 66 67 68 69 51 71 52 73
+ 98 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 96] </td><td>[70 74 95 53 97 55 57 58 59 60 61 62 64 65 66 67 68 69 51 71 73 98 75 76
+ 77 78 79 81 82 83 84 85 86 87 88 89 90 91 92 93 94 50] </td><td>[70 74 95 53 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 51 71 52 73 98
+ 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 96 50 54 72
+ 99] </td><td>[70 74 95 53 97 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 51 71 52 73
+ 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 92 93 94 96 50 54 72 99] </td><td>[97 55 57 58 59 61 63 64 67 68 71 98 75 78 80 81 84 85 86 89 94 50 54 72]</td></tr>
 </tbody>
 </table>
 </div>
@@ -14764,8 +14740,7 @@ a.anchor-link {
 
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="Distances-of-Closest-datapoints">Distances of Closest datapoints<a class="anchor-link" href="#Distances-of-Closest-datapoints">&#182;</a></h3><p><code>For each example</code></p>
 
@@ -14773,13 +14748,14 @@ a.anchor-link {
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell   ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[149]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[9]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="c1"># print correspondig distances</span>
-<span class="n">closes_points_distances</span> <span class="o">=</span> <span class="n">neigh</span><span class="o">.</span><span class="n">radius_neighbors</span><span class="p">(</span><span class="n">radius</span><span class="o">=</span><span class="mf">2.5</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span> <span class="c1"># points within radius 1</span>
+<span class="n">closes_points_distances</span> <span class="o">=</span> <span class="n">neigh</span><span class="o">.</span><span class="n">radius_neighbors</span><span class="p">(</span><span class="n">radius</span><span class="o">=</span><span class="mf">2.5</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span> <span class="c1"># points within radius 2.5</span>
 <span class="n">pp</span><span class="p">(</span><span class="n">closes_points_distances</span><span class="p">)</span>
 </pre></div>
+
 
      </div>
 </div>
@@ -14801,569 +14777,569 @@ a.anchor-link {
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output " data-mime-type="text/html">
 <table>
 <tbody>
-<tr><td>[2.00125651 1.38131852 0.98321179 1.86730039 1.93276734 1.04095661
- 1.32186205 0.66279136 1.9179434  1.45403208 1.92223566 1.81590286
- 1.09392835 1.60925523 2.12599071 0.96356768 2.26315759 2.42329617
- 1.79245602 1.70034347 1.777776   1.06989784 1.75024547 1.74109451
- 2.10391683 2.33140832 1.52094702 0.82403847 2.31798191 1.65914873
- 1.44064932 2.23498257 1.63714128] </td><td>[2.00125651 2.39242195 2.12617245 1.14694608 2.13037065 1.98080156
- 2.49974883 0.94985634 2.03676127 2.47089563 1.06854515 2.07346736
- 2.14234074 2.12661442 0.61533122 2.42906908 2.36813325 1.71666114
- 1.48052417 1.65574284 1.06982728 2.02661656] </td><td>[1.38131852 1.23446157 2.41042781 1.55951421 1.93533006 0.85770345
- 1.5593633  1.03030645 0.62399912 1.98574971 2.4694347  2.18409103
+<tr><td>[2.23498257 2.00125651 1.63714128 0.98321179 1.86730039 1.93276734
+ 1.04095661 1.32186205 0.66279136 1.9179434  1.45403208 1.44064932
+ 1.81590286 1.09392835 1.60925523 2.12599071 0.96356768 2.26315759
+ 2.42329617 1.79245602 1.70034347 1.777776   1.06989784 1.75024547
+ 1.74109451 2.10391683 2.33140832 1.52094702 0.82403847 2.31798191
+ 1.65914873 1.38131852 1.92223566] </td><td>[1.06982728 2.02661656 2.39242195 2.12617245 1.14694608 2.13037065
+ 1.98080156 2.49974883 1.65574284 0.94985634 2.03676127 2.47089563
+ 1.06854515 2.07346736 2.14234074 2.12661442 0.61533122 2.42906908
+ 2.36813325 1.71666114 1.48052417 2.00125651] </td><td>[2.22086161 1.23446157 2.41042781 1.55951421 1.93533006 0.85770345
+ 1.5593633  1.03030645 2.26253274 1.98574971 2.4694347  2.18409103
  2.48865783 2.27090674 2.35374105 2.43759486 2.38704088 2.35999359
  2.20941335 1.78542499 1.58742591 0.77236261 1.4941206  2.41174782
- 1.50922295 1.0536544  2.26253274 2.22086161] </td><td>[0.98321179 2.39242195 1.23446157 1.19383853 1.79659631 0.3320945
- 0.70108454 0.54664466 0.94849187 0.59698423 1.85454845 0.90503929
+ 1.50922295 1.0536544  1.38131852 0.62399912] </td><td>[2.15306236 2.39242195 0.99187282 1.19383853 1.79659631 0.3320945
+ 0.70108454 0.54664466 0.94849187 0.59698423 1.04333617 0.90503929
  1.72228013 0.95532211 1.33397472 1.38243167 1.34590641 2.36729116
  1.48763211 2.39070172 1.9224455  1.78706938 1.13712483 0.99330706
  1.5984492  1.63585157 2.36418836 0.8122309  1.86848003 0.35697428
  1.09988334 0.76459042 1.87039409 1.27859434 2.36248247 1.46716703
- 2.116799   0.23046855 2.35324748 1.9283827  1.35006026 1.04333617
- 2.15306236 0.99187282] </td><td>[1.86730039 2.12617245 2.41042781 1.19383853 1.07256525 0.91127175
- 0.5524637  1.7118753  1.33144509 2.46179539 1.50506479 0.61606655
- 1.94870803 0.26019593 0.35287056 1.55085956 0.76742787 2.06029443
- 2.22304261 0.9409748  1.20670451 1.63422834 0.792602   1.64260211
- 0.07710361 0.20125034 0.93814972 0.95768971 2.2517233  0.85948936
- 1.52787091 0.88044075 0.87866165 2.06192253 1.20644577 1.25227158
- 0.41112746 1.16962426 2.02825551 2.17689423 1.41146653 1.16218268
- 0.86548813 0.64608846 0.54664395 1.37996559 0.23029192] </td><td>[1.93276734 1.14694608 1.79659631 1.07256525 1.46850282 1.16001481
- 2.13923109 2.31454914 2.31155959 1.64439722 1.38881757 1.07616623
- 1.38803045 1.11507094 1.8351879  1.91577012 2.00207352 1.55215799
- 2.42266238 1.48992019 1.04029706 1.15440776 1.97671329 1.98913197
- 1.85635462 2.03248353 1.75266768 1.44868048 2.15462213 2.27233174
- 1.47046736 1.42136941 1.41489265 1.9342396  1.2789008  0.59430188
- 0.48193398 0.77726236 0.35747789 1.05242359] </td><td>[1.04095661 2.13037065 1.55951421 0.3320945  0.91127175 1.46850282
- 0.38150146 0.80260178 1.0736879  0.87000624 2.18177243 0.77911369
+ 2.116799   0.23046855 2.35324748 1.9283827  1.35006026 0.98321179
+ 1.23446157 1.85454845] </td><td>[1.37996559 2.12617245 0.23029192 1.19383853 1.07256525 0.91127175
+ 0.5524637  1.7118753  1.33144509 2.46179539 1.50506479 0.54664395
+ 0.61606655 1.94870803 0.26019593 0.35287056 1.55085956 0.76742787
+ 2.06029443 2.22304261 0.9409748  1.20670451 1.63422834 0.792602
+ 1.64260211 0.07710361 0.20125034 0.93814972 0.95768971 2.2517233
+ 0.85948936 1.52787091 0.88044075 0.87866165 2.06192253 1.20644577
+ 1.25227158 0.41112746 1.16962426 2.02825551 2.17689423 1.41146653
+ 1.16218268 0.86548813 0.64608846 1.86730039 2.41042781] </td><td>[0.35747789 1.14694608 1.05242359 1.79659631 1.07256525 1.46850282
+ 1.16001481 2.13923109 2.31454914 2.31155959 0.77726236 1.64439722
+ 1.38881757 1.07616623 1.38803045 1.11507094 1.8351879  1.91577012
+ 2.00207352 1.55215799 2.42266238 1.48992019 1.04029706 1.15440776
+ 1.97671329 1.98913197 1.85635462 2.03248353 1.75266768 1.44868048
+ 2.15462213 2.27233174 1.47046736 1.42136941 1.41489265 1.9342396
+ 1.2789008  0.59430188 0.48193398 1.93276734] </td><td>[1.82561043 2.13037065 0.69331916 0.3320945  0.91127175 1.46850282
+ 0.38150146 0.80260178 1.0736879  0.87000624 0.71124168 0.77911369
  1.55300883 0.65812711 1.10949182 1.17818558 1.22413164 2.37727483
  1.38851436 2.11792763 2.39836456 1.67760307 1.82032643 0.84670335
  0.71766722 1.47705385 1.51211692 2.42755075 0.78396978 2.41544284
  1.66979266 0.03277234 1.40828017 0.88265571 1.77584343 1.07458893
  2.07780547 1.68402523 1.91746624 0.51523851 2.05560898 1.60221425
- 1.01809142 0.71124168 1.82561043 0.69331916] </td><td>[1.32186205 1.98080156 1.93533006 0.70108454 0.5524637  1.16001481
- 0.38150146 1.1803787  1.19494987 1.1551242  0.65557654 1.57337763
- 0.29232096 0.81138926 1.17180093 1.04658671 2.30276848 1.22669784
- 1.75374543 2.12907247 1.34038708 1.79011617 0.48144259 0.37863386
- 1.28354125 1.3140559  2.41319197 0.78222961 2.0780761  1.38022058
- 0.35107436 1.71579867 1.01933044 1.60032245 0.80477588 1.70604356
- 1.87004508 1.87916565 0.89659697 1.67737332 1.22775832 0.68476671
- 0.38302642 1.51547926 0.32422981] </td><td>[0.66279136 2.49974883 0.85770345 0.54664466 1.7118753  2.13923109
- 0.80260178 1.1803787  1.3475562  0.82754239 1.47043929 1.44843209
+ 1.01809142 1.04095661 1.55951421 2.18177243] </td><td>[1.51547926 1.98080156 0.32422981 0.70108454 0.5524637  1.16001481
+ 0.38150146 1.1803787  1.19494987 1.1551242  0.38302642 0.65557654
+ 1.57337763 0.29232096 0.81138926 1.17180093 1.04658671 2.30276848
+ 1.22669784 1.75374543 2.12907247 1.34038708 1.79011617 0.48144259
+ 0.37863386 1.28354125 1.3140559  2.41319197 0.78222961 2.0780761
+ 1.38022058 0.35107436 1.71579867 1.01933044 1.60032245 0.80477588
+ 1.70604356 1.87004508 1.87916565 0.89659697 1.67737332 1.22775832
+ 0.68476671 1.32186205 1.93533006] </td><td>[2.48298254 2.49974883 1.49591905 0.54664466 1.7118753  2.13923109
+ 0.80260178 1.1803787  1.3475562  0.82754239 1.45795896 1.44843209
  1.67496418 1.4606631  1.87713056 1.43204324 1.8839122  2.01722305
  2.46180102 2.22959863 1.64881449 1.51513076 2.13422677 2.1720339
  1.33125333 2.41510163 0.83478006 1.0890418  1.19245817 2.39421904
  1.82444389 1.68209072 2.10105552 0.31630761 2.37436974 1.74640689
- 1.45795896 2.48298254 1.49591905] </td><td>[1.9179434  1.5593633  0.94849187 1.33144509 2.31454914 1.0736879
- 1.19494987 1.3475562  0.56261506 2.04669189 0.71848846 1.24236164
- 1.64666437 1.20743235 2.25175261 0.89164342 1.47454358 0.92192291
- 2.26141556 2.03089464 1.73223315 0.88622373 1.32705391 1.18255479
- 1.06722853 1.10265049 1.42445353 0.47221533 2.3474349  1.51993548
- 1.06748239 0.90982503 0.19138304 1.21544082 1.10395909 2.29453244
- 0.69900714 1.09725268 2.35743762 2.19659467 1.83373153 1.56126942
- 1.26980459] </td><td>[2.46179539 2.2604523  2.36725196 1.54904806 2.31668342 1.30608186
+ 0.66279136 0.85770345 1.47043929] </td><td>[1.26980459 0.94849187 1.33144509 2.31454914 1.0736879  1.19494987
+ 1.3475562  0.56261506 1.56126942 0.71848846 1.24236164 1.64666437
+ 1.20743235 2.25175261 0.89164342 1.47454358 0.92192291 2.26141556
+ 2.03089464 1.73223315 0.88622373 1.32705391 1.18255479 1.06722853
+ 1.10265049 1.42445353 0.47221533 2.3474349  1.51993548 1.06748239
+ 0.90982503 0.19138304 1.21544082 1.10395909 2.29453244 0.69900714
+ 1.09725268 2.35743762 2.19659467 1.83373153 1.9179434  1.5593633
+ 2.04669189] </td><td>[2.46179539 2.2604523  2.36725196 1.54904806 2.31668342 1.30608186
  1.27768205 1.67884508 2.17123766 2.13609637 0.94231768 1.75223029
- 2.08536572 2.31969642 1.40968491 1.53547852 2.22379381] </td><td>[1.45403208 1.03030645 0.59698423 1.50506479 2.31155959 0.87000624
- 1.1551242  0.82754239 0.56261506 1.57548394 0.98905877 2.31030731
- 1.32608752 2.14580745 1.50901157 1.97866224 1.32679669 2.02953495
- 1.40733437 2.09094505 1.44344802 1.47201584 1.31451169 1.54603974
- 1.58380653 1.94493455 0.76670995 1.94155987 0.88159921 0.56419866
- 0.46564039 1.7429018  1.42136584 0.88858395 0.64414733 2.33806242
- 1.83979209 1.53524502 1.36126084] </td><td>[1.92223566 0.62399912 1.85454845 2.18177243 1.47043929 2.04669189
- 1.57548394 2.34217273 2.20921672 1.15147635 2.01976411 1.80594923
- 1.67762511] </td><td>[1.81590286 1.98574971 0.90503929 0.61606655 1.64439722 0.77911369
- 0.65557654 1.44843209 0.71848846 0.98905877 2.22606469 0.575794
- 2.0220166  0.52248578 1.82592544 0.44812417 1.64845306 0.60944816
- 1.61766452 1.65985312 1.102488   1.13872854 0.61994099 0.49009558
- 0.70237455 0.73861334 1.76253863 0.25177028 1.79757819 0.98259871
- 0.75293034 1.51446588 0.61219556 0.99673286 0.43230778 1.62790219
- 1.41289835 1.13304431 1.66980718 1.47939067 1.17511502 0.94619177
- 1.97336935 0.59473606] </td><td>[1.09392835 0.94985634 2.4694347  1.72228013 1.94870803 1.38881757
- 1.55300883 1.57337763 1.67496418 2.31030731 2.22606469 1.75759202
- 2.29368584 0.40345639 1.87625628 1.87391281 2.31044276 1.56285729
- 2.43276234 2.32350495 0.42884827 1.68684681 1.95163845 1.4131823
- 1.40206597 1.55483556 1.76514583] </td><td>[1.60925523 2.03676127 2.18409103 0.95532211 0.26019593 1.07616623
- 0.65812711 0.29232096 1.4606631  1.24236164 1.32608752 0.575794
- 1.75759202 0.54960805 1.35487908 0.87011168 2.16376204 2.4366457
- 1.052585   1.46328482 1.86493424 1.05045035 1.69501251 0.18987742
- 0.11640005 1.08253621 1.10852524 2.31644009 0.78026732 1.78715023
- 1.11120823 0.62588403 1.88967712 1.091382   1.40286288 0.56683718
- 1.41980084 1.93945738 2.02019697 1.16605907 1.3998956  1.0120849
- 0.60084771 0.38525726 1.41509957 0.03679264] </td><td>[1.64666437 2.14580745 2.0220166  2.20428086 1.75151372 0.58336837
+ 2.08536572 2.31969642 1.40968491 1.53547852 2.22379381] </td><td>[1.36126084 0.59698423 1.50506479 2.31155959 0.87000624 1.1551242
+ 0.82754239 0.56261506 1.53524502 0.98905877 2.31030731 1.32608752
+ 2.14580745 1.50901157 1.97866224 1.32679669 2.02953495 1.40733437
+ 2.09094505 1.44344802 1.47201584 1.31451169 1.54603974 1.58380653
+ 1.94493455 0.76670995 1.94155987 0.88159921 0.56419866 0.46564039
+ 1.7429018  1.42136584 0.88858395 0.64414733 2.33806242 1.83979209
+ 1.45403208 1.03030645 1.57548394] </td><td>[1.85454845 2.18177243 1.47043929 2.04669189 1.57548394 2.34217273
+ 2.20921672 1.15147635 2.01976411 1.80594923 1.67762511 1.92223566
+ 0.62399912] </td><td>[1.97336935 0.59473606 0.90503929 0.61606655 1.64439722 0.77911369
+ 0.65557654 1.44843209 0.71848846 0.98905877 0.94619177 2.22606469
+ 0.575794   2.0220166  0.52248578 1.82592544 0.44812417 1.64845306
+ 0.60944816 1.61766452 1.65985312 1.102488   1.13872854 0.61994099
+ 0.49009558 0.70237455 0.73861334 1.76253863 0.25177028 1.79757819
+ 0.98259871 0.75293034 1.51446588 0.61219556 0.99673286 0.43230778
+ 1.62790219 1.41289835 1.13304431 1.66980718 1.47939067 1.17511502
+ 1.81590286 1.98574971] </td><td>[1.55483556 0.94985634 1.76514583 1.72228013 1.94870803 1.38881757
+ 1.55300883 1.57337763 1.67496418 2.31030731 1.40206597 2.22606469
+ 1.75759202 2.29368584 0.40345639 1.87625628 1.87391281 2.31044276
+ 1.56285729 2.43276234 2.32350495 0.42884827 1.68684681 1.95163845
+ 1.4131823  1.09392835 2.4694347 ] </td><td>[1.41509957 2.03676127 0.03679264 0.95532211 0.26019593 1.07616623
+ 0.65812711 0.29232096 1.4606631  1.24236164 1.32608752 0.38525726
+ 0.575794   1.75759202 0.54960805 1.35487908 0.87011168 2.16376204
+ 2.4366457  1.052585   1.46328482 1.86493424 1.05045035 1.69501251
+ 0.18987742 0.11640005 1.08253621 1.10852524 2.31644009 0.78026732
+ 1.78715023 1.11120823 0.62588403 1.88967712 1.091382   1.40286288
+ 0.56683718 1.41980084 1.93945738 2.02019697 1.16605907 1.3998956
+ 1.0120849  0.60084771 1.60925523 2.18409103] </td><td>[1.64666437 2.14580745 2.0220166  2.20428086 1.75151372 0.58336837
  1.58838808 1.91135069 2.36771142 0.88452092 2.47467343 1.63778716
  1.63548    0.26523265 1.90472214 2.03283551 2.16008265 1.82866327
- 1.40204973 2.11689823 1.42458737] </td><td>[2.12599071 2.47089563 2.48865783 1.33397472 0.35287056 1.38803045
+ 1.40204973 2.11689823 1.42458737] </td><td>[1.66847226 2.47089563 0.5346001  1.33397472 0.35287056 1.38803045
  1.10949182 0.81138926 1.87713056 1.20743235 2.2604523  1.50901157
- 0.52248578 2.29368584 0.54960805 2.20428086 1.89338448 0.46034217
- 1.72505947 2.25057832 0.61603479 1.09755649 1.31869127 0.59411343
- 1.34686775 0.41976413 0.43943556 0.59286189 0.60949701 1.93926389
- 0.76647851 1.31839268 0.56904573 1.07735033 2.03653302 1.12713323
- 0.90217834 0.10657758 1.10549727 1.87797058 1.56328746 1.15286032
- 1.06752756 0.99107009 0.89373091 1.66847226 0.5346001 ] </td><td>[0.96356768 1.06854515 2.27090674 1.38243167 1.55085956 1.11507094
- 1.17818558 1.17180093 1.43204324 2.25175261 1.97866224 1.82592544
- 0.40345639 1.35487908 1.89338448 2.20924333 2.39133665 2.27680635
- 1.47746551 1.47112303 2.43441668 2.46172634 1.91881619 2.4275062
- 1.18464448 2.43889985 2.06082155 1.92122049 2.41434664 0.73993198
- 1.38326412 2.30579336 1.63359086 1.04664942 1.00477257 1.35216515
- 1.36311013] </td><td>[2.26315759 2.35374105 1.34590641 0.76742787 1.8351879  1.22413164
- 1.04658671 1.8839122  0.89164342 2.36725196 1.32679669 0.44812417
- 0.87011168 1.75151372 0.46034217 2.20924333 1.29865594 0.18274958
- 1.38383126 1.22983655 0.85627675 0.88696645 0.81413254 0.75612617
- 0.25428226 0.29082434 1.48628424 0.57344731 1.45948097 0.62917578
- 1.19682709 1.78899305 0.8774327  0.55697554 0.3663893  1.43266487
- 1.50006697 1.57088051 1.51916212 1.5248302  1.41082727 1.25335957
- 2.12573133 0.87204876] </td><td>[2.36729116 2.06029443 2.37727483 2.30276848 1.47454358 2.02953495
- 1.64845306 2.16376204 0.58336837 1.72505947 1.29865594 1.12010149
- 2.20697931 1.33309196 1.81339375 0.58862404 2.11129189 2.05191441
- 1.13552692 1.12518048 0.38628274 1.59368484 1.97059583 1.47872544
- 2.35784226 2.19577715 1.62653796 0.85974484 1.64993537 2.32377143
- 1.51866939 2.47456924 2.16827782] </td><td>[2.22304261 1.91577012 1.54904806 2.4366457  2.25057832 1.25787011
- 2.16548672 1.76156208 2.26579202 2.42067751 1.48993641 2.06007557
- 2.35261229 1.18118751 1.09876235 1.49282185 2.14812124 2.40883974
- 1.72467202 2.39985322] </td><td>[2.42329617 2.43759486 1.48763211 0.9409748  2.00207352 1.38851436
- 1.22669784 2.01722305 0.92192291 2.31668342 1.40733437 0.60944816
- 1.052585   1.58838808 0.61603479 2.39133665 0.18274958 1.12010149
- 1.42473128 1.12700218 0.91073567 0.74255878 0.99119775 0.93828559
- 0.14566286 0.18075426 1.32347622 0.68803621 1.43776432 0.63106401
- 1.36236466 1.83144433 0.94478108 0.38761242 0.53246248 1.49074897
- 1.46874593 1.70805238 1.59451173 1.66392955 1.58645304 1.43534177
- 2.28396339 1.05400239] </td><td>[2.39070172 1.20670451 1.55215799 2.11792763 1.75374543 2.26141556
- 1.30608186 1.61766452 1.46328482 1.09755649 1.38383126 2.20697931
- 1.25787011 1.42473128 1.05401694 0.52937959 2.09398982 1.27341626
- 1.4022226  1.29716503 1.27658003 1.85370287 0.49140025 0.80360666
- 2.08528984 2.20857445 1.40910641 1.18585321 0.15130611 0.33143198
- 0.95908089 1.47458019 1.61072369 1.616399   1.42989288] </td><td>[1.63422834 2.42266238 2.39836456 2.12907247 2.03089464 1.27768205
- 1.65985312 1.86493424 1.91135069 1.31869127 1.22983655 1.33309196
- 2.16548672 1.12700218 1.05401694 0.93579644 1.46752454 1.71039982
- 1.75762294 0.99099391 0.95281604 1.71231231 1.80127122 0.67571917
- 0.75454711 2.36777732 2.07076594 0.82839286 1.32981711 1.20058557
- 2.46500147 1.37868862 1.87765867 2.17599103 2.17418454 1.84616136] </td><td>[1.9224455  0.792602   1.48992019 1.67760307 1.34038708 2.46180102
- 1.73223315 1.67884508 2.09094505 1.102488   1.05045035 2.36771142
- 0.59411343 2.27680635 0.85627675 1.81339375 1.76156208 0.91073567
- 0.52937959 0.93579644 1.61404132 0.86827329 0.96568179 0.79382747
- 0.7790557  2.11478791 1.33158564 0.73863965 0.33516601 1.64490375
- 1.68311438 0.96606719 0.67107575 0.58038516 2.3560907  2.15030004
- 0.69017909 0.96978372 1.25141303 1.29200429 1.6666994  1.02248996] </td><td>[2.38704088 1.78706938 1.64260211 1.82032643 1.79011617 2.22959863
- 0.88622373 1.44344802 1.13872854 1.69501251 0.88452092 1.34686775
- 0.88696645 0.58862404 0.74255878 2.09398982 1.46752454 1.61404132
- 1.67978874 1.59150835 0.82716513 0.8368412  0.62381451 1.03936113
- 1.98842958 1.29477966 1.80345032 1.65109546 1.03907487 0.70123922
- 1.25274488 2.18188845 1.03920569 1.96369847 2.30415739 2.40548625
- 2.27396027 2.07690407 1.70627496] </td><td>[1.79245602 2.07346736 2.35999359 1.13712483 0.07710361 1.04029706
- 0.84670335 0.48144259 1.64881449 1.32705391 1.47201584 0.61994099
- 1.87625628 0.18987742 0.41976413 1.47746551 0.81413254 2.11129189
- 2.26579202 0.99119775 1.27341626 1.71039982 0.86827329 1.67978874
- 0.15750784 0.99659525 1.01777072 2.29314895 0.8551971  1.60238649
- 0.95630119 0.81429226 2.03207858 1.19349731 1.31316966 0.46776773
- 1.2312378  2.02569486 2.11028382 1.35156687 1.21613285 0.8782009
- 0.59712039 0.47465342 1.35808963 0.15731553] </td><td>[1.70034347 2.14234074 2.20941335 0.99330706 0.20125034 1.15440776
- 0.71766722 0.37863386 1.51513076 1.18255479 1.31451169 0.49009558
- 1.87391281 0.11640005 2.47467343 0.43943556 1.47112303 0.75612617
- 2.05191441 2.42067751 0.93828559 1.4022226  1.75762294 0.96568179
- 1.59150835 0.15750784 0.96627334 0.99215179 2.21125591 0.71293257
- 1.70427202 1.0055249  0.68491011 1.87466349 1.04283449 1.28657916
- 0.45122462 1.36931807 1.88153977 2.13548799 1.21236716 1.36339883
- 1.03293913 0.68890971 0.49730311 1.4844559  0.11640991] </td><td>[1.5984492  0.93814972 1.97671329 1.47705385 1.28354125 2.13422677
- 1.06722853 2.17123766 1.54603974 0.70237455 1.08253621 1.63778716
- 0.59286189 2.43441668 0.25428226 1.13552692 0.14566286 1.29716503
- 0.99099391 0.79382747 0.82716513 0.99659525 0.96627334 0.03827137
- 1.37521756 0.81268647 1.29354491 0.49646852 1.44937457 1.97651819
- 1.08554138 0.32034877 0.52883159 1.37054052 1.60843842 1.82229511
- 1.4828713  1.6019499  1.58237453 1.45770259 2.24328501 1.07902283] </td><td>[1.63585157 0.95768971 1.98913197 1.51211692 1.3140559  2.1720339
- 1.10265049 2.13609637 1.58380653 0.73861334 1.10852524 1.63548
- 0.60949701 2.46172634 0.29082434 1.12518048 0.18075426 1.27658003
- 0.95281604 0.7790557  0.8368412  1.01777072 0.99215179 0.03827137
- 1.37395119 0.85093502 1.26233808 0.47379311 1.48425494 2.01219855
- 1.12293882 0.29568294 0.55052375 1.35325522 1.63704743 1.85993439
- 1.46902909 1.60475294 1.60034511 1.48159037 2.25150564 1.10405773] </td><td>[2.36418836 2.2517233  2.42755075 2.41319197 1.42445353 1.94493455
- 1.76253863 2.31644009 0.26523265 1.93926389 1.48628424 0.38628274
- 1.32347622 1.71231231 2.11478791 0.62381451 2.29314895 2.21125591
- 1.37521756 1.37395119 1.65394631 2.33657421 1.7807188  2.4125722
- 2.01344715 1.60064858 1.14888031 1.8516795  1.29285209 2.32663949] </td><td>[1.777776   1.78542499 0.8122309  0.85948936 1.85635462 0.78396978
- 0.78222961 1.33125333 0.47221533 0.76670995 2.34217273 0.25177028
+ 0.89373091 0.52248578 2.29368584 0.54960805 2.20428086 1.89338448
+ 0.46034217 1.72505947 2.25057832 0.61603479 1.09755649 1.31869127
+ 0.59411343 1.34686775 0.41976413 0.43943556 0.59286189 0.60949701
+ 1.93926389 0.76647851 1.31839268 0.56904573 1.07735033 2.03653302
+ 1.12713323 0.90217834 0.10657758 1.10549727 1.87797058 1.56328746
+ 1.15286032 1.06752756 0.99107009 2.12599071 2.48865783] </td><td>[1.35216515 1.06854515 1.36311013 1.38243167 1.55085956 1.11507094
+ 1.17818558 1.17180093 1.43204324 2.25175261 1.97866224 1.00477257
+ 1.82592544 0.40345639 1.35487908 1.89338448 2.20924333 2.39133665
+ 2.27680635 1.47746551 1.47112303 2.43441668 2.46172634 1.91881619
+ 2.4275062  1.18464448 2.43889985 2.06082155 1.92122049 2.41434664
+ 0.73993198 1.38326412 2.30579336 1.63359086 1.04664942 0.96356768
+ 2.27090674] </td><td>[2.12573133 0.87204876 1.34590641 0.76742787 1.8351879  1.22413164
+ 1.04658671 1.8839122  0.89164342 2.36725196 1.32679669 1.25335957
+ 0.44812417 0.87011168 1.75151372 0.46034217 2.20924333 1.29865594
+ 0.18274958 1.38383126 1.22983655 0.85627675 0.88696645 0.81413254
+ 0.75612617 0.25428226 0.29082434 1.48628424 0.57344731 1.45948097
+ 0.62917578 1.19682709 1.78899305 0.8774327  0.55697554 0.3663893
+ 1.43266487 1.50006697 1.57088051 1.51916212 1.5248302  1.41082727
+ 2.26315759 2.35374105] </td><td>[2.16827782 2.36729116 2.06029443 2.37727483 2.30276848 1.47454358
+ 2.02953495 1.64845306 2.16376204 0.58336837 1.72505947 1.29865594
+ 1.12010149 2.20697931 1.33309196 1.81339375 0.58862404 2.11129189
+ 2.05191441 1.13552692 1.12518048 0.38628274 1.59368484 1.97059583
+ 1.47872544 2.35784226 2.19577715 1.62653796 0.85974484 1.64993537
+ 2.32377143 1.51866939 2.47456924] </td><td>[1.72467202 2.39985322 2.22304261 1.91577012 1.54904806 2.40883974
+ 2.4366457  2.25057832 1.25787011 2.16548672 1.76156208 2.26579202
+ 2.42067751 1.48993641 2.06007557 2.35261229 1.18118751 1.09876235
+ 1.49282185 2.14812124] </td><td>[2.28396339 1.05400239 1.48763211 0.9409748  2.00207352 1.38851436
+ 1.22669784 2.01722305 0.92192291 2.31668342 1.40733437 1.43534177
+ 0.60944816 1.052585   1.58838808 0.61603479 2.39133665 0.18274958
+ 1.12010149 1.42473128 1.12700218 0.91073567 0.74255878 0.99119775
+ 0.93828559 0.14566286 0.18075426 1.32347622 0.68803621 1.43776432
+ 0.63106401 1.36236466 1.83144433 0.94478108 0.38761242 0.53246248
+ 1.49074897 1.46874593 1.70805238 1.59451173 1.66392955 1.58645304
+ 2.42329617 2.43759486] </td><td>[1.616399   1.42989288 2.39070172 1.20670451 1.55215799 2.11792763
+ 1.75374543 2.26141556 1.30608186 1.61072369 1.61766452 1.46328482
+ 1.09755649 1.38383126 2.20697931 1.25787011 1.42473128 1.05401694
+ 0.52937959 2.09398982 1.27341626 1.4022226  1.29716503 1.27658003
+ 1.85370287 0.49140025 0.80360666 2.08528984 2.20857445 1.40910641
+ 1.18585321 0.15130611 0.33143198 0.95908089 1.47458019] </td><td>[1.84616136 1.63422834 2.42266238 2.39836456 2.12907247 2.03089464
+ 1.27768205 2.17418454 1.65985312 1.86493424 1.91135069 1.31869127
+ 1.22983655 1.33309196 2.16548672 1.12700218 1.05401694 0.93579644
+ 1.46752454 1.71039982 1.75762294 0.99099391 0.95281604 1.71231231
+ 1.80127122 0.67571917 0.75454711 2.36777732 2.07076594 0.82839286
+ 1.32981711 1.20058557 2.46500147 1.37868862 1.87765867 2.17599103] </td><td>[1.6666994  1.02248996 1.9224455  0.792602   1.48992019 1.67760307
+ 1.34038708 2.46180102 1.73223315 1.67884508 2.09094505 1.29200429
+ 1.102488   1.05045035 2.36771142 0.59411343 2.27680635 0.85627675
+ 1.81339375 1.76156208 0.91073567 0.52937959 0.93579644 1.61404132
+ 0.86827329 0.96568179 0.79382747 0.7790557  2.11478791 1.33158564
+ 0.73863965 0.33516601 1.64490375 1.68311438 0.96606719 0.67107575
+ 0.58038516 2.3560907  2.15030004 0.69017909 0.96978372 1.25141303] </td><td>[1.70627496 1.78706938 1.64260211 1.82032643 1.79011617 2.22959863
+ 0.88622373 1.44344802 2.07690407 1.13872854 1.69501251 0.88452092
+ 1.34686775 0.88696645 0.58862404 0.74255878 2.09398982 1.46752454
+ 1.61404132 1.67978874 1.59150835 0.82716513 0.8368412  0.62381451
+ 1.03936113 1.98842958 1.29477966 1.80345032 1.65109546 1.03907487
+ 0.70123922 1.25274488 2.18188845 1.03920569 1.96369847 2.30415739
+ 2.40548625 2.27396027 2.38704088] </td><td>[1.35808963 2.07346736 0.15731553 1.13712483 0.07710361 1.04029706
+ 0.84670335 0.48144259 1.64881449 1.32705391 1.47201584 0.47465342
+ 0.61994099 1.87625628 0.18987742 0.41976413 1.47746551 0.81413254
+ 2.11129189 2.26579202 0.99119775 1.27341626 1.71039982 0.86827329
+ 1.67978874 0.15750784 0.99659525 1.01777072 2.29314895 0.8551971
+ 1.60238649 0.95630119 0.81429226 2.03207858 1.19349731 1.31316966
+ 0.46776773 1.2312378  2.02569486 2.11028382 1.35156687 1.21613285
+ 0.8782009  0.59712039 1.79245602 2.35999359] </td><td>[1.4844559  2.14234074 0.11640991 0.99330706 0.20125034 1.15440776
+ 0.71766722 0.37863386 1.51513076 1.18255479 1.31451169 0.49730311
+ 0.49009558 1.87391281 0.11640005 2.47467343 0.43943556 1.47112303
+ 0.75612617 2.05191441 2.42067751 0.93828559 1.4022226  1.75762294
+ 0.96568179 1.59150835 0.15750784 0.96627334 0.99215179 2.21125591
+ 0.71293257 1.70427202 1.0055249  0.68491011 1.87466349 1.04283449
+ 1.28657916 0.45122462 1.36931807 1.88153977 2.13548799 1.21236716
+ 1.36339883 1.03293913 0.68890971 1.70034347 2.20941335] </td><td>[2.24328501 1.07902283 1.5984492  0.93814972 1.97671329 1.47705385
+ 1.28354125 2.13422677 1.06722853 2.17123766 1.54603974 1.45770259
+ 0.70237455 1.08253621 1.63778716 0.59286189 2.43441668 0.25428226
+ 1.13552692 0.14566286 1.29716503 0.99099391 0.79382747 0.82716513
+ 0.99659525 0.96627334 0.03827137 1.37521756 0.81268647 1.29354491
+ 0.49646852 1.44937457 1.97651819 1.08554138 0.32034877 0.52883159
+ 1.37054052 1.60843842 1.82229511 1.4828713  1.6019499  1.58237453] </td><td>[2.25150564 1.10405773 1.63585157 0.95768971 1.98913197 1.51211692
+ 1.3140559  2.1720339  1.10265049 2.13609637 1.58380653 1.48159037
+ 0.73861334 1.10852524 1.63548    0.60949701 2.46172634 0.29082434
+ 1.12518048 0.18075426 1.27658003 0.95281604 0.7790557  0.8368412
+ 1.01777072 0.99215179 0.03827137 1.37395119 0.85093502 1.26233808
+ 0.47379311 1.48425494 2.01219855 1.12293882 0.29568294 0.55052375
+ 1.35325522 1.63704743 1.85993439 1.46902909 1.60475294 1.60034511] </td><td>[2.32663949 2.36418836 2.2517233  2.42755075 2.41319197 1.42445353
+ 1.94493455 1.76253863 2.31644009 0.26523265 1.93926389 1.48628424
+ 0.38628274 1.32347622 1.71231231 2.11478791 0.62381451 2.29314895
+ 2.21125591 1.37521756 1.37395119 1.65394631 2.33657421 1.7807188
+ 2.4125722  2.01344715 1.60064858 1.14888031 1.8516795  1.29285209] </td><td>[2.19401074 0.80535605 0.8122309  0.85948936 1.85635462 0.78396978
+ 0.78222961 1.33125333 0.47221533 0.76670995 1.12270585 0.25177028
  2.31044276 0.78026732 1.90472214 0.76647851 1.91881619 0.57344731
  1.59368484 0.68803621 1.85370287 1.80127122 1.33158564 1.03936113
  0.8551971  0.71293257 0.81268647 0.85093502 1.65394631 2.00374045
  1.17579541 0.76553504 1.27254029 0.36151415 1.06307356 0.66993652
  1.87064063 1.17050668 1.02563581 1.91795824 1.72487973 1.37876513
- 1.12270585 2.19401074 0.80535605] </td><td>[1.52787091 2.03248353 2.41544284 2.0780761  2.3474349  0.94231768
- 1.79757819 1.78715023 1.31839268 1.45948097 1.97059583 1.48993641
- 1.43776432 0.49140025 0.67571917 0.73863965 1.98842958 1.60238649
- 1.70427202 1.29354491 1.26233808 2.33657421 2.00374045 0.83148741
- 2.38278538 2.33413517 1.28906448 1.37991453 0.63886842 0.81428022
- 1.44314556 1.90893503 2.00146783 2.10771289 1.75816179] </td><td>[1.86848003 0.88044075 1.75266768 1.66979266 1.38022058 2.41510163
- 1.51993548 1.75223029 1.94155987 0.98259871 1.11120823 2.03283551
- 0.56904573 2.4275062  0.62917578 1.47872544 2.06007557 0.63106401
- 0.80360666 0.75454711 0.33516601 1.29477966 0.95630119 1.0055249
- 0.49646852 0.47379311 1.7807188  1.17579541 0.83148741 1.6382013
- 2.41759326 1.50265285 0.63185026 0.59576078 0.88717895 2.09937275
- 2.09892471 1.01574418 1.27444415 1.44898662 1.42316062 1.96184865
- 1.09184342] </td><td>[1.06989784 2.12661442 1.58742591 0.35697428 0.87866165 1.44868048
- 0.03277234 0.35107436 0.83478006 1.06748239 0.88159921 2.20921672
+ 1.777776   1.78542499 2.34217273] </td><td>[2.10771289 1.75816179 1.52787091 2.03248353 2.41544284 2.0780761
+ 2.3474349  0.94231768 2.00146783 1.79757819 1.78715023 1.31839268
+ 1.45948097 1.97059583 1.48993641 1.43776432 0.49140025 0.67571917
+ 0.73863965 1.98842958 1.60238649 1.70427202 1.29354491 1.26233808
+ 2.33657421 2.00374045 0.83148741 2.38278538 2.33413517 1.28906448
+ 1.37991453 0.63886842 0.81428022 1.44314556 1.90893503] </td><td>[1.96184865 1.09184342 1.86848003 0.88044075 1.75266768 1.66979266
+ 1.38022058 2.41510163 1.51993548 1.75223029 1.94155987 1.42316062
+ 0.98259871 1.11120823 2.03283551 0.56904573 2.4275062  0.62917578
+ 1.47872544 2.06007557 0.63106401 0.80360666 0.75454711 0.33516601
+ 1.29477966 0.95630119 1.0055249  0.49646852 0.47379311 1.7807188
+ 1.17579541 0.83148741 1.6382013  2.41759326 1.50265285 0.63185026
+ 0.59576078 0.88717895 2.09937275 2.09892471 1.01574418 1.27444415
+ 1.44898662] </td><td>[1.80600355 2.12661442 0.66117428 0.35697428 0.87866165 1.44868048
+ 0.03277234 0.35107436 0.83478006 1.06748239 0.88159921 0.68741095
  0.75293034 1.56285729 0.62588403 1.07735033 1.18464448 1.19682709
  2.35784226 1.36236466 2.08528984 2.36777732 1.64490375 1.80345032
  0.81429226 0.68491011 1.44937457 1.48425494 2.4125722  0.76553504
  2.38278538 1.6382013  1.42419404 0.87694008 1.74947639 1.04318764
  2.04545575 1.68593416 1.92309234 0.54556778 2.02383992 1.57406773
- 0.99487174 0.68741095 1.80600355 0.66117428] </td><td>[1.75024547 0.77236261 1.09988334 2.06192253 1.40828017 1.71579867
- 1.0890418  0.90982503 0.56419866 1.15147635 1.51446588 1.88967712
- 2.16008265 2.03653302 2.43889985 1.78899305 2.19577715 1.83144433
- 1.65109546 2.03207858 1.87466349 1.97651819 2.01219855 2.01344715
- 1.27254029 2.41759326 1.42419404 0.91965936 2.11452123 1.94214403
- 0.73808939 1.05563573 2.39949409 2.09336397 1.92465506] </td><td>[1.74109451 1.4941206  0.76459042 1.20644577 2.15462213 0.88265571
- 1.01933044 1.19245817 0.19138304 0.46564039 2.01976411 0.61219556
- 2.43276234 1.091382   1.82866327 1.12713323 2.06082155 0.8774327
- 1.62653796 0.94478108 2.20857445 2.07076594 1.68311438 1.03907487
- 1.19349731 1.04283449 1.08554138 1.12293882 1.60064858 0.36151415
- 2.33413517 1.50265285 0.87694008 0.91965936 1.2775406  1.02892637
- 2.22963515 0.85378492 0.92615602 2.27926268 2.0703822  1.67274477
- 1.39214263 1.12115766] </td><td>[1.87039409 1.25227158 2.27233174 1.77584343 1.60032245 2.39421904
- 1.21544082 2.08536572 1.7429018  0.99673286 1.40286288 1.40204973
- 0.90217834 0.55697554 0.85974484 0.38761242 1.40910641 0.82839286
- 0.96606719 0.70123922 1.31316966 1.28657916 0.32034877 0.29568294
- 1.14888031 1.06307356 1.28906448 0.63185026 1.74947639 2.11452123
- 1.2775406  0.84616701 1.50866995 1.64399743 2.08803873 1.64549556
- 1.86100279 1.89313015 1.7771444  1.39909575] </td><td>[2.10391683 2.41174782 1.27859434 0.41112746 1.47046736 1.07458893
- 0.80477588 1.82444389 1.10395909 2.31969642 1.42136584 0.43230778
- 2.32350495 0.56683718 2.11689823 0.10657758 1.92122049 0.3663893
- 1.64993537 2.35261229 0.53246248 1.18585321 1.32981711 0.67107575
- 1.25274488 0.46776773 0.45122462 0.52883159 0.55052375 1.8516795
- 0.66993652 1.37991453 0.59576078 1.04318764 1.94214403 1.02892637
- 0.84616701 1.20086669 1.77195644 1.50891628 1.25417721 1.16987326
- 1.05711516 0.93228002 1.75943109 0.55843127] </td><td>[2.36248247 1.16962426 1.42136941 2.07780547 1.70604356 2.29453244
- 1.40968491 1.62790219 1.41980084 1.10549727 2.41434664 1.43266487
- 2.32377143 1.18118751 1.49074897 0.15130611 1.20058557 0.58038516
- 2.18188845 1.2312378  1.36931807 1.37054052 1.35325522 1.87064063
- 0.63886842 0.88717895 2.04545575 2.22963515 1.50866995 1.20086669
- 0.18030959 0.82706784 1.37551564 1.53386636 1.47154867 1.38501354] </td><td>[2.33140832 1.50922295 1.46716703 2.02825551 1.68402523 1.87004508
- 1.68209072 0.69900714 0.88858395 1.80594923 1.41289835 1.93945738
- 1.42458737 1.87797058 1.50006697 1.51866939 1.46874593 2.46500147
- 2.3560907  1.03920569 2.02569486 1.88153977 1.60843842 1.63704743
- 1.29285209 1.17050668 2.09937275 1.68593416 0.73808939 0.85378492
- 1.64399743 1.77195644 1.53236316 2.24547836 1.96761255] </td><td>[1.52094702 0.61533122 2.116799   2.17689423 1.41489265 1.91746624
- 1.87916565 2.10105552 0.42884827 2.02019697 0.73993198 2.11028382
- 2.13548799 1.92309234 2.09875609 2.0077428  1.57586881 1.64183983
- 1.48184196 2.02113422] </td><td>[0.82403847 2.42906908 1.0536544  0.23046855 1.41146653 1.9342396
- 0.51523851 0.89659697 0.31630761 1.09725268 0.64414733 1.67762511
+ 0.99487174 1.06989784 1.58742591 2.20921672] </td><td>[1.92465506 1.09988334 2.06192253 1.40828017 1.71579867 1.0890418
+ 0.90982503 0.56419866 2.09336397 1.51446588 1.88967712 2.16008265
+ 2.03653302 2.43889985 1.78899305 2.19577715 1.83144433 1.65109546
+ 2.03207858 1.87466349 1.97651819 2.01219855 2.01344715 1.27254029
+ 2.41759326 1.42419404 0.91965936 2.11452123 1.94214403 0.73808939
+ 1.05563573 2.39949409 1.75024547 0.77236261 1.15147635] </td><td>[1.12115766 0.76459042 1.20644577 2.15462213 0.88265571 1.01933044
+ 1.19245817 0.19138304 0.46564039 1.39214263 0.61219556 2.43276234
+ 1.091382   1.82866327 1.12713323 2.06082155 0.8774327  1.62653796
+ 0.94478108 2.20857445 2.07076594 1.68311438 1.03907487 1.19349731
+ 1.04283449 1.08554138 1.12293882 1.60064858 0.36151415 2.33413517
+ 1.50265285 0.87694008 0.91965936 1.2775406  1.02892637 2.22963515
+ 0.85378492 0.92615602 2.27926268 2.0703822  1.67274477 1.74109451
+ 1.4941206  2.01976411] </td><td>[1.39909575 1.87039409 1.25227158 2.27233174 1.77584343 1.60032245
+ 2.39421904 1.21544082 2.08536572 1.7429018  1.7771444  0.99673286
+ 1.40286288 1.40204973 0.90217834 0.55697554 0.85974484 0.38761242
+ 1.40910641 0.82839286 0.96606719 0.70123922 1.31316966 1.28657916
+ 0.32034877 0.29568294 1.14888031 1.06307356 1.28906448 0.63185026
+ 1.74947639 2.11452123 1.2775406  0.84616701 1.50866995 1.64399743
+ 2.08803873 1.64549556 1.86100279 1.89313015] </td><td>[1.75943109 0.55843127 1.27859434 0.41112746 1.47046736 1.07458893
+ 0.80477588 1.82444389 1.10395909 2.31969642 1.42136584 0.93228002
+ 0.43230778 2.32350495 0.56683718 2.11689823 0.10657758 1.92122049
+ 0.3663893  1.64993537 2.35261229 0.53246248 1.18585321 1.32981711
+ 0.67107575 1.25274488 0.46776773 0.45122462 0.52883159 0.55052375
+ 1.8516795  0.66993652 1.37991453 0.59576078 1.04318764 1.94214403
+ 1.02892637 0.84616701 1.20086669 1.77195644 1.50891628 1.25417721
+ 1.16987326 1.05711516 2.10391683 2.41174782] </td><td>[1.47154867 1.38501354 2.36248247 1.16962426 1.42136941 2.07780547
+ 1.70604356 2.29453244 1.40968491 1.53386636 1.62790219 1.41980084
+ 1.10549727 2.41434664 1.43266487 2.32377143 1.18118751 1.49074897
+ 0.15130611 1.20058557 0.58038516 2.18188845 1.2312378  1.36931807
+ 1.37054052 1.35325522 1.87064063 0.63886842 0.88717895 2.04545575
+ 2.22963515 1.50866995 1.20086669 0.18030959 0.82706784 1.37551564] </td><td>[1.96761255 1.46716703 2.02825551 1.68402523 1.87004508 1.68209072
+ 0.69900714 0.88858395 2.24547836 1.41289835 1.93945738 1.42458737
+ 1.87797058 1.50006697 1.51866939 1.46874593 2.46500147 2.3560907
+ 1.03920569 2.02569486 1.88153977 1.60843842 1.63704743 1.29285209
+ 1.17050668 2.09937275 1.68593416 0.73808939 0.85378492 1.64399743
+ 1.77195644 1.53236316 2.33140832 1.50922295 1.80594923] </td><td>[1.48184196 0.61533122 2.02113422 2.116799   2.17689423 1.41489265
+ 1.91746624 1.87916565 2.10105552 1.64183983 0.42884827 2.02019697
+ 0.73993198 2.11028382 2.13548799 1.92309234 2.09875609 2.0077428
+ 1.57586881 1.52094702] </td><td>[2.28675062 2.42906908 1.20210205 0.23046855 1.41146653 1.9342396
+ 0.51523851 0.89659697 0.31630761 1.09725268 0.64414733 1.20923205
  1.13304431 1.68684681 1.16605907 1.56328746 1.38326412 1.57088051
  1.70805238 2.15030004 1.96369847 1.35156687 1.21236716 1.82229511
  1.85993439 1.02563581 2.09892471 0.54556778 1.05563573 0.92615602
  2.08803873 1.50891628 1.53236316 2.09875609 2.11405482 1.50980766
- 1.20923205 2.28675062 1.20210205] </td><td>[2.36813325 2.35324748 1.16218268 1.2789008  2.05560898 1.67737332
- 2.35743762 1.53547852 1.66980718 1.3998956  1.15286032 2.30579336
- 1.51916212 2.47456924 1.09876235 1.59451173 0.33143198 1.37868862
- 0.69017909 2.30415739 1.21613285 1.36339883 1.4828713  1.46902909
- 1.91795824 0.81428022 1.01574418 2.02383992 2.27926268 1.64549556
- 1.25417721 0.18030959 0.68838873 1.28139237 1.46890714 1.30540442
- 1.36385773] </td><td>[2.31798191 1.71666114 1.9283827  0.86548813 0.59430188 1.60221425
- 1.22775832 2.37436974 2.19659467 2.22379381 2.33806242 1.47939067
- 1.95163845 1.0120849  1.06752756 1.63359086 1.5248302  1.49282185
- 1.66392955 0.95908089 1.87765867 0.96978372 2.40548625 0.8782009
- 1.03293913 1.6019499  1.60475294 1.72487973 1.44314556 1.27444415
- 1.57406773 2.0703822  1.86100279 1.16987326 0.82706784 2.0077428
- 2.11405482 0.68838873 0.65900991 0.9181666  0.69898272 0.9768019 ] </td><td>[1.65914873 1.48052417 1.35006026 0.64608846 0.48193398 1.01809142
- 0.68476671 1.74640689 1.83373153 1.83979209 1.17511502 1.4131823
- 0.60084771 0.99107009 1.04664942 1.41082727 2.14812124 1.58645304
- 1.47458019 2.17599103 1.25141303 2.27396027 0.59712039 0.68890971
- 1.58237453 1.60034511 1.37876513 1.90893503 1.44898662 0.99487174
- 2.39949409 1.67274477 1.89313015 1.05711516 1.37551564 1.57586881
- 1.50980766 1.28139237 0.65900991 0.30800429 0.83304891 0.58038105] </td><td>[1.44064932 1.65574284 2.26253274 1.04333617 0.54664395 0.77726236
+ 0.82403847 1.0536544  1.67762511] </td><td>[1.30540442 2.36813325 1.36385773 2.35324748 1.16218268 1.2789008
+ 2.05560898 1.67737332 2.35743762 1.53547852 1.46890714 1.66980718
+ 1.3998956  1.15286032 2.30579336 1.51916212 2.47456924 1.09876235
+ 1.59451173 0.33143198 1.37868862 0.69017909 2.30415739 1.21613285
+ 1.36339883 1.4828713  1.46902909 1.91795824 0.81428022 1.01574418
+ 2.02383992 2.27926268 1.64549556 1.25417721 0.18030959 0.68838873
+ 1.28139237] </td><td>[0.69898272 1.71666114 0.9768019  1.9283827  0.86548813 0.59430188
+ 1.60221425 1.22775832 2.37436974 2.19659467 2.22379381 2.33806242
+ 0.9181666  1.47939067 1.95163845 1.0120849  1.06752756 1.63359086
+ 1.5248302  1.49282185 1.66392955 0.95908089 1.87765867 0.96978372
+ 2.40548625 0.8782009  1.03293913 1.6019499  1.60475294 1.72487973
+ 1.44314556 1.27444415 1.57406773 2.0703822  1.86100279 1.16987326
+ 0.82706784 2.0077428  2.11405482 0.68838873 0.65900991 2.31798191] </td><td>[0.83304891 1.48052417 0.58038105 1.35006026 0.64608846 0.48193398
+ 1.01809142 0.68476671 1.74640689 1.83373153 1.83979209 0.30800429
+ 1.17511502 1.4131823  0.60084771 0.99107009 1.04664942 1.41082727
+ 2.14812124 1.58645304 1.47458019 2.17599103 1.25141303 2.27396027
+ 0.59712039 0.68890971 1.58237453 1.60034511 1.37876513 1.90893503
+ 1.44898662 0.99487174 2.39949409 1.67274477 1.89313015 1.05711516
+ 1.37551564 1.57586881 1.50980766 1.28139237 0.65900991 1.65914873] </td><td>[1.13336061 1.65574284 0.38134049 1.04333617 0.54664395 0.77726236
  0.71124168 0.38302642 1.45795896 1.56126942 1.53524502 0.94619177
  1.40206597 0.38525726 0.89373091 1.00477257 1.25335957 2.40883974
  1.43534177 1.61072369 2.17418454 1.29200429 2.07690407 0.47465342
  0.49730311 1.45770259 1.48159037 1.12270585 2.00146783 1.42316062
  0.68741095 2.09336397 1.39214263 1.7771444  0.93228002 1.53386636
  2.24547836 1.64183983 1.20923205 1.46890714 0.9181666  0.30800429
- 1.13336061 0.38134049] </td><td>[2.23498257 1.06982728 2.15306236 1.37996559 0.35747789 1.82561043
- 1.51547926 2.48298254 1.97336935 1.55483556 1.41509957 1.66847226
- 1.35216515 2.12573133 1.72467202 2.28396339 1.616399   1.6666994
- 1.35808963 1.4844559  2.24328501 2.25150564 2.19401074 2.10771289
- 1.96184865 1.80600355 1.75943109 1.47154867 1.48184196 2.28675062
- 1.30540442 0.69898272 0.83304891 1.13336061 1.38876879] </td><td>[1.63714128 2.02661656 2.22086161 0.99187282 0.23029192 1.05242359
- 0.69331916 0.32422981 1.49591905 1.26980459 1.36126084 0.59473606
+ 1.44064932 2.26253274] </td><td>[1.06982728 1.38876879 2.15306236 1.37996559 0.35747789 1.82561043
+ 1.51547926 2.48298254 1.13336061 1.97336935 1.55483556 1.41509957
+ 1.66847226 1.35216515 2.12573133 1.72467202 2.28396339 1.616399
+ 1.6666994  1.35808963 1.4844559  2.24328501 2.25150564 2.19401074
+ 2.10771289 1.96184865 1.80600355 1.75943109 1.47154867 1.48184196
+ 2.28675062 1.30540442 0.69898272 0.83304891 2.23498257] </td><td>[1.38876879 2.02661656 0.99187282 0.23029192 1.05242359 0.69331916
+ 0.32422981 1.49591905 1.26980459 1.36126084 0.38134049 0.59473606
  1.76514583 0.03679264 0.5346001  1.36311013 0.87204876 2.16827782
  2.39985322 1.05400239 1.42989288 1.84616136 1.02248996 1.70627496
  0.15731553 0.11640991 1.07902283 1.10405773 2.32663949 0.80535605
  1.75816179 1.09184342 0.66117428 1.92465506 1.12115766 1.39909575
  0.55843127 1.38501354 1.96761255 2.02113422 1.20210205 1.36385773
- 0.9768019  0.58038105 0.38134049 1.38876879] </td><td>[2.0964235  2.23730986 2.37392421 1.9308108  1.52705683 1.5087969
- 1.79798047 2.13236313 1.28336612 1.73362871 2.43916078 1.7122988
- 2.25385765 1.80400242 1.92436577 1.24047186 0.80252489 1.51609912
- 2.34613547] </td><td>[0.57414793 1.43170203 0.70270206 1.02584109 1.01628661 1.25853545
- 1.21323724 0.65999707 1.11104811 0.69899508 0.38692919 0.97907743
- 1.4138051  1.87120722 2.00996041 1.41258345 1.23229169 0.1329018
- 0.37234454 1.72344504 1.25311396 0.93215    0.78161093 1.91880132
- 2.46672317 1.60882991 1.47554216 2.12587203 2.02241538 1.8851551
- 2.19058341 2.04747993 2.38864673 2.28590419 2.48649309] </td><td>[1.53750307 2.40944022 1.68084031 0.31369764 1.45653677 2.1472622
- 0.74397771 1.46110809 1.97578734 1.3763837  0.97907743 0.86662123
- 1.12862392 2.38157941 0.67523796 1.10050223 1.26964527 2.0554707
- 1.89270478 0.59030523 1.59558275 1.87282217 2.4011151  2.05849007
- 2.2444047 ] </td><td>[1.60309377 0.94649151 1.34249064 1.55673654 0.66054625 1.33512352
- 0.82174042 1.44112533 1.91880132 1.93014413 2.4849165  0.34042528
- 0.32616246 0.79649798 1.78687715 0.9898528  1.55799742 0.39406823
- 0.76608141 0.63032292 1.49376144 1.05666805 2.31354481 0.56308478
- 2.19261394 1.49933571 0.86489092 0.88030549 1.09974725 1.58525743
- 1.96059516 1.34519747 1.12747714 1.9680213  1.59847195 2.37392421
- 1.92307584 1.70809135 1.27410391 1.57573028 1.48423734] </td><td>[2.29347006 2.38675314 2.00474964 2.46226195 1.63199826 1.94918477
- 2.16526421 1.647896   1.42296501 2.15980387 1.32544811 1.69943844
- 0.57713362 1.37622535 1.53424903 2.38328722 1.90444552 0.28013101
- 0.70648455] </td><td>[2.1380732  2.48840253 2.09739219 2.48722789 1.6246398  1.72234129
- 2.49905789 2.48231575 1.7228747  1.29508353 1.25358378 1.70539145
- 1.09887276 1.23000372 2.25385765 0.8993337  1.11408367 1.85635114
- 2.11968589 0.57713362 1.40456475 0.52224587 0.51701641] </td><td>[1.59994375 2.41484101 1.69876449 1.25646704 2.06643094 0.43038849
- 1.37385345 1.88750985 1.25405065 1.02584109 0.79472535 0.31369764
- 0.81702104 2.36526933 0.36371458 1.12621912 1.24059443 1.93557949
- 1.87374427 0.38668821 1.29809001 1.63776897 2.49999046 2.14697487
- 1.77549683 1.96146792 2.38917969] </td><td>[1.27599642 1.64192038 1.15628018 1.25646704 1.0432806  1.06006829
- 0.56674015 0.87118751 0.38883169 1.01628661 0.71745333 1.45653677
- 0.93253346 1.69723029 1.47570728 1.52044231 1.15030992 0.95834883
- 2.45878248 0.77571291 1.58516318 0.80706656 2.179105   1.12359624
- 0.87794927 1.55673654 1.98377922 0.77144774 0.46580586 2.00807106
- 2.0084565  1.25491251 1.01989277 0.89017419 1.31718082 1.04000693
- 1.41181125 2.1380732  1.53484729 1.28350567 1.83789591 2.34273408
- 2.29347006 1.54712237 2.48920812] </td><td>[2.28382974 2.27952259 1.54712237 1.64182863 2.43478101 1.85220464
- 1.63231312 1.78815478 2.48649309 2.25342564 2.12649228 1.82035797
- 1.1627716  2.11372561 2.39150945 2.39250174 2.15086702 1.83045044
- 1.4133495  1.78367524 2.0620691  2.3934562  1.48423734 1.4140682
- 1.61732897 1.11061621 1.10350198 1.08803115 0.42429766 0.62607998
- 1.12756372 1.48244523 0.37447212 0.99412114 0.24257103 1.40456475
- 1.51609912 0.52982385 0.47447239 0.50418984 0.94215616 1.90444552
- 1.92439673 1.80849813] </td><td>[2.15998936 2.374811   2.01634201 1.77549683 0.89017419 1.69156766
- 1.40011589 1.43600133 1.56613383 1.27385956 1.8851551  1.53927881
- 2.05849007 1.04472875 2.21454068 1.73841839 2.22547166 1.50049896
- 1.84116123 1.6657912  2.14640025 1.40092878 2.49280978 1.92615847
- 1.48921125 1.96059516 2.19003127 0.51294883 0.53164051 2.03552845
- 2.02703269 1.09751572 0.51802633 1.13112683 0.18605108 0.89950184
- 1.25358378 0.83412449 0.67697899 1.59185047 2.06670547 1.42296501
- 1.12756372 1.60360476 1.76920561] </td><td>[2.41994268 1.80853539 2.15724222 2.00807106 1.43146176 1.9998182
- 1.54394856 2.04408427 1.15392971 0.64462206 1.66130749 1.44689143
- 2.27198802 1.24899517 1.39268625 0.78066679 1.51785076 1.87587283
- 0.86489092 0.42134561 2.42704642 1.74706928 0.02058177 0.93940362
- 1.53563458 2.03552845 0.5608639  0.91330662 1.96312937 1.31802076
- 2.49905789 1.52705683 1.63240011 1.5190444  0.65713725 0.75046298
- 1.10350198] </td><td>[1.99726158 2.40879731 1.91148483 1.29809001 0.77144774 1.77884798
- 0.90070231 1.32685255 1.61918731 1.13795948 1.60882991 1.22902519
- 1.59558275 0.53295686 2.39217212 2.0290202  2.28089694 0.99891551
- 1.59810125 1.48029105 2.29730812 1.51043275 1.89498966 1.06016945
- 2.19261394 0.7037615  2.42704642 2.42142199 1.51474198 0.99213898
- 0.51294883 1.55972343 0.69075459 1.39955354 1.6246398  1.34562434
- 1.18449635 2.05479481 1.63199826 1.61732897 1.86502535 2.1195962 ] </td><td>[0.99079082 0.69525224 0.72909294 2.06643094 1.0432806  2.0156612
- 0.69299217 0.18258983 0.82815235 1.25853545 1.28531681 2.1472622
- 1.96544368 0.6786622  0.78701264 0.53681469 2.0884348  1.12687689
- 1.42822491 0.8979537  0.55077673 0.29165886 1.27176718 2.07439439
- 0.4568061  1.69324708 0.66054625 1.21105621 1.77884798 1.16509114
- 1.43146176 1.44201503 1.21804163 1.47603177 1.69156766 1.9624992
- 1.27251164 1.75988804 1.66101048 1.9395536  1.68195318 1.63040799
- 2.04505151 1.64182863] </td><td>[1.76156035 2.47300372 1.79973681 0.43038849 1.06006829 2.0156612
- 1.35211095 1.83310392 1.18987761 1.21323724 0.87427323 0.74397771
- 0.39127854 2.39544255 0.1019645  1.27842525 1.31238689 1.83189793
- 1.91766318 0.43180278 0.90070231 1.35519587 2.23657367 1.81803038
- 1.40011589 2.29285631 1.58394974 2.24068673 2.48840253 2.23220343
- 2.04482523 2.38675314 2.43478101] </td><td>[2.16378795 2.1698363  1.97016149 2.14697487 1.01989277 1.47603177
- 1.81803038 1.44821959 1.39803586 1.33550668 2.02241538 1.73668171
- 2.4011151  1.50123915 1.87897303 1.31945599 2.00649952 1.9199905
- 1.94737331 1.72841526 1.83878711 1.19334857 2.0567608  1.81185564
- 1.81185606 1.58525743 1.72879069 0.99213898 0.55447343 1.53563458
- 1.52574749 0.59787695 0.51802633 2.01007053 0.62315355 0.42777403
- 0.42325127 1.29508353 2.13236313 0.52361852 0.26392774 1.07445294
- 1.55523788 1.647896   0.62607998 1.75672123 1.79315246] </td><td>[0.72822051 1.14007668 0.58954138 1.37385345 0.56674015 0.69299217
- 1.35211095 0.51634277 0.19181825 0.65999707 0.59517811 1.46110809
- 1.36778751 1.36591949 1.37746749 1.04747804 1.41661821 0.54826306
- 2.09670654 0.30021797 1.22925535 0.60916418 1.95886568 0.59086317
- 1.00422423 1.33512352 1.85710635 1.32685255 0.94147451 1.9998182
- 2.00594471 1.47566179 1.44821959 1.43600133 1.54010024 1.56769264
- 1.77768117 1.97052588 1.70509516 2.01570306 2.49372324 1.85220464] </td><td>[0.91294711 0.80936808 0.66174077 1.88750985 0.87118751 0.18258983
- 1.83310392 0.51634277 0.64575065 1.11104811 1.11108296 1.97578734
- 1.78740861 0.86115337 0.90282463 0.66665535 1.90587322 0.98179595
- 1.60992929 0.74278432 0.73283727 0.21927032 1.44279316 2.25544285
- 0.43053116 1.51259122 0.82174042 1.35761042 1.61918731 1.03496022
- 1.54394856 1.55274226 1.21475522 1.39803586 1.56613383 2.08769193
- 1.27376279 1.64864169 1.62470924 1.88406019 1.62078555 1.67653019
- 2.11648358 1.63231312] </td><td>[0.88764721 1.32573306 0.77411705 1.25405065 0.38883169 0.82815235
- 1.18987761 0.19181825 0.64575065 0.69899508 0.52041249 1.3763837
- 1.18209813 1.50681282 1.44366024 1.22609876 1.26065423 0.61303841
- 2.2508918  0.39843019 1.37622212 0.68317899 2.07065675 0.78053698
- 0.87276592 1.44112533 1.93859919 1.13795948 0.80358682 2.04408427
- 2.04837302 1.43618765 1.33550668 1.27385956 1.50091773 1.41529881
- 1.69111004 1.85896658 1.59727376 1.99755621 2.4882042  1.78815478] </td><td>[2.16691024 1.90937248 1.92893548 1.31718082 1.27251164 2.29285631
- 1.54010024 1.27376279 1.50091773 2.19058341 1.99369285 2.02694717
- 1.45878411 0.81416946 1.73927027 2.39272559 2.08695847 2.06699685
- 1.84029756 1.4615074  1.05652933 1.49233578 2.35574962 1.70103366
- 2.19074401 1.12747714 1.14039742 1.55972343 0.93767693 0.91330662
- 0.90300374 0.06475446 0.62315355 1.13112683 1.39460739 1.05010484
- 0.47595107 1.70539145 1.73362871 0.8060621  0.6295056  0.52396698
- 1.03067612 2.15980387 0.37447212 2.21448241 2.14302004] </td><td>[2.43108605 1.82466793 2.16844784 2.0084565  1.44201503 2.00594471
- 1.55274226 2.04837302 1.17150531 0.6550051  1.6767998  1.4674732
- 2.27925817 1.26547278 1.39943546 0.8012258  1.53573846 1.88751536
- 0.88030549 0.44170893 2.42142199 1.7432438  0.02058177 0.93026225
- 1.52574749 2.02703269 0.55823029 0.90300374 1.95305848 1.30388405
- 2.48231575 1.5087969  1.6172236  1.50619334 0.63855651 0.73074718
- 1.08803115] </td><td>[0.91788125 0.26280067 1.59994375 1.27599642 0.99079082 1.76156035
- 0.72822051 0.91294711 0.88764721 0.57414793 0.89093353 1.53750307
- 1.90995437 1.46955523 1.77657766 0.9421737  1.79081391 0.48442038
- 2.04402165 0.51722789 1.32198473 1.11836338 2.14131016 0.54737203
- 1.33530081 1.60309377 2.16615775 1.99726158 1.66943416 2.41994268
- 2.43108605 2.10513504 2.16378795 2.15998936 2.16691024 2.29541484
- 2.4659081  2.41513259] </td><td>[1.66943416 1.84407508 1.50520387 1.63776897 0.46580586 1.16509114
- 1.35519587 0.94147451 1.03496022 0.80358682 1.47554216 1.18220997
- 1.87282217 1.10360334 1.72238093 1.3252997  1.69646099 1.45518584
- 1.40775964 2.47248229 1.20181869 1.64182116 0.87664766 2.07632491
- 1.3983271  1.28284761 1.49933571 1.81484918 0.7037615  1.74706928
- 1.7432438  0.88189201 0.55447343 0.53164051 2.28360308 0.93767693
- 0.63378909 0.95521093 1.72234129 1.06974258 0.81782858 1.45954086
- 1.9653564  1.94918477 1.11061621 2.11621336 2.2379685 ] </td><td>[2.1195962  2.2379685  2.1690143  1.79315246 1.76920561 2.14302004
- 1.61588906 1.67029651 0.51701641 2.34613547 1.34985271 1.59054882
- 2.20800167 2.382657   0.70648455 1.80849813 0.44951295] </td><td>[0.89093353 1.62925088 0.93105723 0.79472535 0.71745333 1.28531681
- 0.87427323 0.59517811 1.11108296 0.52041249 0.38692919 0.86662123
- 1.03388667 1.95070841 1.95789656 1.57244236 0.91226774 0.41480947
- 0.45203438 1.80987626 1.19083827 1.08194443 0.45988403 1.93014413
- 2.44638464 1.22902519 1.18220997 1.92944905 1.73668171 1.53927881
- 1.99369285 1.70999111 2.12785042 2.24804295 1.99991273 2.25342564] </td><td>[0.91788125 0.72899999 2.41484101 1.64192038 0.69525224 2.47300372
- 1.14007668 0.80936808 1.32573306 1.43170203 1.62925088 2.40944022
- 0.6777416  1.23408163 0.17010694 1.30907763 1.12825283 1.17736716
- 0.56091181 0.98475737 1.3264676  1.88572986 0.55559083 2.085807
- 0.94649151 1.45908367 2.40879731 1.84407508 1.80853539 1.82466793
- 1.86191306 2.1698363  2.374811   2.2513771  1.90937248 2.45151706
- 2.33093589 2.36896822 2.18098106 2.28382974] </td><td>[1.90995437 1.89511023 0.81702104 0.93253346 1.96544368 0.39127854
- 1.36778751 1.78740861 1.18209813 1.4138051  1.03388667 1.12862392
- 2.377013   2.40670569 0.48110082 1.44714324 1.41338698 1.73952507
- 1.95783065 0.69259229 2.4849165  0.53295686 1.10360334 1.9755254
- 1.50123915 1.04472875 2.02694717 1.22371022 1.91802886 2.09739219
- 1.87833732 1.70975754 2.00474964 2.12649228 2.26306903] </td><td>[1.46955523 0.6777416  1.22316597 1.69723029 0.6786622  1.36591949
- 0.86115337 1.50681282 1.87120722 1.95070841 0.66653035 0.55964521
- 1.73857172 0.76240524 1.53556733 0.1489259  0.89210237 0.67346888
- 1.40062083 0.94935609 2.36945882 0.34042528 0.78384875 2.39217212
- 1.72238093 1.15392971 1.17150531 1.42716069 1.87897303 2.21454068
- 1.57430855 1.45878411 2.24103118 1.92499568 2.24565732 2.02130513
- 1.61116281 1.8884814  1.82035797] </td><td>[1.77657766 1.23408163 1.51409588 1.47570728 0.78701264 1.37746749
- 0.90282463 1.44366024 2.00996041 1.95789656 2.377013   0.66653035
- 1.0730128  1.88246539 1.26089381 1.63857388 0.70543908 0.76890126
- 0.75597304 1.65244408 1.23452105 2.2977453  0.32616246 0.5080724
- 2.0290202  1.3252997  0.64462206 0.6550051  0.79280781 1.31945599
- 1.73841839 1.1851792  0.81416946 1.72291607 1.28921832 2.0964235
- 1.61748629 1.41552963 0.9553643  1.29393778 1.1627716 ] </td><td>[2.34273408 2.04505151 2.49372324 2.11648358 2.4882042  1.8884814
- 1.29393778 2.36301899 2.17705585 1.96913023 1.92550438 1.50973553
- 2.10744579 1.57573028 1.16924721 1.9653564  0.75046298 0.73074718
- 1.09050723 1.55523788 2.06670547 0.72389375 1.03067612 1.93622895
- 1.18085612 2.11968589 0.80252489 1.39822263 1.41371555 0.50671016
- 0.94215616 2.382657  ] </td><td>[0.9421737  0.17010694 0.7197088  2.36526933 1.52044231 0.53681469
- 2.39544255 1.04747804 0.66665535 1.22609876 1.41258345 1.57244236
- 2.38157941 2.40670569 0.55964521 1.0730128  2.45481636 1.28455133
- 1.11670236 1.12512624 0.42631496 0.82829524 1.22793206 1.85530917
- 0.49187576 2.02239781 0.79649798 1.3271681  2.28089694 1.69646099
- 1.66130749 1.6767998  1.69183084 2.00649952 2.22547166 2.12082882
- 1.73927027 2.29662679 2.16170312 2.45442858 2.20234942 2.01560714
- 2.36301899 2.11372561] </td><td>[1.79081391 1.84271257 0.36371458 1.15030992 2.0884348  0.1019645
- 1.41661821 1.90587322 1.26065423 1.23229169 0.91226774 0.67523796
- 0.48110082 2.45481636 1.30641002 1.3582598  1.91252517 1.97285787
- 0.45577708 0.99891551 1.45518584 2.33615125 1.9199905  1.50049896
- 2.39272559 1.68396798 2.34265111 2.33307749 2.14661204 2.46226195] </td><td>[2.4659081  2.33093589 2.24945093 1.41181125 1.66101048 2.24068673
- 1.77768117 1.62470924 1.69111004 2.38864673 2.12785042 1.91802886
- 1.92499568 1.28921832 2.16170312 2.34265111 2.30277312 2.07070251
- 1.91736816 1.40669965 1.95903129 2.05410897 2.22958289 1.59847195
- 1.59817977 1.39955354 0.95521093 1.31802076 1.30388405 0.49872877
- 0.42325127 0.89950184 1.7204293  0.47595107 0.75708599 1.23000372
- 1.7122988  0.33099041 0.23293415 0.7443579  1.18085612 1.69943844
- 0.24257103 1.74163429 1.67029651] </td><td>[0.48442038 1.30907763 0.58123568 1.12621912 0.95834883 1.12687689
- 1.27842525 0.54826306 0.98179595 0.61303841 0.1329018  0.41480947
- 1.10050223 1.44714324 1.73857172 1.88246539 1.28455133 1.30641002
- 2.39972618 0.25109403 1.59090985 1.12981746 2.3842748  0.80139325
- 0.8509913  1.78687715 2.33600927 1.59810125 1.40775964 2.02239116
- 1.94737331 1.84116123 2.08695847 1.99733499 2.30277312 2.47042244
- 2.20972213 2.39150945] </td><td>[2.04402165 1.12825283 1.83530322 2.45878248 1.42822491 2.09670654
- 1.60992929 2.2508918  0.76240524 1.26089381 1.11670236 2.39972618
- 2.22662564 0.87757392 1.65448036 0.66816234 0.7666178  1.60033
- 0.9898528  1.03212273 2.47248229 1.44689143 1.4674732  2.05104221
- 1.62645598 2.06699685 2.0609223  2.17705585 2.39250174] </td><td>[2.48138832 1.53484729 1.9395536  2.23220343 1.97052588 1.88406019
- 1.85896658 2.24804295 1.87833732 2.24565732 1.61748629 2.45442858
- 2.33307749 2.47042244 2.25199171 2.23133548 1.67062126 2.28917935
- 2.30765359 2.28448385 1.92307584 1.92655872 1.34562434 1.06974258
- 1.63240011 1.6172236  0.82493525 0.52361852 0.83412449 1.99982599
- 0.8060621  0.65563687 0.33099041 0.8993337  1.80400242 0.26717693
- 1.02306175 1.39822263 1.37622535 0.52982385 1.41087962 1.34985271] </td><td>[2.41513259 2.36896822 2.21431882 2.38917969 1.28350567 1.68195318
- 2.04482523 1.70509516 1.62078555 1.59727376 2.28590419 1.99991273
- 1.70975754 2.02130513 1.41552963 2.20234942 2.14661204 2.20972213
- 1.9884906  1.99742965 1.40897258 2.11985798 2.04270933 2.06297822
- 1.70809135 1.76988957 1.18449635 0.81782858 1.5190444  1.50619334
- 0.63122116 0.26392774 0.67697899 1.94340211 0.6295056  0.52632753
- 0.23293415 1.11408367 1.92436577 0.26717693 0.97186469 1.41371555
- 1.53424903 0.47447239 1.60605678 1.59054882] </td><td>[2.18098106 2.33752451 1.83789591 1.63040799 2.01570306 1.67653019
- 1.99755621 1.61116281 0.9553643  2.01560714 2.0609223  2.3134466
- 1.66068717 1.47281891 1.41073188 2.1734117  2.08346761 1.27410391
- 1.03459098 2.05479481 1.45954086 0.65713725 0.63855651 0.58408784
- 1.07445294 1.59185047 0.97882591 0.52396698 1.47697996 0.7443579
- 1.85635114 1.24047186 1.02306175 0.97186469 0.50671016 2.38328722
- 0.50418984 2.37845832 2.20800167] </td><td>[0.51722789 1.17736716 0.48859766 1.24059443 0.77571291 0.8979537
- 1.31238689 0.30021797 0.74278432 0.39843019 0.37234454 0.45203438
- 1.26964527 1.41338698 1.53556733 1.63857388 1.12512624 1.3582598
- 0.25109403 2.22662564 1.39043901 0.880883   2.16613002 0.63332544
- 0.91042889 1.55799742 2.10030741 1.48029105 1.20181869 2.27198802
- 2.27925817 1.77587058 1.72841526 1.6657912  1.84029756 1.81160011
- 2.07070251 2.25199171 1.9884906  2.3134466  2.15086702] </td><td>[1.32198473 0.56091181 1.07454335 1.58516318 0.55077673 1.22925535
- 0.73283727 1.37622212 1.72344504 1.80987626 0.1489259  0.70543908
- 0.42631496 1.59090985 0.87757392 1.39043901 0.78797743 0.81960341
- 1.54215415 0.80045367 2.23347713 0.39406823 0.9016063  2.29730812
- 1.64182116 1.24899517 1.26547278 1.42422757 1.83878711 2.14640025
- 1.69519499 1.4615074  2.18416756 1.91736816 2.23133548 1.99742965
- 1.66068717 1.96913023 1.83045044] </td><td>[1.11836338 0.98475737 0.87372662 1.93557949 0.80706656 0.29165886
- 1.83189793 0.60916418 0.21927032 0.68317899 1.25311396 1.19083827
- 2.0554707  1.73952507 0.89210237 0.76890126 0.82829524 1.91252517
- 1.12981746 1.65448036 0.880883   0.78797743 1.39612773 2.24876185
- 0.64977729 1.55175117 0.76608141 1.25652152 1.51043275 0.87664766
- 1.39268625 1.39943546 0.99689418 1.19334857 1.40092878 1.94703627
- 1.05652933 1.46833177 1.40669965 2.48722789 1.67062126 1.40897258
- 1.47281891 1.92550438 1.4133495 ] </td><td>[2.14131016 1.3264676  1.89146367 2.179105   1.27176718 1.95886568
- 1.44279316 2.07065675 0.67346888 0.75597304 1.22793206 2.3842748
- 0.66816234 2.16613002 0.81960341 1.39612773 0.89652267 1.61237261
- 0.63032292 0.37660751 2.07632491 0.78066679 0.8012258  1.48922368
- 2.0567608  2.49280978 1.0052162  1.49233578 2.46993867 1.95903129
- 2.23730986 2.28917935 2.11985798 1.41073188 1.50973553 1.78367524] </td><td>[1.88572986 2.07439439 2.25544285 1.40062083 1.65244408 1.85530917
- 0.7666178  1.54215415 2.24876185 0.89652267 2.32174829 1.49376144
- 1.21610031 1.51785076 1.53573846 2.36045769 1.4128164  2.35574962
- 2.1734117  2.10744579] </td><td>[2.2513771  1.9624992  2.08769193 1.57430855 1.1851792  2.12082882
- 1.62645598 1.69519499 1.94703627 1.0052162  1.4128164  2.39332826
- 1.34519747 0.79366498 2.28360308 0.5608639  0.55823029 1.43413996
- 2.01007053 1.39460739 2.42998553 1.7204293  1.28336612 1.99982599
- 1.94340211 0.97882591 0.72389375 1.48244523] </td><td>[0.54737203 0.55559083 0.28582895 1.87374427 1.12359624 0.4568061
- 1.91766318 0.59086317 0.43053116 0.78053698 0.93215    1.08194443
- 1.89270478 1.95783065 0.94935609 1.23452105 0.49187576 1.97285787
- 0.80139325 1.60033    0.63332544 0.80045367 0.64977729 1.61237261
- 2.32174829 1.5348375  1.05666805 1.61971297 1.89498966 1.3983271
- 1.87587283 1.88751536 1.64296192 1.81185564 1.92615847 2.39332826
- 1.70103366 2.02854441 2.05410897 2.30765359 2.04270933 2.08346761
- 2.0620691 ] </td><td>[1.33530081 2.085807   1.39076151 0.38668821 0.87794927 1.69324708
- 0.43180278 1.00422423 1.51259122 0.87276592 0.78161093 0.45988403
- 0.59030523 0.69259229 2.36945882 2.2977453  2.02239781 0.45577708
- 0.8509913  0.91042889 2.23347713 1.55175117 1.5348375  2.31354481
- 1.06016945 1.28284761 2.12943259 1.81185606 1.48921125 2.19074401
- 1.67388316 2.22958289 2.28448385 2.06297822 2.3934562 ] </td><td>[0.26280067 0.72899999 1.69876449 1.15628018 0.72909294 1.79973681
- 0.58954138 0.66174077 0.77411705 0.70270206 0.93105723 1.68084031
- 1.89511023 1.22316597 1.51409588 0.7197088  1.84271257 0.58123568
- 1.83530322 0.48859766 1.07454335 0.87372662 1.89146367 0.28582895
- 1.39076151 1.34249064 1.90554122 1.91148483 1.50520387 2.15724222
- 2.16844784 1.86834383 1.97016149 2.01634201 1.92893548 2.13831929
- 2.24945093 2.48138832 2.21431882 2.33752451 2.27952259] </td><td>[2.16615775 1.45908367 1.90554122 1.98377922 1.21105621 1.85710635
- 1.35761042 1.93859919 2.46672317 2.44638464 0.78384875 0.5080724
- 1.3271681  2.33600927 1.03212273 2.10030741 0.9016063  1.25652152
- 0.37660751 1.21610031 1.61971297 0.56308478 1.81484918 0.42134561
- 0.44170893 1.14436857 1.72879069 2.19003127 0.79366498 1.14039742
- 2.15041885 1.59817977 1.9308108  1.92655872 1.76988957 1.03459098
- 1.16924721 1.4140682 ] </td><td>[2.10513504 1.86191306 1.86834383 2.49999046 1.25491251 1.21804163
- 2.23657367 1.47566179 1.21475522 1.43618765 2.12587203 1.92944905
- 1.9755254  1.42716069 0.79280781 1.69183084 2.33615125 2.02239116
- 2.05104221 1.77587058 1.42422757 0.99689418 1.48922368 2.36045769
- 1.64296192 2.12943259 1.09974725 1.14436857 1.51474198 0.88189201
- 0.93940362 0.93026225 0.59787695 1.09751572 1.43413996 0.06475446
- 1.02561427 0.49872877 1.7228747  1.79798047 0.82493525 0.63122116
- 0.58408784 1.09050723 2.16526421 0.42429766 2.2279485  2.1690143 ] </td><td>[2.29541484 2.45151706 2.13831929 1.96146792 1.04000693 1.75988804
- 1.58394974 1.56769264 1.64864169 1.41529881 2.04747993 1.70999111
- 2.2444047  1.22371022 2.24103118 1.72291607 2.29662679 1.68396798
- 1.99733499 1.81160011 2.18416756 1.46833177 2.46993867 2.02854441
- 1.67388316 1.9680213  2.15041885 0.69075459 0.63378909 1.96312937
- 1.95305848 1.02561427 0.42777403 0.18605108 2.42998553 1.05010484
- 0.75708599 1.09887276 2.43916078 0.65563687 0.52632753 1.47697996
- 1.93622895 1.32544811 0.99412114 1.48300833 1.61588906] </td><td>[2.48920812 2.26306903 1.86502535 2.11621336 2.2279485  1.75672123
- 1.60360476 2.21448241 1.48300833 1.74163429 0.52224587 1.41087962
- 1.60605678 2.37845832 0.28013101 1.92439673 0.44951295] </td></tr>
+ 0.9768019  0.58038105 1.63714128 2.22086161] </td><td>[2.37392421 1.79798047 2.25385765 1.51609912 1.52705683 2.13236313
+ 1.73362871 1.5087969  2.43916078 2.0964235  0.80252489 1.7122988
+ 1.80400242 1.92436577 1.24047186 2.23730986 1.28336612 1.9308108
+ 2.34613547] </td><td>[0.57414793 1.43170203 0.70270206 1.91880132 2.12587203 1.02584109
+ 1.01628661 2.48649309 1.8851551  1.60882991 1.25853545 1.21323724
+ 2.02241538 0.65999707 1.11104811 0.69899508 2.19058341 1.47554216
+ 0.97907743 0.38692919 2.04747993 1.4138051  1.87120722 2.00996041
+ 1.41258345 1.23229169 2.38864673 0.1329018  2.28590419 0.37234454
+ 1.72344504 1.25311396 0.93215    0.78161093 2.46672317] </td><td>[1.53750307 2.40944022 1.68084031 0.31369764 1.45653677 2.05849007
+ 1.59558275 2.1472622  0.74397771 2.4011151  1.46110809 1.97578734
+ 1.3763837  0.97907743 1.87282217 0.86662123 2.2444047  1.12862392
+ 2.38157941 0.67523796 1.10050223 1.26964527 2.0554707  1.89270478
+ 0.59030523] </td><td>[1.60309377 0.94649151 1.34249064 1.09974725 1.55673654 1.48423734
+ 1.96059516 0.86489092 2.19261394 0.66054625 1.58525743 1.33512352
+ 0.82174042 1.44112533 1.12747714 0.88030549 1.91880132 1.49933571
+ 1.93014413 1.9680213  2.4849165  0.34042528 0.32616246 1.57573028
+ 0.79649798 1.59847195 1.78687715 0.9898528  1.92307584 1.70809135
+ 1.27410391 1.55799742 0.39406823 0.76608141 0.63032292 1.49376144
+ 1.34519747 1.05666805 2.31354481 0.56308478 2.37392421] </td><td>[2.16526421 0.57713362 2.29347006 1.90444552 1.42296501 1.63199826
+ 2.38675314 1.647896   2.15980387 1.94918477 1.32544811 2.00474964
+ 2.46226195 1.69943844 1.37622535 1.53424903 2.38328722 0.70648455
+ 0.28013101] </td><td>[1.7228747  2.1380732  1.40456475 1.25358378 2.49905789 1.6246398
+ 2.48840253 1.29508353 1.70539145 2.48231575 1.72234129 1.09887276
+ 2.09739219 2.11968589 1.23000372 0.8993337  1.11408367 1.85635114
+ 2.48722789 2.25385765 0.57713362 0.51701641 0.52224587] </td><td>[1.59994375 2.41484101 1.69876449 2.49999046 1.25646704 1.77549683
+ 1.29809001 2.06643094 0.43038849 2.14697487 1.37385345 1.88750985
+ 1.25405065 1.02584109 1.63776897 0.31369764 0.79472535 1.96146792
+ 0.81702104 2.36526933 0.36371458 1.12621912 2.38917969 1.24059443
+ 1.93557949 1.87374427 0.38668821] </td><td>[1.27599642 1.64192038 1.15628018 1.55673654 1.25491251 2.1380732
+ 1.25646704 1.54712237 0.89017419 2.00807106 0.77144774 1.0432806
+ 1.06006829 1.01989277 0.56674015 0.87118751 0.38883169 1.31718082
+ 2.0084565  1.01628661 0.46580586 1.45653677 0.71745333 1.04000693
+ 0.93253346 1.69723029 1.47570728 2.34273408 1.52044231 1.15030992
+ 1.41181125 0.95834883 2.45878248 1.53484729 1.28350567 1.83789591
+ 0.77571291 1.58516318 0.80706656 2.179105   1.12359624 0.87794927
+ 1.98377922 2.29347006 2.48920812] </td><td>[2.28382974 2.27952259 1.48423734 0.42429766 1.40456475 1.54712237
+ 1.12756372 1.10350198 1.61732897 1.64182863 2.43478101 0.62607998
+ 1.85220464 1.63231312 1.78815478 0.37447212 1.08803115 2.48649309
+ 1.11061621 2.25342564 0.99412114 2.12649228 1.82035797 1.1627716
+ 0.94215616 2.11372561 0.24257103 2.39150945 2.39250174 0.52982385
+ 0.47447239 0.50418984 2.15086702 1.83045044 1.4133495  1.78367524
+ 1.48244523 2.0620691  2.3934562  1.4140682  1.51609912 1.90444552
+ 1.80849813 1.92439673] </td><td>[2.15998936 2.374811   2.01634201 1.96059516 1.09751572 1.25358378
+ 1.77549683 0.89017419 1.12756372 2.03552845 0.51294883 1.69156766
+ 1.40011589 0.51802633 1.43600133 1.56613383 1.27385956 1.13112683
+ 2.02703269 1.8851551  0.53164051 2.05849007 1.53927881 0.18605108
+ 1.04472875 2.21454068 1.73841839 2.06670547 2.22547166 1.50049896
+ 0.89950184 1.84116123 0.83412449 0.67697899 1.59185047 1.6657912
+ 2.14640025 1.40092878 2.49280978 1.92615847 1.48921125 2.19003127
+ 1.42296501 1.76920561 1.60360476] </td><td>[2.41994268 1.80853539 2.15724222 0.86489092 0.93940362 2.49905789
+ 2.00807106 1.10350198 2.03552845 2.42704642 1.43146176 1.53563458
+ 1.9998182  1.54394856 2.04408427 0.91330662 0.02058177 1.74706928
+ 1.96312937 1.15392971 0.64462206 0.75046298 1.66130749 1.31802076
+ 1.44689143 1.63240011 1.5190444  0.65713725 2.27198802 1.24899517
+ 1.39268625 0.78066679 1.51785076 0.5608639  1.87587283 0.42134561
+ 1.52705683] </td><td>[1.99726158 2.40879731 1.91148483 2.19261394 1.51474198 1.6246398
+ 1.29809001 0.77144774 1.61732897 0.51294883 2.42704642 1.77884798
+ 0.90070231 0.99213898 1.32685255 1.61918731 1.13795948 1.55972343
+ 2.42142199 1.60882991 0.7037615  1.59558275 1.22902519 0.69075459
+ 0.53295686 2.39217212 2.0290202  2.28089694 0.99891551 1.39955354
+ 1.59810125 1.34562434 1.18449635 2.05479481 1.48029105 2.29730812
+ 1.51043275 1.89498966 1.06016945 1.63199826 2.1195962  1.86502535] </td><td>[0.99079082 0.69525224 0.72909294 0.66054625 1.21804163 2.06643094
+ 1.0432806  1.64182863 1.69156766 1.43146176 1.77884798 2.0156612
+ 1.47603177 0.69299217 0.18258983 0.82815235 1.27251164 1.44201503
+ 1.25853545 1.16509114 2.1472622  1.28531681 1.75988804 1.96544368
+ 0.6786622  0.78701264 2.04505151 0.53681469 2.0884348  1.66101048
+ 1.12687689 1.42822491 1.9395536  1.68195318 1.63040799 0.8979537
+ 0.55077673 0.29165886 1.27176718 2.07439439 1.9624992  0.4568061
+ 1.69324708 1.21105621] </td><td>[1.76156035 2.47300372 1.79973681 2.23657367 2.48840253 0.43038849
+ 1.06006829 2.43478101 1.40011589 0.90070231 2.0156612  1.81803038
+ 1.35211095 1.83310392 1.18987761 2.29285631 1.21323724 1.35519587
+ 0.74397771 0.87427323 1.58394974 0.39127854 2.39544255 0.1019645
+ 2.24068673 1.27842525 2.23220343 2.04482523 1.31238689 1.83189793
+ 1.91766318 0.43180278 2.38675314] </td><td>[2.16378795 2.1698363  1.97016149 1.58525743 0.59787695 1.29508353
+ 2.14697487 1.01989277 0.62607998 0.51802633 1.53563458 0.99213898
+ 1.47603177 1.81803038 1.44821959 1.39803586 1.33550668 0.62315355
+ 1.52574749 2.02241538 0.55447343 2.4011151  1.73668171 0.42777403
+ 1.50123915 1.87897303 1.31945599 1.55523788 2.00649952 1.9199905
+ 0.42325127 1.94737331 0.52361852 0.26392774 1.07445294 1.72841526
+ 1.83878711 1.19334857 2.0567608  2.01007053 1.81185564 1.81185606
+ 1.72879069 2.13236313 1.647896   1.79315246 1.75672123] </td><td>[0.72822051 1.14007668 0.58954138 1.33512352 1.47566179 1.37385345
+ 0.56674015 1.85220464 1.43600133 1.9998182  1.32685255 0.69299217
+ 1.35211095 1.44821959 0.51634277 0.19181825 1.54010024 2.00594471
+ 0.65999707 0.94147451 1.46110809 0.59517811 1.56769264 1.36778751
+ 1.36591949 1.37746749 2.49372324 1.04747804 1.41661821 1.77768117
+ 0.54826306 2.09670654 1.97052588 1.70509516 2.01570306 0.30021797
+ 1.22925535 0.60916418 1.95886568 0.59086317 1.00422423 1.85710635] </td><td>[0.91294711 0.80936808 0.66174077 0.82174042 1.21475522 1.88750985
+ 0.87118751 1.63231312 1.56613383 1.54394856 1.61918731 0.18258983
+ 1.83310392 1.39803586 0.51634277 0.64575065 1.27376279 1.55274226
+ 1.11104811 1.03496022 1.97578734 1.11108296 1.64864169 1.78740861
+ 0.86115337 0.90282463 2.11648358 0.66665535 1.90587322 1.62470924
+ 0.98179595 1.60992929 1.88406019 1.62078555 1.67653019 0.74278432
+ 0.73283727 0.21927032 1.44279316 2.25544285 2.08769193 0.43053116
+ 1.51259122 1.35761042] </td><td>[0.88764721 1.32573306 0.77411705 1.44112533 1.43618765 1.25405065
+ 0.38883169 1.78815478 1.27385956 2.04408427 1.13795948 0.82815235
+ 1.18987761 1.33550668 0.19181825 0.64575065 1.50091773 2.04837302
+ 0.69899508 0.80358682 1.3763837  0.52041249 1.41529881 1.18209813
+ 1.50681282 1.44366024 2.4882042  1.22609876 1.26065423 1.69111004
+ 0.61303841 2.2508918  1.85896658 1.59727376 1.99755621 0.39843019
+ 1.37622212 0.68317899 2.07065675 0.78053698 0.87276592 1.93859919] </td><td>[2.16691024 1.90937248 1.92893548 1.12747714 0.06475446 1.70539145
+ 1.31718082 0.37447212 1.13112683 0.91330662 1.55972343 1.27251164
+ 2.29285631 0.62315355 1.54010024 1.27376279 1.50091773 0.90300374
+ 2.19058341 0.93767693 1.99369285 1.05010484 2.02694717 1.45878411
+ 0.81416946 1.03067612 1.73927027 2.39272559 0.47595107 2.08695847
+ 2.06699685 0.8060621  0.6295056  0.52396698 1.84029756 1.4615074
+ 1.05652933 1.49233578 2.35574962 1.39460739 1.70103366 2.19074401
+ 1.14039742 1.73362871 2.15980387 2.14302004 2.21448241] </td><td>[2.43108605 1.82466793 2.16844784 0.88030549 0.93026225 2.48231575
+ 2.0084565  1.08803115 2.02703269 0.02058177 2.42142199 1.44201503
+ 1.52574749 2.00594471 1.55274226 2.04837302 0.90300374 1.7432438
+ 1.95305848 1.17150531 0.6550051  0.73074718 1.6767998  1.30388405
+ 1.4674732  1.6172236  1.50619334 0.63855651 2.27925817 1.26547278
+ 1.39943546 0.8012258  1.53573846 0.55823029 1.88751536 0.44170893
+ 1.5087969 ] </td><td>[0.91788125 0.26280067 1.60309377 2.10513504 1.59994375 1.27599642
+ 2.15998936 2.41994268 1.99726158 0.99079082 1.76156035 2.16378795
+ 0.72822051 0.91294711 0.88764721 2.16691024 2.43108605 0.57414793
+ 1.66943416 1.53750307 0.89093353 2.29541484 1.90995437 1.46955523
+ 1.77657766 0.9421737  1.79081391 2.4659081  0.48442038 2.04402165
+ 2.41513259 0.51722789 1.32198473 1.11836338 2.14131016 0.54737203
+ 1.33530081 2.16615775] </td><td>[1.66943416 1.84407508 1.50520387 1.49933571 0.88189201 1.72234129
+ 1.63776897 0.46580586 1.11061621 0.53164051 1.74706928 0.7037615
+ 1.16509114 1.35519587 0.55447343 0.94147451 1.03496022 0.80358682
+ 0.93767693 1.7432438  1.47554216 1.87282217 1.18220997 0.63378909
+ 1.10360334 1.72238093 1.3252997  1.9653564  1.69646099 1.45518584
+ 0.95521093 1.40775964 2.47248229 1.06974258 0.81782858 1.45954086
+ 1.20181869 1.64182116 0.87664766 2.07632491 2.28360308 1.3983271
+ 1.28284761 1.81484918 1.94918477 2.2379685  2.11621336] </td><td>[2.1690143  0.51701641 1.80849813 1.76920561 2.1195962  1.79315246
+ 2.14302004 2.2379685  1.61588906 2.382657   1.67029651 1.34985271
+ 1.59054882 2.20800167 2.34613547 0.70648455 0.44951295] </td><td>[0.89093353 1.62925088 0.93105723 1.93014413 1.92944905 0.79472535
+ 0.71745333 2.25342564 1.53927881 1.22902519 1.28531681 0.87427323
+ 1.73668171 0.59517811 1.11108296 0.52041249 1.99369285 0.38692919
+ 1.18220997 0.86662123 1.70999111 1.03388667 1.95070841 1.95789656
+ 1.57244236 0.91226774 2.12785042 0.41480947 2.24804295 1.99991273
+ 0.45203438 1.80987626 1.19083827 1.08194443 0.45988403 2.44638464] </td><td>[0.91788125 0.72899999 0.94649151 1.86191306 2.41484101 1.64192038
+ 2.28382974 2.374811   1.80853539 2.40879731 0.69525224 2.47300372
+ 2.1698363  1.14007668 0.80936808 1.32573306 1.90937248 1.82466793
+ 1.43170203 1.84407508 2.40944022 1.62925088 2.45151706 0.6777416
+ 1.23408163 0.17010694 2.33093589 1.30907763 1.12825283 2.36896822
+ 2.18098106 1.17736716 0.56091181 0.98475737 1.3264676  1.88572986
+ 2.2513771  0.55559083 2.085807   1.45908367] </td><td>[1.90995437 1.89511023 2.4849165  1.9755254  2.09739219 0.81702104
+ 0.93253346 2.12649228 1.04472875 0.53295686 1.96544368 0.39127854
+ 1.50123915 1.36778751 1.78740861 1.18209813 2.02694717 1.4138051
+ 1.10360334 1.12862392 1.03388667 1.22371022 2.377013   2.40670569
+ 0.48110082 1.91802886 1.44714324 1.87833732 1.70975754 1.41338698
+ 1.73952507 1.95783065 0.69259229 2.00474964 2.26306903] </td><td>[1.46955523 0.6777416  1.22316597 0.34042528 1.42716069 1.69723029
+ 1.82035797 2.21454068 1.15392971 2.39217212 0.6786622  1.87897303
+ 1.36591949 0.86115337 1.50681282 1.45878411 1.17150531 1.87120722
+ 1.72238093 1.95070841 2.24103118 0.66653035 1.8884814  0.55964521
+ 1.92499568 1.73857172 0.76240524 2.24565732 2.02130513 1.61116281
+ 1.53556733 0.1489259  0.89210237 0.67346888 1.40062083 1.57430855
+ 0.94935609 2.36945882 0.78384875] </td><td>[1.77657766 1.23408163 1.51409588 0.32616246 0.79280781 1.47570728
+ 1.1627716  1.73841839 0.64462206 2.0290202  0.78701264 1.31945599
+ 1.37746749 0.90282463 1.44366024 0.81416946 0.6550051  2.00996041
+ 1.3252997  1.95789656 1.72291607 2.377013   0.66653035 1.29393778
+ 1.0730128  1.28921832 1.88246539 1.26089381 1.61748629 1.41552963
+ 0.9553643  1.63857388 0.70543908 0.76890126 0.75597304 1.65244408
+ 1.1851792  1.23452105 2.2977453  0.5080724  2.0964235 ] </td><td>[1.57573028 1.09050723 2.11968589 2.34273408 0.94215616 2.06670547
+ 0.75046298 2.04505151 1.55523788 2.49372324 2.11648358 2.4882042
+ 1.03067612 0.73074718 1.9653564  1.93622895 1.8884814  1.29393778
+ 2.36301899 1.18085612 2.17705585 1.39822263 1.41371555 0.50671016
+ 1.96913023 1.92550438 1.50973553 2.10744579 0.72389375 1.16924721
+ 0.80252489 2.382657  ] </td><td>[0.9421737  0.17010694 0.7197088  0.79649798 1.69183084 2.36526933
+ 1.52044231 2.11372561 2.22547166 1.66130749 2.28089694 0.53681469
+ 2.39544255 2.00649952 1.04747804 0.66665535 1.22609876 1.73927027
+ 1.6767998  1.41258345 1.69646099 2.38157941 1.57244236 2.29662679
+ 2.40670569 0.55964521 1.0730128  2.36301899 2.45481636 2.16170312
+ 1.28455133 1.11670236 2.45442858 2.20234942 2.01560714 1.12512624
+ 0.42631496 0.82829524 1.22793206 1.85530917 2.12082882 0.49187576
+ 2.02239781 1.3271681 ] </td><td>[1.79081391 1.84271257 2.33615125 0.36371458 1.15030992 1.50049896
+ 0.99891551 2.0884348  0.1019645  1.9199905  1.41661821 1.90587322
+ 1.26065423 2.39272559 1.23229169 1.45518584 0.67523796 0.91226774
+ 1.68396798 0.48110082 2.45481636 2.34265111 1.30641002 2.33307749
+ 2.14661204 1.3582598  1.91252517 1.97285787 0.45577708 2.46226195] </td><td>[2.4659081  2.33093589 2.24945093 1.59847195 0.49872877 1.23000372
+ 1.41181125 0.24257103 0.89950184 1.31802076 1.39955354 1.66101048
+ 2.24068673 0.42325127 1.77768117 1.62470924 1.69111004 0.47595107
+ 1.30388405 2.38864673 0.95521093 2.12785042 0.75708599 1.91802886
+ 1.92499568 1.28921832 1.18085612 2.16170312 2.34265111 2.30277312
+ 0.33099041 0.23293415 0.7443579  2.07070251 1.91736816 1.40669965
+ 1.95903129 1.7204293  2.05410897 2.22958289 1.59817977 1.7122988
+ 1.69943844 1.67029651 1.74163429] </td><td>[0.48442038 1.30907763 0.58123568 1.78687715 2.02239116 1.12621912
+ 0.95834883 2.39150945 1.84116123 1.59810125 1.12687689 1.27842525
+ 1.94737331 0.54826306 0.98179595 0.61303841 2.08695847 0.1329018
+ 1.40775964 1.10050223 0.41480947 1.99733499 1.44714324 1.73857172
+ 1.88246539 1.28455133 1.30641002 2.30277312 2.39972618 2.47042244
+ 2.20972213 0.25109403 1.59090985 1.12981746 2.3842748  0.80139325
+ 0.8509913  2.33600927] </td><td>[2.04402165 1.12825283 1.83530322 0.9898528  2.05104221 2.45878248
+ 2.39250174 1.44689143 1.42822491 2.09670654 1.60992929 2.2508918
+ 2.06699685 1.4674732  2.47248229 0.76240524 1.26089381 2.17705585
+ 1.11670236 2.39972618 2.0609223  2.22662564 0.87757392 1.65448036
+ 0.66816234 0.7666178  1.62645598 1.60033    1.03212273] </td><td>[2.48138832 1.92307584 0.82493525 0.8993337  1.53484729 0.52982385
+ 0.83412449 1.63240011 1.34562434 1.9395536  2.23220343 0.52361852
+ 1.97052588 1.88406019 1.85896658 0.8060621  1.6172236  1.06974258
+ 2.24804295 0.65563687 1.87833732 2.24565732 1.61748629 1.39822263
+ 2.45442858 2.33307749 0.33099041 2.47042244 0.26717693 1.02306175
+ 2.25199171 2.23133548 1.67062126 2.28917935 1.99982599 2.30765359
+ 2.28448385 1.92655872 1.80400242 1.37622535 1.34985271 1.41087962] </td><td>[2.41513259 2.36896822 2.21431882 1.70809135 0.63122116 1.11408367
+ 2.38917969 1.28350567 0.47447239 0.67697899 1.5190444  1.18449635
+ 1.68195318 2.04482523 0.26392774 1.70509516 1.62078555 1.59727376
+ 0.6295056  1.50619334 2.28590419 0.81782858 1.99991273 0.52632753
+ 1.70975754 2.02130513 1.41552963 1.41371555 2.20234942 2.14661204
+ 0.23293415 2.20972213 0.26717693 0.97186469 1.9884906  1.99742965
+ 1.40897258 2.11985798 1.94340211 2.04270933 2.06297822 1.76988957
+ 1.92436577 1.53424903 1.59054882 1.60605678] </td><td>[2.18098106 2.33752451 1.27410391 0.58408784 1.85635114 1.83789591
+ 0.50418984 1.59185047 0.65713725 2.05479481 1.63040799 1.07445294
+ 2.01570306 1.67653019 1.99755621 0.52396698 0.63855651 1.45954086
+ 1.47697996 1.61116281 0.9553643  0.50671016 2.01560714 0.7443579
+ 2.0609223  1.02306175 0.97186469 2.3134466  1.66068717 1.47281891
+ 1.41073188 2.1734117  0.97882591 2.08346761 1.03459098 1.24047186
+ 2.38328722 2.20800167 2.37845832] </td><td>[0.51722789 1.17736716 0.48859766 1.55799742 1.77587058 1.24059443
+ 0.77571291 2.15086702 1.6657912  2.27198802 1.48029105 0.8979537
+ 1.31238689 1.72841526 0.30021797 0.74278432 0.39843019 1.84029756
+ 2.27925817 0.37234454 1.20181869 1.26964527 0.45203438 1.81160011
+ 1.41338698 1.53556733 1.63857388 1.12512624 1.3582598  2.07070251
+ 0.25109403 2.22662564 2.25199171 1.9884906  2.3134466  1.39043901
+ 0.880883   2.16613002 0.63332544 0.91042889 2.10030741] </td><td>[1.32198473 0.56091181 1.07454335 0.39406823 1.42422757 1.58516318
+ 1.83045044 2.14640025 1.24899517 2.29730812 0.55077673 1.83878711
+ 1.22925535 0.73283727 1.37622212 1.4615074  1.26547278 1.72344504
+ 1.64182116 1.80987626 2.18416756 0.1489259  0.70543908 1.96913023
+ 0.42631496 1.91736816 1.59090985 0.87757392 2.23133548 1.99742965
+ 1.66068717 1.39043901 0.78797743 0.81960341 1.54215415 1.69519499
+ 0.80045367 2.23347713 0.9016063 ] </td><td>[1.11836338 0.98475737 0.87372662 0.76608141 0.99689418 2.48722789
+ 1.93557949 0.80706656 1.4133495  1.40092878 1.39268625 1.51043275
+ 0.29165886 1.83189793 1.19334857 0.60916418 0.21927032 0.68317899
+ 1.05652933 1.39943546 1.25311396 0.87664766 2.0554707  1.19083827
+ 1.46833177 1.73952507 0.89210237 0.76890126 1.92550438 0.82829524
+ 1.91252517 1.40669965 1.12981746 1.65448036 1.67062126 1.40897258
+ 1.47281891 0.880883   0.78797743 1.39612773 2.24876185 1.94703627
+ 0.64977729 1.55175117 1.25652152] </td><td>[2.14131016 1.3264676  1.89146367 0.63032292 1.48922368 2.179105
+ 1.78367524 2.49280978 0.78066679 1.27176718 2.0567608  1.95886568
+ 1.44279316 2.07065675 1.49233578 0.8012258  2.07632491 2.46993867
+ 0.67346888 0.75597304 1.50973553 1.22793206 1.95903129 2.3842748
+ 0.66816234 2.28917935 2.11985798 1.41073188 2.16613002 0.81960341
+ 1.39612773 0.89652267 1.0052162  1.61237261 0.37660751 2.23730986] </td><td>[1.88572986 1.49376144 2.36045769 1.51785076 2.07439439 2.25544285
+ 2.35574962 1.53573846 1.40062083 1.65244408 2.10744579 1.85530917
+ 0.7666178  2.1734117  1.54215415 2.24876185 0.89652267 1.4128164
+ 2.32174829 1.21610031] </td><td>[2.2513771  1.34519747 1.43413996 1.48244523 0.5608639  1.9624992
+ 2.01007053 2.08769193 1.39460739 0.55823029 2.28360308 2.42998553
+ 1.57430855 1.1851792  0.72389375 2.12082882 1.7204293  1.62645598
+ 1.99982599 1.94340211 0.97882591 1.69519499 1.94703627 1.0052162
+ 1.4128164  2.39332826 0.79366498 1.28336612] </td><td>[0.54737203 0.55559083 0.28582895 1.05666805 1.64296192 1.87374427
+ 1.12359624 2.0620691  1.92615847 1.87587283 1.89498966 0.4568061
+ 1.91766318 1.81185564 0.59086317 0.43053116 0.78053698 1.70103366
+ 1.88751536 0.93215    1.3983271  1.89270478 1.08194443 2.02854441
+ 1.95783065 0.94935609 1.23452105 0.49187576 1.97285787 2.05410897
+ 0.80139325 1.60033    2.30765359 2.04270933 2.08346761 0.63332544
+ 0.80045367 0.64977729 1.61237261 2.32174829 2.39332826 1.5348375
+ 1.61971297] </td><td>[1.33530081 2.085807   1.39076151 2.31354481 2.12943259 0.38668821
+ 0.87794927 2.3934562  1.48921125 1.06016945 1.69324708 0.43180278
+ 1.81185606 1.00422423 1.51259122 0.87276592 2.19074401 0.78161093
+ 1.28284761 0.59030523 0.45988403 1.67388316 0.69259229 2.36945882
+ 2.2977453  2.02239781 0.45577708 2.22958289 0.8509913  2.28448385
+ 2.06297822 0.91042889 2.23347713 1.55175117 1.5348375 ] </td><td>[0.26280067 0.72899999 1.34249064 1.86834383 1.69876449 1.15628018
+ 2.27952259 2.01634201 2.15724222 1.91148483 0.72909294 1.79973681
+ 1.97016149 0.58954138 0.66174077 0.77411705 1.92893548 2.16844784
+ 0.70270206 1.50520387 1.68084031 0.93105723 2.13831929 1.89511023
+ 1.22316597 1.51409588 0.7197088  1.84271257 2.24945093 0.58123568
+ 1.83530322 2.48138832 2.21431882 2.33752451 0.48859766 1.07454335
+ 0.87372662 1.89146367 0.28582895 1.39076151 1.90554122] </td><td>[2.16615775 1.45908367 1.90554122 0.56308478 1.14436857 1.98377922
+ 1.4140682  2.19003127 0.42134561 1.21105621 1.72879069 1.85710635
+ 1.35761042 1.93859919 1.14039742 0.44170893 2.46672317 1.81484918
+ 2.44638464 2.15041885 0.78384875 0.5080724  1.16924721 1.3271681
+ 1.59817977 2.33600927 1.03212273 1.92655872 1.76988957 1.03459098
+ 2.10030741 0.9016063  1.25652152 0.37660751 1.21610031 0.79366498
+ 1.61971297 1.9308108 ] </td><td>[2.10513504 1.86191306 1.86834383 1.09974725 1.7228747  2.49999046
+ 1.25491251 0.42429766 1.09751572 0.93940362 1.51474198 1.21804163
+ 2.23657367 0.59787695 1.47566179 1.21475522 1.43618765 0.06475446
+ 0.93026225 2.12587203 0.88189201 1.92944905 1.02561427 1.9755254
+ 1.42716069 0.79280781 1.09050723 1.69183084 2.33615125 0.49872877
+ 2.02239116 2.05104221 0.82493525 0.63122116 0.58408784 1.77587058
+ 1.42422757 0.99689418 1.48922368 2.36045769 1.43413996 1.64296192
+ 2.12943259 1.14436857 1.79798047 2.16526421 2.1690143  2.2279485 ] </td><td>[2.29541484 2.45151706 2.13831929 1.9680213  1.02561427 1.09887276
+ 1.96146792 1.04000693 0.99412114 0.18605108 1.96312937 0.69075459
+ 1.75988804 1.58394974 0.42777403 1.56769264 1.64864169 1.41529881
+ 1.05010484 1.95305848 2.04747993 0.63378909 2.2444047  1.70999111
+ 1.22371022 2.24103118 1.72291607 1.93622895 2.29662679 1.68396798
+ 0.75708599 1.99733499 0.65563687 0.52632753 1.47697996 1.81160011
+ 2.18416756 1.46833177 2.46993867 2.42998553 2.02854441 1.67388316
+ 2.15041885 2.43916078 1.32544811 1.61588906 1.48300833] </td><td>[2.2279485  0.52224587 2.48920812 1.92439673 1.60360476 1.86502535
+ 1.75672123 2.21448241 2.11621336 1.48300833 2.26306903 1.74163429
+ 1.41087962 1.60605678 2.37845832 0.28013101 0.44951295] </td></tr>
 </tbody>
 </table>
 </div>
@@ -15374,8 +15350,7 @@ a.anchor-link {
 
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <p>Using these closest indexes we can cluster the closest examples.</p>
 <p>In the code below, keeping track of datapoints already assigned to a cluster, we simply put the closest datapoints for each example in one cluster (a simple approach).</p>
@@ -15384,7 +15359,7 @@ a.anchor-link {
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[159]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[10]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="n">clusters</span> <span class="o">=</span> <span class="n">defaultdict</span><span class="p">(</span><span class="nb">list</span><span class="p">)</span>
@@ -15409,20 +15384,20 @@ a.anchor-link {
 </div>
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="Arbitrary-Cluster-id-(on-the-left)--Elements-in-that-cluster-(on-the-right)">Arbitrary Cluster id (on the left)- Elements in that cluster (on the right)<a class="anchor-link" href="#Arbitrary-Cluster-id-(on-the-left)--Elements-in-that-cluster-(on-the-right)">&#182;</a></h3>
 </div>
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell   ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[160]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[11]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span><span class="n">array</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="nb">list</span><span class="p">(</span><span class="n">clusters</span><span class="o">.</span><span class="n">items</span><span class="p">()))</span>
+<div class=" highlight hl-ipython3"><pre><span></span><span class="n">array</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="nb">list</span><span class="p">(</span><span class="n">clusters</span><span class="o">.</span><span class="n">items</span><span class="p">()),</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">object</span><span class="p">)</span>
 <span class="n">pp</span><span class="p">(</span><span class="n">array</span><span class="p">)</span> <span class="c1"># cluster id on the left is arbitrary.</span>
 </pre></div>
+
 
      </div>
 </div>
@@ -15444,14 +15419,14 @@ a.anchor-link {
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output " data-mime-type="text/html">
 <table>
 <tbody>
-<tr><td style="text-align: right;"> 0</td><td>[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 22, 25, 26, 27, 28, 29, 30, 32, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 70, 95]</td></tr>
-<tr><td style="text-align: right;"> 1</td><td>[21, 23]                                                                                                                                                              </td></tr>
-<tr><td style="text-align: right;"> 2</td><td>[16, 20, 31, 74]                                                                                                                                                      </td></tr>
-<tr><td style="text-align: right;"> 3</td><td>[24, 33]                                                                                                                                                              </td></tr>
-<tr><td style="text-align: right;"> 4</td><td>[10]                                                                                                                                                                  </td></tr>
-<tr><td style="text-align: right;">12</td><td>[79, 83]                                                                                                                                                              </td></tr>
-<tr><td style="text-align: right;">50</td><td>[50, 62, 66, 76, 77, 88, 89, 90, 91, 53, 96, 71, 60, 69, 97, 64, 59, 92, 68, 98, 81, 55, 84, 85, 86, 78, 54, 58, 99, 72]                                              </td></tr>
-<tr><td style="text-align: right;">51</td><td>[51, 56, 57, 63, 65, 67, 73, 52, 75, 80, 82, 87, 93, 94, 61]                                                                                                          </td></tr>
+<tr><td style="text-align: right;"> 0</td><td>[0, np.int64(48), np.int64(1), np.int64(49), np.int64(3), np.int64(4), np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9), np.int64(11), np.int64(47), np.int64(13), np.int64(14), np.int64(15), np.int64(17), np.int64(18), np.int64(19), np.int64(22), np.int64(25), np.int64(26), np.int64(27), np.int64(28), np.int64(29), np.int64(30), np.int64(32), np.int64(34), np.int64(35), np.int64(36), np.int64(37), np.int64(38), np.int64(39), np.int64(40), np.int64(41), np.int64(42), np.int64(43), np.int64(44), np.int64(45), np.int64(46), np.int64(2), np.int64(12), np.int64(70), np.int64(95)]</td></tr>
+<tr><td style="text-align: right;"> 1</td><td>[np.int64(21), np.int64(23)]                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        </td></tr>
+<tr><td style="text-align: right;"> 2</td><td>[np.int64(16), np.int64(20), np.int64(31), np.int64(74)]                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            </td></tr>
+<tr><td style="text-align: right;"> 3</td><td>[np.int64(24), np.int64(33)]                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        </td></tr>
+<tr><td style="text-align: right;"> 4</td><td>[np.int64(10)]                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      </td></tr>
+<tr><td style="text-align: right;">12</td><td>[np.int64(79), np.int64(83)]                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        </td></tr>
+<tr><td style="text-align: right;">50</td><td>[50, np.int64(53), np.int64(97), np.int64(55), np.int64(58), np.int64(59), np.int64(60), np.int64(62), np.int64(64), np.int64(66), np.int64(68), np.int64(69), np.int64(71), np.int64(98), np.int64(76), np.int64(77), np.int64(78), np.int64(81), np.int64(84), np.int64(85), np.int64(86), np.int64(88), np.int64(89), np.int64(90), np.int64(91), np.int64(92), np.int64(96), np.int64(54), np.int64(72), np.int64(99)]                                                                                                                                                                                          </td></tr>
+<tr><td style="text-align: right;">51</td><td>[51, np.int64(56), np.int64(57), np.int64(61), np.int64(63), np.int64(65), np.int64(67), np.int64(52), np.int64(73), np.int64(75), np.int64(80), np.int64(82), np.int64(87), np.int64(93), np.int64(94)]                                                                                                                                                                                                                                                                                                                                                                                                            </td></tr>
 </tbody>
 </table>
 </div>
@@ -15460,20 +15435,6 @@ a.anchor-link {
 
 </div>
 
-</div>
-
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[&nbsp;]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span> 
-</pre></div>
-
-     </div>
-</div>
-</div>
 </div>
 
 </div>
