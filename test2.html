@@ -14274,21 +14274,21 @@ a.anchor-link {
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="c1"># Set up library imports. These imports also give you pointers on how to approach a question.</span>
-<span class="kn">from</span> <span class="nn">sklearn.datasets</span> <span class="kn">import</span> <span class="n">load_boston</span>
-<span class="kn">import</span> <span class="nn">pandas</span> <span class="k">as</span> <span class="nn">pd</span>
-<span class="kn">from</span> <span class="nn">sklearn.svm</span> <span class="kn">import</span> <span class="n">SVR</span>
-<span class="kn">from</span> <span class="nn">sklearn</span> <span class="kn">import</span> <span class="n">preprocessing</span>
-<span class="kn">from</span> <span class="nn">sklearn.model_selection</span> <span class="kn">import</span> <span class="n">train_test_split</span>
-<span class="kn">import</span> <span class="nn">numpy</span> <span class="k">as</span> <span class="nn">np</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.datasets</span><span class="w"> </span><span class="kn">import</span> <span class="n">fetch_openml</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.svm</span><span class="w"> </span><span class="kn">import</span> <span class="n">SVR</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">sklearn</span><span class="w"> </span><span class="kn">import</span> <span class="n">preprocessing</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.model_selection</span><span class="w"> </span><span class="kn">import</span> <span class="n">train_test_split</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
 </pre></div>
+
 
      </div>
 </div>
 </div>
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="Question-1">Question 1<a class="anchor-link" href="#Question-1">&#182;</a></h3><p><code>(1 point)</code></p>
 <p>Go to this <a href="https://playground.tensorflow.org/#activation=tanh&amp;batchSize=10&amp;dataset=xor&amp;regDataset=reg-plane&amp;learningRate=0.03&amp;regularizationRate=0&amp;noise=0&amp;networkShape=1,2&amp;seed=0.71704&amp;showTestData=false&amp;discretize=false&amp;percTrainData=50&amp;x=true&amp;y=true&amp;xTimesY=false&amp;xSquared=false&amp;ySquared=false&amp;cosX=false&amp;sinX=false&amp;cosY=false&amp;sinY=false&amp;collectStats=false&amp;problem=classification&amp;initZero=false&amp;hideText=false">link</a> and report the bare-minimum of features needed to classify the dataset shown in the link. Recall that we're generally interested in the smallest set of features to feed our algorithm.</p>
@@ -14337,22 +14337,7 @@ a.anchor-link {
 </div>
 </div>
 
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[&nbsp;]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span> 
-</pre></div>
-
-     </div>
-</div>
-</div>
-</div>
-
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="Question-2">Question 2<a class="anchor-link" href="#Question-2">&#182;</a></h3><p><code>(1 point)</code></p>
 <p>Load boston data using the library imported at top.</p>
@@ -14364,14 +14349,17 @@ a.anchor-link {
 <div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[4]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span><span class="k">def</span> <span class="nf">get_boston_data</span><span class="p">():</span>
-    <span class="sd">&#39;&#39;&#39;</span>
+<div class=" highlight hl-ipython3"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">get_boston_data</span><span class="p">():</span>
+<span class="w">    </span><span class="sd">'''</span>
 <span class="sd">    args: None</span>
 <span class="sd">    return: dict containing boston data.</span>
-<span class="sd">    &#39;&#39;&#39;</span>
-    <span class="n">all_data_boston</span> <span class="o">=</span> <span class="n">load_boston</span><span class="p">()</span>
+<span class="sd">    '''</span>
+    <span class="n">all_data_boston</span> <span class="o">=</span> <span class="n">fetch_openml</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s1">'boston'</span><span class="p">,</span> <span class="n">version</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+    <span class="n">all_data_boston</span><span class="o">.</span><span class="n">data</span> <span class="o">=</span> <span class="n">all_data_boston</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">float</span><span class="p">)</span><span class="o">.</span><span class="n">values</span>
+    <span class="n">all_data_boston</span><span class="o">.</span><span class="n">target</span> <span class="o">=</span> <span class="n">all_data_boston</span><span class="o">.</span><span class="n">target</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">float</span><span class="p">)</span><span class="o">.</span><span class="n">values</span>
     <span class="k">return</span> <span class="n">all_data_boston</span>
 </pre></div>
+
 
      </div>
 </div>
@@ -14385,20 +14373,20 @@ a.anchor-link {
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="n">all_data_boston</span> <span class="o">=</span> <span class="n">get_boston_data</span><span class="p">()</span>
-<span class="k">assert</span> <span class="nb">list</span><span class="p">(</span><span class="n">all_data_boston</span><span class="o">.</span><span class="n">keys</span><span class="p">())</span> <span class="o">==</span> <span class="p">[</span><span class="s1">&#39;data&#39;</span><span class="p">,</span> <span class="s1">&#39;target&#39;</span><span class="p">,</span> <span class="s1">&#39;feature_names&#39;</span><span class="p">,</span> <span class="s1">&#39;DESCR&#39;</span><span class="p">,</span> <span class="s1">&#39;filename&#39;</span><span class="p">]</span>
+<span class="k">assert</span> <span class="p">{</span><span class="s1">'data'</span><span class="p">,</span> <span class="s1">'target'</span><span class="p">,</span> <span class="s1">'feature_names'</span><span class="p">,</span> <span class="s1">'DESCR'</span><span class="p">}</span> <span class="o">&lt;=</span> <span class="nb">set</span><span class="p">(</span><span class="n">all_data_boston</span><span class="o">.</span><span class="n">keys</span><span class="p">())</span>
 
 <span class="c1">### BEGIN HIDDEN TESTS</span>
 <span class="k">assert</span> <span class="n">all_data_boston</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">shape</span> <span class="o">==</span> <span class="p">(</span><span class="mi">506</span><span class="p">,</span> <span class="mi">13</span><span class="p">)</span>
 <span class="c1">### END HIDDEN TESTS</span>
 </pre></div>
 
+
      </div>
 </div>
 </div>
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="Raw-Features">Raw Features<a class="anchor-link" href="#Raw-Features">&#182;</a></h3><p>Data as it.</p>
 
@@ -14441,8 +14429,7 @@ a.anchor-link {
 
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="Question-3">Question 3<a class="anchor-link" href="#Question-3">&#182;</a></h3><p><code>(2 points)</code></p>
 <p>Store data into a pandas dataframe with correct column names.</p>
@@ -14452,7 +14439,7 @@ a.anchor-link {
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[1]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[7]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="k">def</span> <span class="nf">get_df</span><span class="p">(</span><span class="n">all_data_boston</span><span class="p">):</span>
@@ -14647,10 +14634,9 @@ a.anchor-link {
 
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
-<p><code>What does each column name mean?</code> <a href="https://scikit-learn.org/stable/datasets/index.html#boston-house-prices-dataset">Answer</a></p>
+<p><code>What does each column name mean?</code> <a href="https://www.openml.org/d/531">Answer</a></p>
 
 </div>
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
@@ -14667,8 +14653,7 @@ a.anchor-link {
 </div>
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="Labels">Labels<a class="anchor-link" href="#Labels">&#182;</a></h3><p>MEDV Median value of owner-occupied homes in $1000’s</p>
 
@@ -14711,22 +14696,7 @@ a.anchor-link {
 
 </div>
 
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[&nbsp;]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span> 
-</pre></div>
-
-     </div>
-</div>
-</div>
-</div>
-
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="Question-4">Question 4<a class="anchor-link" href="#Question-4">&#182;</a></h3><p><code>(2 points)</code></p>
 <p><code>(A question on Sklearn)</code></p>
@@ -14811,28 +14781,12 @@ a.anchor-link {
 </div>
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="Importance-of-Feature-engineering.">Importance of Feature engineering.<a class="anchor-link" href="#Importance-of-Feature-engineering.">&#182;</a></h3><p>We'll use an algorithm support vector regression (SVR). For now, you may assume svr is just another ML algorithm. You'll observe how svr performs better if features are engineered well.</p>
 
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[&nbsp;]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span> 
-</pre></div>
-
-     </div>
-</div>
-</div>
-</div>
-
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="Question-5">Question 5<a class="anchor-link" href="#Question-5">&#182;</a></h3><p><code>(2 points)</code></p>
 <p><code>(A question on Sklearn)</code></p>
@@ -14866,8 +14820,7 @@ In this question you'll write return an object of type <code>sklearn.svm._classe
 </div>
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="Fit">Fit<a class="anchor-link" href="#Fit">&#182;</a></h3><p>Fitting on unscaled x_train_raw_feats and y_train_raw_feats by calling the function you implemented above.</p>
 
@@ -14900,8 +14853,7 @@ In this question you'll write return an object of type <code>sklearn.svm._classe
 </div>
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <p>To see how well, svr performed on the unseen chunk of data (x_test_raw_feats, y_test_raw_feats), we'll use <a href="https://en.wikipedia.org/wiki/Coefficient_of_determination">coefficient of determination</a> as a measure- called <a href="https://scikit-learn.org/stable/modules/generated/sklearn.svm.SVR.html#sklearn.svm.SVR.score">score</a> (in range 0 to 1). Higher this score, better the performance.</p>
 
@@ -14943,28 +14895,12 @@ In this question you'll write return an object of type <code>sklearn.svm._classe
 
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <p>You should see a score of ~0.28. Let's try to improve this score.</p>
 
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[&nbsp;]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span> 
-</pre></div>
-
-     </div>
-</div>
-</div>
-</div>
-
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="Question-6">Question 6<a class="anchor-link" href="#Question-6">&#182;</a></h3><p><code>(5 points)</code></p>
 <h3 id="Zero--Mean-and-unit-variace-scaling-using-numpy-only.">Zero  Mean and unit variace scaling using numpy only.<a class="anchor-link" href="#Zero--Mean-and-unit-variace-scaling-using-numpy-only.">&#182;</a></h3><p>Given an x_train (which are raw features in an ndarray), you'll standard scale them, such that each feature (column) in x_train has mean 0 and variance 1. Specifically, for each feature subtract its mean and divide by its standard deviation. Note that you may only use numpy functions for this one. You may not use any sklearn functions. Fill in the two functions below in the class.</p>
@@ -14976,37 +14912,37 @@ In this question you'll write return an object of type <code>sklearn.svm._classe
 <div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[19]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span><span class="k">class</span> <span class="nc">_Standard_Scaler</span><span class="p">(</span><span class="nb">object</span><span class="p">):</span>
-    <span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">x</span><span class="p">):</span>
+<div class=" highlight hl-ipython3"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">_Standard_Scaler</span><span class="p">(</span><span class="nb">object</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">x</span><span class="p">):</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">mean_each_feat</span> <span class="o">=</span> <span class="mf">0.0</span> <span class="c1"># mean of each feature- ndarray </span>
         <span class="bp">self</span><span class="o">.</span><span class="n">std_dev_each_feat</span> <span class="o">=</span> <span class="mf">0.0</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">x</span> <span class="o">=</span> <span class="n">x</span>
         
-    <span class="k">def</span> <span class="nf">compute_mean_and_std_dev</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-        <span class="sd">&#39;&#39;&#39;</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">compute_mean_and_std_dev</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">'''</span>
 <span class="sd">        args: x -&gt; ndarray (here, containing scaled features) of shape (m,n)</span>
 <span class="sd">        return: None (compute mean and standard deviation of each feature and</span>
 <span class="sd">                      store them in self.mean_each_feat and self.std_dev_each_feat respectively)</span>
 
 <span class="sd">        you may onle use numpy functions.</span>
-<span class="sd">        &#39;&#39;&#39;</span>
+<span class="sd">        '''</span>
 
         <span class="c1">### BEGIN SOLUTION</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">mean_each_feat</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">x</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span> <span class="c1"># mean of each feature</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">std_dev_each_feat</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">x</span><span class="o">.</span><span class="n">std</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span> <span class="c1"># std dev of each feature.</span>
         <span class="c1">### END SOLUTION</span>
         
-    <span class="k">def</span> <span class="nf">get_params</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">get_params</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
         <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">mean_each_feat</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">std_dev_each_feat</span>
     
-    <span class="k">def</span> <span class="nf">get_scaled_input</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">_mean</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">_std</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
-        <span class="sd">&#39;&#39;&#39;</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">get_scaled_input</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">_mean</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">_std</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">'''</span>
 <span class="sd">        args: None</span>
 <span class="sd">        return: scaled x such that each feature has 0 mean and unit var (also unit std)</span>
-<span class="sd">        &#39;&#39;&#39;</span>
-        <span class="k">if</span> <span class="n">_mean</span> <span class="o">==</span> <span class="kc">None</span><span class="p">:</span>
+<span class="sd">        '''</span>
+        <span class="k">if</span> <span class="n">_mean</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
             <span class="n">_mean</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">mean_each_feat</span>
-        <span class="k">if</span> <span class="n">_std</span> <span class="o">==</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">_std</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
             <span class="n">_std</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">std_dev_each_feat</span>
             
         <span class="c1">### BEGIN SOLUTION</span>
@@ -15015,6 +14951,7 @@ In this question you'll write return an object of type <code>sklearn.svm._classe
         <span class="c1">### END SOLUTION</span>
     
 </pre></div>
+
 
      </div>
 </div>
@@ -15116,22 +15053,7 @@ In this question you'll write return an object of type <code>sklearn.svm._classe
 
 </div>
 
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[&nbsp;]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span> 
-</pre></div>
-
-     </div>
-</div>
-</div>
-</div>
-
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="Ungraded-Question-7">Ungraded Question 7<a class="anchor-link" href="#Ungraded-Question-7">&#182;</a></h3><p>Can you see the importance of creating a <code>class</code> to implement a _Standard_Scaler?</p>
 <h2 id="Answer">Answer<a class="anchor-link" href="#Answer">&#182;</a></h2><p>To scale features in the test set we'd like to use the same mean and std of the train set as we assume the train and test set are taken from the same distribution. Not computing mean and std on test set is especially useful if your test set is very small or if you want to predict label of only one datapoint, for example. We can simply call 'get_params()' to get mean and std and scale on test set as well.</p>
@@ -15148,22 +15070,7 @@ In this question you'll write return an object of type <code>sklearn.svm._classe
 <p>To this end, also, think about the other disign decisions we made while writing this class especially the arguments of get_scaled_input(self, _mean=None, _std=None).</p>
 
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[&nbsp;]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span> 
-</pre></div>
-
-     </div>
-</div>
-</div>
-</div>
-
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="Question-8">Question 8<a class="anchor-link" href="#Question-8">&#182;</a></h3><h4 id="(3-points)"><code>(3 points)</code><a class="anchor-link" href="#(3-points)">&#182;</a></h4><h3 id="Zero--Mean-and-unit-variace-scaling.">Zero  Mean and unit variace scaling.<a class="anchor-link" href="#Zero--Mean-and-unit-variace-scaling.">&#182;</a></h3><p>It turns out to standard scale is common in ML and sklearn provides functionality to exactly do what you did in Question 6.</p>
 <p><a href="https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html">Sklearn Standard Scaler</a></p>
@@ -15226,28 +15133,12 @@ In this question you'll write return an object of type <code>sklearn.svm._classe
 </div>
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="Remarks-on-Question-7">Remarks on Question 7<a class="anchor-link" href="#Remarks-on-Question-7">&#182;</a></h3><p>Odds are you called a fit method and a transform method. This interface in sklearn is uniform and you'll see it a lot in sklearn. Did you notice the similarities in design in our standard scaler class and sklearn's standard scaler. How does sklearn's standard scaler resolve the problem of scaling test set.</p>
 
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[&nbsp;]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span> 
-</pre></div>
-
-     </div>
-</div>
-</div>
-</div>
-
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="Question-9">Question 9<a class="anchor-link" href="#Question-9">&#182;</a></h3><p><code>(2 points)</code></p>
 <p>As a quick check, verify if each scaled feature indeed has 0 mean and unit variance- or at least very close to 0 and 1.</p>
@@ -15307,8 +15198,7 @@ In this question you'll write return an object of type <code>sklearn.svm._classe
 </div>
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="Train-SVR-on-scaled-input">Train SVR on scaled input<a class="anchor-link" href="#Train-SVR-on-scaled-input">&#182;</a></h3>
 </div>
@@ -15326,21 +15216,22 @@ In this question you'll write return an object of type <code>sklearn.svm._classe
 </div>
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="Compute-score-on-scaled-test-set">Compute score on scaled test set<a class="anchor-link" href="#Compute-score-on-scaled-test-set">&#182;</a></h3>
 </div>
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell   ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[35]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[29]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span><span class="c1">## test features scaled using the same &#39;scaler&#39;</span>
-<span class="n">x_test_scaled</span> <span class="o">=</span> <span class="n">standard_scale_with_sklearn</span><span class="p">(</span><span class="n">x_test_raw_feats</span><span class="p">)</span>
+<div class=" highlight hl-ipython3"><pre><span></span><span class="c1">## test features scaled using the same 'scaler'</span>
+<span class="n">scaler</span> <span class="o">=</span> <span class="n">preprocessing</span><span class="o">.</span><span class="n">StandardScaler</span><span class="p">()</span><span class="o">.</span><span class="n">fit</span><span class="p">(</span><span class="n">x_train_raw_feats</span><span class="p">)</span>
+<span class="n">x_test_scaled</span> <span class="o">=</span> <span class="n">scaler</span><span class="o">.</span><span class="n">transform</span><span class="p">(</span><span class="n">x_test_raw_feats</span><span class="p">)</span>
 <span class="n">svr_model_for_scaled_input</span><span class="o">.</span><span class="n">score</span><span class="p">(</span><span class="n">x_test_scaled</span><span class="p">,</span> <span class="n">y_test_raw_feats</span><span class="p">)</span>
 </pre></div>
+
 
      </div>
 </div>
@@ -15355,13 +15246,13 @@ In this question you'll write return an object of type <code>sklearn.svm._classe
 <div class="jp-OutputArea-child">
 
     
-    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[35]:</div>
+    <div class="jp-OutputPrompt jp-OutputArea-prompt">Out[29]:</div>
 
 
 
 
 <div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain">
-<pre>0.6512492711851576</pre>
+<pre>0.6516429887336648</pre>
 </div>
 
 </div>
@@ -15370,28 +15261,12 @@ In this question you'll write return an object of type <code>sklearn.svm._classe
 
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <p>You should see a considerable higher score of ~0.65.</p>
 
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[&nbsp;]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span> 
-</pre></div>
-
-     </div>
-</div>
-</div>
-</div>
-
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <h3 id="Question-10">Question 10<a class="anchor-link" href="#Question-10">&#182;</a></h3><p><code>(5 points)</code></p>
 <h3 id="Curse-of-Dimensionality">Curse of Dimensionality<a class="anchor-link" href="#Curse-of-Dimensionality">&#182;</a></h3><h3 id="Extract-Best-Features">Extract Best Features<a class="anchor-link" href="#Extract-Best-Features">&#182;</a></h3><p>Extract best k features where $k &lt; n$ and n is number of previous number of features (i.e. features in x_train) such that score improves from 0.6516 (score will imporve very little though in this case). For this question, import the relevant sklearn function in the cell below. We've intentionally <code>not</code> imported it for you at top.</p>
@@ -15400,7 +15275,7 @@ In this question you'll write return an object of type <code>sklearn.svm._classe
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[36]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[30]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="c1"># import Necessary sklearn packages here.</span>
@@ -15417,19 +15292,19 @@ In this question you'll write return an object of type <code>sklearn.svm._classe
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[72]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[31]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span><span class="k">def</span> <span class="nf">select_k_best_feats</span><span class="p">(</span><span class="n">_data_dict</span><span class="p">,</span> <span class="n">_K</span><span class="p">):</span>
-    <span class="sd">&#39;&#39;&#39;args: _data_dict-&gt; dict -&gt; with following keys:  x_train_scaled_feats, </span>
+<div class=" highlight hl-ipython3"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">select_k_best_feats</span><span class="p">(</span><span class="n">_data_dict</span><span class="p">,</span> <span class="n">_K</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">'''args: _data_dict-&gt; dict -&gt; with following keys:  x_train_scaled_feats, </span>
 <span class="sd">                                    y_train_raw_feats, x_test_scaled, y_test_raw_feats</span>
 <span class="sd">                                    </span>
 <span class="sd">       return: tuple -&gt; (score, k) -&gt; (float, int) </span>
 <span class="sd">               where k is the number of best features.</span>
-<span class="sd">    &#39;&#39;&#39;</span>
+<span class="sd">    '''</span>
     <span class="c1"># unpack train and test data from _data_dict</span>
-    <span class="n">x_train_scaled_feats</span><span class="p">,</span> <span class="n">y_train_raw_feats</span><span class="p">,</span> <span class="n">x_test_scaled</span><span class="p">,</span> <span class="n">y_test_raw_feats</span> <span class="o">=</span> <span class="n">_data_dict</span><span class="p">[</span><span class="s1">&#39;x_train_scaled_feats&#39;</span><span class="p">],</span>\
-        <span class="n">_data_dict</span><span class="p">[</span><span class="s1">&#39;y_train_raw_feats&#39;</span><span class="p">],</span> <span class="n">_data_dict</span><span class="p">[</span><span class="s1">&#39;x_test_scaled&#39;</span><span class="p">],</span> <span class="n">_data_dict</span><span class="p">[</span><span class="s1">&#39;y_test_raw_feats&#39;</span><span class="p">],</span>
+    <span class="n">x_train_scaled_feats</span><span class="p">,</span> <span class="n">y_train_raw_feats</span><span class="p">,</span> <span class="n">x_test_scaled</span><span class="p">,</span> <span class="n">y_test_raw_feats</span> <span class="o">=</span> <span class="n">_data_dict</span><span class="p">[</span><span class="s1">'x_train_scaled_feats'</span><span class="p">],</span>\
+        <span class="n">_data_dict</span><span class="p">[</span><span class="s1">'y_train_raw_feats'</span><span class="p">],</span> <span class="n">_data_dict</span><span class="p">[</span><span class="s1">'x_test_scaled'</span><span class="p">],</span> <span class="n">_data_dict</span><span class="p">[</span><span class="s1">'y_test_raw_feats'</span><span class="p">],</span>
     
     <span class="c1"># trucated features of test x_test- currently set to None. (Used at the end)</span>
     <span class="n">x_test_trucated</span> <span class="o">=</span> <span class="kc">None</span>
@@ -15437,8 +15312,8 @@ In this question you'll write return an object of type <code>sklearn.svm._classe
     <span class="c1"># Try different values of k and report which gives the most score.</span>
     <span class="c1">##########################</span>
     
-    <span class="s2">&quot;Once you determin it, overwrite the value of &#39;_K&#39; below with the one which gives highest score e.g. replace _K by 8&quot;</span>
-    <span class="n">_K</span> <span class="o">=</span> <span class="n">_K</span>
+    <span class="s2">"Once you determin it, overwrite the value of '_K' below with the one which gives highest score e.g. replace _K by 8"</span>
+    <span class="n">_K</span> <span class="o">=</span> <span class="mi">6</span>
     
     <span class="c1">##########################</span>
     
@@ -15456,6 +15331,7 @@ In this question you'll write return an object of type <code>sklearn.svm._classe
     <span class="k">return</span> <span class="n">_score</span><span class="p">,</span> <span class="n">_K</span>
 </pre></div>
 
+
      </div>
 </div>
 </div>
@@ -15464,7 +15340,7 @@ In this question you'll write return an object of type <code>sklearn.svm._classe
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[73]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[32]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
 <div class=" highlight hl-ipython3"><pre><span></span><span class="c1"># Use this cell to do your scratch work. For example, you can call </span>
@@ -15479,47 +15355,33 @@ In this question you'll write return an object of type <code>sklearn.svm._classe
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
 <div class="jp-Cell-inputWrapper">
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[70]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[33]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
      <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span><span class="n">_data_dict</span> <span class="o">=</span> <span class="p">{</span><span class="s1">&#39;x_train_scaled_feats&#39;</span> <span class="p">:</span> <span class="n">x_train_scaled_feats</span><span class="p">,</span> <span class="s1">&#39;y_train_raw_feats&#39;</span> <span class="p">:</span> <span class="n">y_train_raw_feats</span><span class="p">,</span> \
-              <span class="s1">&#39;x_test_scaled&#39;</span> <span class="p">:</span> <span class="n">x_test_scaled</span><span class="p">,</span> <span class="s1">&#39;y_test_raw_feats&#39;</span> <span class="p">:</span> <span class="n">y_test_raw_feats</span><span class="p">}</span>
+<div class=" highlight hl-ipython3"><pre><span></span><span class="n">_data_dict</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'x_train_scaled_feats'</span> <span class="p">:</span> <span class="n">x_train_scaled_feats</span><span class="p">,</span> <span class="s1">'y_train_raw_feats'</span> <span class="p">:</span> <span class="n">y_train_raw_feats</span><span class="p">,</span> \
+              <span class="s1">'x_test_scaled'</span> <span class="p">:</span> <span class="n">x_test_scaled</span><span class="p">,</span> <span class="s1">'y_test_raw_feats'</span> <span class="p">:</span> <span class="n">y_test_raw_feats</span><span class="p">}</span>
 <span class="k">assert</span> <span class="nb">len</span><span class="p">(</span><span class="n">select_k_best_feats</span><span class="p">(</span><span class="n">_data_dict</span><span class="p">,</span> <span class="mi">4</span><span class="p">))</span> <span class="o">==</span>  <span class="mi">2</span>
 <span class="k">assert</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">select_k_best_feats</span><span class="p">(</span><span class="n">_data_dict</span><span class="p">,</span> <span class="mi">4</span><span class="p">)[</span><span class="mi">1</span><span class="p">],</span> <span class="nb">int</span><span class="p">)</span>
 <span class="k">assert</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">select_k_best_feats</span><span class="p">(</span><span class="n">_data_dict</span><span class="p">,</span> <span class="mi">4</span><span class="p">)[</span><span class="mi">0</span><span class="p">],</span> <span class="nb">float</span><span class="p">)</span>
 
 <span class="c1"># The tests above are superficial. Other tests are hidden as in every other question.</span>
 <span class="c1">### BEGIN HIDDEN TESTS</span>
-<span class="k">assert</span> <span class="n">select_k_best_feats</span><span class="p">(</span><span class="n">_data_dict</span><span class="p">,</span> <span class="mi">4</span><span class="p">)[</span><span class="mi">1</span><span class="p">]</span> <span class="o">==</span> <span class="mi">7</span>
-<span class="k">assert</span> <span class="n">np</span><span class="o">.</span><span class="n">isclose</span><span class="p">(</span><span class="n">select_k_best_feats</span><span class="p">(</span><span class="n">_data_dict</span><span class="p">,</span> <span class="mi">6</span><span class="p">)[</span><span class="mi">0</span><span class="p">],</span> <span class="mf">0.7016995059984922</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">select_k_best_feats</span><span class="p">(</span><span class="n">_data_dict</span><span class="p">,</span> <span class="mi">4</span><span class="p">)[</span><span class="mi">1</span><span class="p">]</span> <span class="o">==</span> <span class="mi">6</span>
+<span class="k">assert</span> <span class="n">np</span><span class="o">.</span><span class="n">isclose</span><span class="p">(</span><span class="n">select_k_best_feats</span><span class="p">(</span><span class="n">_data_dict</span><span class="p">,</span> <span class="mi">6</span><span class="p">)[</span><span class="mi">0</span><span class="p">],</span> <span class="mf">0.7420708969924212</span><span class="p">)</span>
 <span class="c1">### END HIDDEN TESTS</span>
 </pre></div>
+
 
      </div>
 </div>
 </div>
 </div>
 
-</div>
-<div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-Cell-inputWrapper"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput " data-mime-type="text/markdown">
 <p>We used fewer features- reduced computational expenses- and got higher score. Win-win.</p>
 
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs  ">
-<div class="jp-Cell-inputWrapper">
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In&nbsp;[&nbsp;]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-     <div class="CodeMirror cm-s-jupyter">
-<div class=" highlight hl-ipython3"><pre><span></span> 
-</pre></div>
-
-     </div>
-</div>
-</div>
-</div>
-
 </div>
 </body>
 
